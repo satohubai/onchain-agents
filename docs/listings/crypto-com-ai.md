@@ -9,7 +9,7 @@ layout: "default"
 
 Official Crypto.com CLI/MCP server for exchange trading, plus a hosted keyless market-data MCP.
 
-Sato Score: **⬡ 81** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 82** (High), +1 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -24,8 +24,8 @@ Sato Score: **⬡ 81** (High) — a measure of how open, active and verifiable t
 - **Status:** Unknown
 - **Activity:** Quiet — last activity 4 months ago
 - **GitHub stars:** 26
-- **Deploys as:** Install script (curl \| sh) or cargo install
-- **Works with:** Claude Code, Cursor, Claude Desktop, Codex, GitHub Copilot, Gemini CLI
+- **Deploys as:** Install script (curl \| sh) or cargo install, Install script (curl \| sh), cargo install, npx (@cryptocom/cdcx-cli), Claude Code plugin marketplace, Codex plugin marketplace
+- **Works with:** Claude Code, Cursor, Claude Desktop, Codex, GitHub Copilot, Gemini CLI, ChatGPT
 
 ## Deploy spec
 
@@ -43,7 +43,7 @@ curl -sSfL https://raw.githubusercontent.com/crypto-com/cdcx-cli/main/install.sh
 
 ## What we checked
 
-- Live endpoint probed by us: 75% of our checks succeeded over 88 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 75.3% of our checks succeeded over 89 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Self-Reported**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -52,6 +52,6 @@ curl -sSfL https://raw.githubusercontent.com/crypto-com/cdcx-cli/main/install.sh
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `crypto-com-ai`. https://satohub.ai/resources/crypto-com-ai — retrieved 2026-11-27.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `crypto-com-ai`. https://satohub.ai/resources/crypto-com-ai — retrieved 2026-11-28.
 
 [← All layers](../index.md)

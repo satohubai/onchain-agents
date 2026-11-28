@@ -22,7 +22,7 @@ Sato Score: **⬡ 71** (High) — a measure of how open, active and verifiable t
 - **Creator:** Matthew Karsten
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Recent — last activity 1 month ago
+- **Activity:** Recent — last activity 2 months ago
 - **GitHub stars:** 0
 - **Deploys as:** npm
 - **Works with:** Claude Desktop, Claude Code, Cursor, HashPack, Hedera Mirror Node, MCP Registry
@@ -53,6 +53,6 @@ npx @purplesquirrel/hedera-mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hedera-mcp`. https://satohub.ai/resources/hedera-mcp — retrieved 2026-11-27.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hedera-mcp`. https://satohub.ai/resources/hedera-mcp — retrieved 2026-11-28.
 
 [← All layers](../index.md)

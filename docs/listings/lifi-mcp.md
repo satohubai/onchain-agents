@@ -48,6 +48,6 @@ add {"type": "http", "url": "https://mcp.li.quest/mcp"} to your MCP client confi
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lifi-mcp`. https://satohub.ai/resources/lifi-mcp — retrieved 2026-11-27.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lifi-mcp`. https://satohub.ai/resources/lifi-mcp — retrieved 2026-11-28.
 
 [← All layers](../index.md)

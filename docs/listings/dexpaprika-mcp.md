@@ -22,7 +22,7 @@ Sato Score: **⬡ 91** (High), +5 over 7 days — a measure of how open, active 
 - **Creator:** CoinPaprika
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 4 days ago
+- **Activity:** Active — last activity 5 days ago
 - **GitHub stars:** 120
 - **Deploys as:** npm install -g / npx, or one-line Smithery install, Smithery install, Hosted MCP server (streamable-http, SSE, JSON-RPC)
 - **Works with:** Claude Desktop, Cursor, Claude Code
@@ -52,6 +52,6 @@ npm install -g dexpaprika-mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `dexpaprika-mcp`. https://satohub.ai/resources/dexpaprika-mcp — retrieved 2026-11-27.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `dexpaprika-mcp`. https://satohub.ai/resources/dexpaprika-mcp — retrieved 2026-11-28.
 
 [← All layers](../index.md)
