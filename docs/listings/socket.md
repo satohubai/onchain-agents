@@ -22,7 +22,7 @@ Sato Score: **⬡ 80** (High), -1 over 7 days — a measure of how open, active 
 - **Creator:** Socket
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity 2 days ago
 - **GitHub stars:** 340
 - **Deploys as:** npm, mcp server, hosted
 - **Works with:** npm, pnpm, yarn, Claude Desktop, GitHub, GitLab, Bitbucket, Jenkins, Azure DevOps, Slack, Jira, Linear
@@ -38,6 +38,6 @@ Sato Score: **⬡ 80** (High), -1 over 7 days — a measure of how open, active 
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `socket`. https://satohub.ai/resources/socket — retrieved 2026-11-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `socket`. https://satohub.ai/resources/socket — retrieved 2026-11-29.
 
 [← All layers](../index.md)

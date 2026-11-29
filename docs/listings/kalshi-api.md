@@ -34,6 +34,6 @@ Sato Score: **⬡ 44** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `kalshi-api`. https://satohub.ai/resources/kalshi-api — retrieved 2026-11-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `kalshi-api`. https://satohub.ai/resources/kalshi-api — retrieved 2026-11-29.
 
 [← All layers](../index.md)

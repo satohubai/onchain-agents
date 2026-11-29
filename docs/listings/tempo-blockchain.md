@@ -37,6 +37,6 @@ Sato Score: **⬡ 86** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `tempo-blockchain`. https://satohub.ai/resources/tempo-blockchain — retrieved 2026-11-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `tempo-blockchain`. https://satohub.ai/resources/tempo-blockchain — retrieved 2026-11-29.
 
 [← All layers](../index.md)

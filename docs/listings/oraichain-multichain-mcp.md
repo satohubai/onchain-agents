@@ -19,7 +19,7 @@ Sato Score: **⬡ 59** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Oraichain Labs
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Dormant — last activity 18 months ago
+- **Activity:** Dormant — last activity 19 months ago
 - **GitHub stars:** 5
 - **Works with:** Claude Desktop
 
@@ -43,7 +43,7 @@ pnpm build
 ## What we checked
 
 - Install reproduced in an isolated container on 2026-10-15.
-- Live endpoint probed by us: 100% of our checks succeeded over 91 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 100% of our checks succeeded over 90 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Unverified**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -52,6 +52,6 @@ pnpm build
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `oraichain-multichain-mcp`. https://satohub.ai/resources/oraichain-multichain-mcp — retrieved 2026-11-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `oraichain-multichain-mcp`. https://satohub.ai/resources/oraichain-multichain-mcp — retrieved 2026-11-29.
 
 [← All layers](../index.md)

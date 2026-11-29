@@ -1,7 +1,7 @@
 {
   "schema_version": "1",
   "item_schema": "https://satohub.ai/schemas/export-listing/v1.json",
-  "generated_at": "2026-11-28T20:25:02.800Z",
+  "generated_at": "2026-11-29T20:45:03.598Z",
   "source": "https://satohub.ai",
   "license": "Catalog data CC-BY-4.0 — attribution: data by satohub.ai. Scores/liveness are informational signals, not safety or quality guarantees.",
   "cite_as": "Sato Hub, \"Onchain Agents Index\", https://satohub.ai/datasets/onchain-agents-index (CC-BY-4.0; keep this credit and add the date you read it)",
@@ -21,35 +21,30 @@
     ],
     "coverage": {
       "daily": {
-        "run_id": "gh-46118906573-1",
-        "finished_at": "2026-11-28T07:43:40.649+00:00",
+        "run_id": "gh-46228948203-1",
+        "finished_at": "2026-11-29T06:13:29.119+00:00",
         "steps_ok": 118,
         "steps_failed": [
-          "x402-merchants",
-          "scan-bnb"
+          "mcp-live",
+          "x402-merchants"
         ],
         "steps_partial": [
           "fee-scan:heal",
+          "scan-bnb",
+          "archive-erc8004:base",
           "fee-scan",
-          "archive-erc8004:optimism",
           "scan-base",
-          "archive-erc8004:base"
+          "archive-erc8004:optimism"
         ]
       },
-      "weekly": {
-        "run_id": "gh-45271084160-1",
-        "finished_at": "2026-11-23T22:42:43.641+00:00",
-        "steps_ok": 13,
-        "steps_failed": [],
-        "steps_partial": []
-      },
+      "weekly": null,
       "note": "coverage = what the last scheduled runs reported to the job ledger. A step in steps_failed wrote nothing usable; its numbers are stale or unknown, never zero. A step in steps_partial succeeded but read only part of its data: what it did not read is unknown, never zero."
     },
     "next_update": {
-      "daily": "2026-11-29T05:23:00.000Z",
+      "daily": "2026-11-30T05:23:00.000Z",
       "weekly": "2026-11-30T09:30:00.000Z"
     },
-    "generated_at": "2026-11-28T20:25:02.800Z"
+    "generated_at": "2026-11-29T20:45:03.598Z"
   },
   "count": 500,
   "aggregates": {
@@ -303,8 +298,8 @@
         "TypeScript SDK"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-23",
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -395,8 +390,8 @@
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-28T06:51:31.000Z",
-      "github_stars": 19908,
+      "last_activity_at": "2026-11-28T15:11:47.000Z",
+      "github_stars": 19927,
       "verified_install": true,
       "verification_status": "Unverified",
       "creator_name": "elizaOS",
@@ -418,9 +413,9 @@
         "Cloudflare",
         "Supabase"
       ],
-      "observed_success_pct": 72.5,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 72.2,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-23",
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -518,7 +513,7 @@
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Quiet",
-      "last_activity_at": "2026-11-26T15:17:44.000Z",
+      "last_activity_at": "2026-11-27T17:02:09.000Z",
       "github_stars": 203,
       "verified_install": true,
       "verification_status": "Verified",
@@ -535,8 +530,8 @@
         "CLI"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-09-21",
       "deploy_spec": {
         "as_of": "2026-09-21",
@@ -644,8 +639,8 @@
         "MCPJam"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -705,8 +700,8 @@
         "Agent Commerce Protocol (ACP)"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-16",
       "deploy_spec": {
         "as_of": "2026-11-16",
@@ -852,7 +847,7 @@
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Quiet",
-      "last_activity_at": "2026-11-24T15:19:17.000Z",
+      "last_activity_at": "2026-11-28T01:29:05.000Z",
       "github_stars": 1009,
       "verified_install": true,
       "verification_status": "Unverified",
@@ -876,8 +871,8 @@
         "0x"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-23",
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -1054,8 +1049,8 @@
       ],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -1157,8 +1152,8 @@
         "EIP-155"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -1254,8 +1249,8 @@
         "Metaplex"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-23",
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -1362,8 +1357,8 @@
         "CometBFT"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -1448,8 +1443,8 @@
         "Tenderly"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-23",
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -1567,8 +1562,8 @@
         "Universal Commerce Protocol"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -1637,8 +1632,8 @@
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-28T02:12:16.000Z",
-      "github_stars": 394983,
+      "last_activity_at": "2026-11-29T04:24:42.000Z",
+      "github_stars": 395407,
       "verified_install": true,
       "verification_status": "Verified",
       "creator_name": "OpenClaw",
@@ -1661,8 +1656,8 @@
         "OpenAI"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-16",
       "deploy_spec": {
         "as_of": "2026-11-16",
@@ -1760,7 +1755,7 @@
       "provisional": false,
       "liveness": "Active",
       "last_activity_at": "2026-11-26T21:06:13.000Z",
-      "github_stars": 139,
+      "github_stars": 138,
       "verified_install": false,
       "verification_status": "Verified",
       "creator_name": "Uniswap Labs",
@@ -1774,8 +1769,8 @@
         "Universal Router"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -1857,7 +1852,7 @@
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-27T16:02:01.000Z",
+      "last_activity_at": "2026-11-28T10:21:39.000Z",
       "github_stars": 6821,
       "verified_install": true,
       "verification_status": "Unverified",
@@ -1875,8 +1870,8 @@
         "MCP"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-23",
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -2062,8 +2057,8 @@
         "MoonPay"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-23",
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -2176,8 +2171,8 @@
         "OpenAI ChatGPT"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -2243,7 +2238,7 @@
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-28T05:30:50.000Z",
+      "last_activity_at": "2026-11-29T02:05:37.000Z",
       "github_stars": 1217,
       "verified_install": true,
       "verification_status": "Self-Reported",
@@ -2263,8 +2258,8 @@
         "x402"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-23",
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -2375,8 +2370,8 @@
         "Slack"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-09-25",
       "deploy_spec": {
         "as_of": "2026-09-25",
@@ -2469,7 +2464,7 @@
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-28T06:20:15.000Z",
+      "last_activity_at": "2026-11-29T05:13:28.000Z",
       "github_stars": 1281,
       "verified_install": true,
       "verification_status": "Self-Reported",
@@ -2644,8 +2639,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -2739,8 +2734,8 @@
         "Ruby SDK"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-23",
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -2865,8 +2860,8 @@
         "x402"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-23",
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -2977,8 +2972,8 @@
         "Google Pay"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -3035,7 +3030,7 @@
       "trust_tier": "Medium",
       "provisional": false,
       "liveness": null,
-      "last_activity_at": "2026-11-25T22:00:27.000Z",
+      "last_activity_at": "2026-11-27T15:42:52.000Z",
       "github_stars": null,
       "verified_install": true,
       "verification_status": "Self-Reported",
@@ -3053,8 +3048,8 @@
         "Grok"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-23",
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -3162,8 +3157,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -3250,8 +3245,8 @@
         "Foundry"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -3325,7 +3320,7 @@
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-28T03:20:13.000Z",
+      "last_activity_at": "2026-11-28T08:31:54.000Z",
       "github_stars": 265816,
       "verified_install": true,
       "verification_status": "Verified",
@@ -3345,8 +3340,8 @@
         "OpenAI"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-09-25",
       "deploy_spec": {
         "as_of": "2026-09-25",
@@ -3460,8 +3455,8 @@
         "x402"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-23",
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -3672,8 +3667,8 @@
         "REST API"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-23",
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -3793,8 +3788,8 @@
         "Blockaid"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -3942,8 +3937,8 @@
         "QuickNode CLI"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -4047,8 +4042,8 @@
         "Hono"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-23",
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -4147,8 +4142,8 @@
         "Claude"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -4218,8 +4213,8 @@
         "Data API"
       ],
       "observed_success_pct": 96.7,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -4312,9 +4307,9 @@
         "Hosted"
       ],
       "supported_integrations": [],
-      "observed_success_pct": 89,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 88.9,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -4409,8 +4404,8 @@
         "Mini Apps"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-16",
       "deploy_spec": {
         "as_of": "2026-11-16",
@@ -4512,8 +4507,8 @@
         "Claude"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -4579,7 +4574,7 @@
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-27T06:57:25.000Z",
+      "last_activity_at": "2026-11-28T23:26:16.000Z",
       "github_stars": 62,
       "verified_install": true,
       "verification_status": "Self-Reported",
@@ -4602,8 +4597,8 @@
         "Safe"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-16",
       "deploy_spec": {
         "as_of": "2026-11-16",
@@ -4712,8 +4707,8 @@
       ],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -4816,8 +4811,8 @@
         "TypeScript"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -4911,8 +4906,8 @@
         "CoW AMM"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -5026,8 +5021,8 @@
         "Bankr"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -5119,8 +5114,8 @@
         "MCP"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -5193,8 +5188,8 @@
         "Messari Signals"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -5303,8 +5298,8 @@
         "Exchange Precompile"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -5392,8 +5387,8 @@
         "MCP"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-16",
       "deploy_spec": {
         "as_of": "2026-11-16",
@@ -5492,8 +5487,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -5564,8 +5559,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -5663,8 +5658,8 @@
         "CCIP"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-23",
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -5767,8 +5762,8 @@
         "API"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -5860,8 +5855,8 @@
         "IETF"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -5936,8 +5931,8 @@
         "OpenClaw"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -6170,8 +6165,8 @@
         "Almanac"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-23",
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -6280,8 +6275,8 @@
         "Mercantil Agent SDK"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -6373,8 +6368,8 @@
         "MCP"
       ],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-23",
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -6491,8 +6486,8 @@
         "ERC-6551"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -6561,8 +6556,8 @@
       ],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -6690,8 +6685,8 @@
         "Alpha Vantage"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -6763,7 +6758,7 @@
       ],
       "status": "Active",
       "open_source_status": "Partial",
-      "trust_score": 68,
+      "trust_score": 56,
       "trust_tier": "Medium",
       "provisional": false,
       "liveness": null,
@@ -6782,8 +6777,8 @@
         "ROS 2"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-16",
       "deploy_spec": {
         "as_of": "2026-11-16",
@@ -6891,7 +6886,7 @@
       "custody_as_of": "2026-11-20T05:32:34.751Z",
       "date_added": "2026-06-08",
       "detail_url": "https://satohub.ai/resources/peaq",
-      "trust_score_delta_7d": 0
+      "trust_score_delta_7d": -12
     },
     {
       "slug": "chainaware",
@@ -6955,8 +6950,8 @@
         "Discord"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -7045,8 +7040,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -7113,8 +7108,8 @@
         "Hyperliquid API"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-23",
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -7214,7 +7209,7 @@
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-11T00:23:08.000Z",
+      "last_activity_at": "2026-11-28T16:23:02.000Z",
       "github_stars": 4,
       "verified_install": false,
       "verification_status": "Self-Reported",
@@ -7232,8 +7227,8 @@
         "USDC"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -7328,8 +7323,8 @@
         "Token-2022"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-09-21",
       "deploy_spec": {
         "as_of": "2026-09-21",
@@ -7436,8 +7431,8 @@
         "Subgraph"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -7506,8 +7501,8 @@
         "x402"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -7601,8 +7596,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -7690,8 +7685,8 @@
         "Bankless API"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-16",
       "deploy_spec": {
         "as_of": "2026-11-16",
@@ -7796,8 +7791,8 @@
       ],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -7866,8 +7861,8 @@
         "Synth"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -7943,8 +7938,8 @@
         "ERC-8004"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-09",
       "deploy_spec": {
         "as_of": "2026-11-09",
@@ -8115,8 +8110,8 @@
         "Anchor"
       ],
       "observed_success_pct": 96.7,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -8232,8 +8227,8 @@
         "OpenClaw"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-16",
       "deploy_spec": {
         "as_of": "2026-11-16",
@@ -8377,8 +8372,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -8510,8 +8505,8 @@
         "Anchor"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-16",
@@ -8625,8 +8620,8 @@
         "MCP server"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-16",
       "deploy_spec": {
         "as_of": "2026-11-16",
@@ -8746,8 +8741,8 @@
         "MCP"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -8848,8 +8843,8 @@
         "OpenClaw"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-16",
       "deploy_spec": {
         "as_of": "2026-11-16",
@@ -8971,8 +8966,8 @@
         "OpenAI"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -9056,8 +9051,8 @@
         "Apple Pay"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -9223,8 +9218,8 @@
         "Supabase"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -9299,8 +9294,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -9371,8 +9366,8 @@
         "MCP"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -9460,7 +9455,7 @@
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-25T18:19:55.000Z",
+      "last_activity_at": "2026-11-29T04:51:44.000Z",
       "github_stars": 9558,
       "verified_install": true,
       "verification_status": "Self-Reported",
@@ -9473,8 +9468,8 @@
         "OpenClaw"
       ],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-09",
       "deploy_spec": {
         "as_of": "2026-11-09",
@@ -9944,8 +9939,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -10035,8 +10030,8 @@
         "Windsurf"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -10256,8 +10251,8 @@
         "Gemini CLI"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -10485,8 +10480,8 @@
         "OpenRouter"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-09-21",
       "deploy_spec": {
         "as_of": "2026-09-21",
@@ -10574,8 +10569,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -10823,8 +10818,8 @@
         "MCP"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -11029,8 +11024,8 @@
         "GitHub Copilot"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-10-19",
       "deploy_spec": {
         "as_of": "2026-10-19",
@@ -11122,7 +11117,7 @@
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-28T04:22:00.000Z",
+      "last_activity_at": "2026-11-28T08:55:46.000Z",
       "github_stars": 10,
       "verified_install": false,
       "verification_status": "Self-Reported",
@@ -11148,8 +11143,8 @@
         "Bitget"
       ],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -11244,9 +11239,9 @@
         "LangGraph",
         "LangChain"
       ],
-      "observed_success_pct": 30.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 30,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -11315,8 +11310,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-20",
@@ -11412,8 +11407,8 @@
         "Antigravity CLI"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -11560,8 +11555,8 @@
         "GitHub Copilot"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -11639,8 +11634,8 @@
         "Codex"
       ],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -11686,7 +11681,7 @@
       "custody_as_of": "2026-11-10T20:24:36.267Z",
       "date_added": "2026-07-13",
       "detail_url": "https://satohub.ai/resources/aptos-mcp",
-      "trust_score_delta_7d": 0
+      "trust_score_delta_7d": 10
     },
     {
       "slug": "arbitrum-vibekit",
@@ -11728,8 +11723,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -11886,8 +11881,8 @@
         "Claude Code"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -12118,8 +12113,8 @@
         "Claude Desktop"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -12183,8 +12178,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -12268,8 +12263,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -12570,8 +12565,8 @@
         "Cursor"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -12720,8 +12715,8 @@
         "ChatGPT"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -12813,8 +12808,8 @@
         "ChatGPT"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-23",
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -13012,8 +13007,8 @@
         "Zed"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -13133,8 +13128,8 @@
         "any MCP-compatible AI agent"
       ],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -13226,8 +13221,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-20",
@@ -13474,8 +13469,8 @@
         "Codex"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-09-21",
       "deploy_spec": {
         "as_of": "2026-09-21",
@@ -13672,8 +13667,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -13791,8 +13786,8 @@
         "ChatGPT"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-09-21",
       "deploy_spec": {
         "as_of": "2026-09-21",
@@ -13898,8 +13893,8 @@
         "Codex CLI"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-09",
       "deploy_spec": {
         "as_of": "2026-11-09",
@@ -14013,8 +14008,8 @@
         "Gemini CLI"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -14170,9 +14165,9 @@
         "Cline",
         "x402 protocol"
       ],
-      "observed_success_pct": 91.2,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 91.1,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-10-15",
       "deploy_spec": {
         "as_of": "2026-10-15",
@@ -14326,8 +14321,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -14455,8 +14450,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -14636,8 +14631,8 @@
         "VS Code"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-09-21",
       "deploy_spec": {
         "as_of": "2026-09-21",
@@ -14726,8 +14721,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 96.7,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -14844,8 +14839,8 @@
         "Lucid Evolution"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -14954,8 +14949,8 @@
         "Claude Desktop"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-10-19",
       "deploy_spec": {
         "as_of": "2026-10-19",
@@ -15059,8 +15054,8 @@
         "Claude Desktop"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -15148,8 +15143,8 @@
         "Codex"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-20",
@@ -15295,8 +15290,8 @@
         "Chainlink Proof of Reserve"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -15364,8 +15359,8 @@
         "ChatGPT"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -15704,8 +15699,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -15864,8 +15859,8 @@
         "Windsurf"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -16224,9 +16219,9 @@
         "Claude",
         "Claude Code"
       ],
-      "observed_success_pct": 26.4,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 25.6,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-22",
@@ -16409,7 +16404,13 @@
         "Hosted API (free keyless + Pro key",
         "Streamable HTTP/SSE)",
         "npm (local",
-        "Pro/Demo key)"
+        "Pro/Demo key)",
+        "Hosted remote server (free keyless)",
+        "Hosted remote server (Pro API key)",
+        "Streamable HTTP (/mcp)",
+        "SSE (/sse)",
+        "Local via npm (@coingecko/coingecko-mcp",
+        "Pro or Demo API key)"
       ],
       "supported_integrations": [
         "Claude Web",
@@ -16424,8 +16425,8 @@
         "Notion"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -16619,8 +16620,8 @@
         "Claude Code"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -16859,8 +16860,8 @@
         "ChatGPT"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -17037,8 +17038,8 @@
         "Vercel AI SDK"
       ],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -17167,8 +17168,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -17218,8 +17219,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -17386,8 +17387,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-20",
@@ -17492,8 +17493,8 @@
         "n8n"
       ],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -17578,8 +17579,8 @@
         "QuickIntel"
       ],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -17670,8 +17671,8 @@
         "agentcash"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-10-19",
       "deploy_spec": {
         "as_of": "2026-10-19",
@@ -17767,8 +17768,8 @@
         "Windsurf"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -17929,8 +17930,8 @@
         "ClawHub"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-23",
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -18089,8 +18090,8 @@
         "OpenClaw"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -18167,8 +18168,8 @@
         "DeFiLlama"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -18230,7 +18231,7 @@
       "trust_tier": "Medium",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-25T08:18:31.000Z",
+      "last_activity_at": "2026-11-28T20:20:34.000Z",
       "github_stars": 0,
       "verified_install": true,
       "verification_status": "Unverified",
@@ -18343,8 +18344,8 @@
         "Claude Code"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-10-15",
       "deploy_spec": {
         "as_of": "2026-10-15",
@@ -18430,9 +18431,9 @@
       "creator_name": null,
       "deployment_options": [],
       "supported_integrations": [],
-      "observed_success_pct": 74.7,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 74.4,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -18652,8 +18653,8 @@
         "OpenClaw"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -19050,8 +19051,8 @@
         "C2PA"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -19111,8 +19112,8 @@
       ],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -19181,9 +19182,9 @@
       "creator_name": null,
       "deployment_options": [],
       "supported_integrations": [],
-      "observed_success_pct": 17.6,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 16.7,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -19241,8 +19242,8 @@
         "DefiLlama"
       ],
       "observed_success_pct": 96.7,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-09-14",
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -19398,7 +19399,7 @@
       ],
       "status": "Unknown",
       "open_source_status": "Unknown",
-      "trust_score": 22,
+      "trust_score": 34,
       "trust_tier": "Low",
       "provisional": false,
       "liveness": null,
@@ -19409,9 +19410,9 @@
       "creator_name": null,
       "deployment_options": [],
       "supported_integrations": [],
-      "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 97.8,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -19421,7 +19422,7 @@
       "custody_as_of": null,
       "date_added": "2026-07-13",
       "detail_url": "https://satohub.ai/resources/ethskills",
-      "trust_score_delta_7d": -13
+      "trust_score_delta_7d": -1
     },
     {
       "slug": "euler-mcp-junct",
@@ -19517,8 +19518,8 @@
       ],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -19618,8 +19619,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -19760,7 +19761,7 @@
       "provisional": false,
       "liveness": "Active",
       "last_activity_at": "2026-11-21T00:16:23.000Z",
-      "github_stars": 5254,
+      "github_stars": 5275,
       "verified_install": false,
       "verification_status": "Self-Reported",
       "creator_name": "Exa Labs",
@@ -19821,8 +19822,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -19954,8 +19955,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-09-21",
       "deploy_spec": {
         "as_of": "2026-09-21",
@@ -20176,8 +20177,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -20283,8 +20284,8 @@
         "Claude Code"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -20377,9 +20378,9 @@
         "LobeHub",
         "ChatGPT / OpenAI Apps"
       ],
-      "observed_success_pct": 57.1,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 56.7,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -20513,8 +20514,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 95.6,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -20663,8 +20664,8 @@
         "@gmx-io/sdk"
       ],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -20749,8 +20750,8 @@
         "Windsurf"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-20",
@@ -20987,8 +20988,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -21202,9 +21203,9 @@
         "AgentKit",
         "Safe"
       ],
-      "observed_success_pct": 25.3,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 24.4,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-10-19",
       "deploy_spec": {
         "as_of": "2026-10-19",
@@ -21314,8 +21315,8 @@
       ],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -21404,8 +21405,8 @@
         "MCP Registry"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -21489,7 +21490,7 @@
       ],
       "status": "Active",
       "open_source_status": "Unknown",
-      "trust_score": 50,
+      "trust_score": 51,
       "trust_tier": "Medium",
       "provisional": false,
       "liveness": null,
@@ -21510,8 +21511,8 @@
         "Codex"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -21559,7 +21560,7 @@
       "custody_as_of": "2026-11-10T20:24:36.978Z",
       "date_added": "2026-07-13",
       "detail_url": "https://satohub.ai/resources/helius-mcp",
-      "trust_score_delta_7d": 0
+      "trust_score_delta_7d": 1
     },
     {
       "slug": "heurist-mesh-mcp",
@@ -21707,7 +21708,7 @@
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-27T12:04:36.000Z",
+      "last_activity_at": "2026-11-28T22:36:25.000Z",
       "github_stars": 1,
       "verified_install": false,
       "verification_status": "Self-Reported",
@@ -21718,7 +21719,7 @@
         "npm package"
       ],
       "supported_integrations": [],
-      "observed_success_pct": 88.2,
+      "observed_success_pct": 91.2,
       "observed_days": 34,
       "observed_window_start": "2026-10-26",
       "install_verified_at": null,
@@ -21802,8 +21803,8 @@
         "Qwen Code"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-20",
@@ -22001,8 +22002,8 @@
         "Hummingbot API"
       ],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -22084,8 +22085,8 @@
         "Claude Desktop"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -22182,8 +22183,8 @@
         "x402"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -22268,8 +22269,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-10-15",
       "deploy_spec": {
         "as_of": "2026-10-15",
@@ -22354,7 +22355,7 @@
       "provisional": false,
       "liveness": "Active",
       "last_activity_at": "2026-11-09T17:36:48.000Z",
-      "github_stars": 12713,
+      "github_stars": 12718,
       "verified_install": false,
       "verification_status": "Unverified",
       "creator_name": null,
@@ -22379,8 +22380,8 @@
         "Linear"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-20",
@@ -22483,7 +22484,7 @@
         "Local CLI"
       ],
       "supported_integrations": [],
-      "observed_success_pct": 89.6,
+      "observed_success_pct": 88.1,
       "observed_days": 67,
       "observed_window_start": "2026-09-23",
       "install_verified_at": "2026-11-09",
@@ -22576,8 +22577,8 @@
         "Claude Code"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-10-26",
       "deploy_spec": {
         "as_of": "2026-10-26",
@@ -22740,8 +22741,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -22800,8 +22801,8 @@
         "VS Code (GitHub Copilot)"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-09",
       "deploy_spec": {
         "as_of": "2026-11-09",
@@ -22886,8 +22887,8 @@
       ],
       "status": "Active",
       "open_source_status": "Yes",
-      "trust_score": 75,
-      "trust_tier": "High",
+      "trust_score": 65,
+      "trust_tier": "Medium",
       "provisional": false,
       "liveness": "Recent",
       "last_activity_at": "2026-10-29T11:09:03.000Z",
@@ -22910,8 +22911,8 @@
         "OpenClaw"
       ],
       "observed_success_pct": 96.7,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -22957,7 +22958,7 @@
       "custody_as_of": null,
       "date_added": "2026-07-12",
       "detail_url": "https://satohub.ai/resources/kraken-cli",
-      "trust_score_delta_7d": 0
+      "trust_score_delta_7d": -10
     },
     {
       "slug": "kucoin-skills-hub",
@@ -23011,8 +23012,8 @@
       ],
       "supported_integrations": [],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -23084,8 +23085,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -23193,8 +23194,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -23349,8 +23350,8 @@
         "Codex"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -23483,8 +23484,8 @@
         "Cursor"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -23577,8 +23578,8 @@
         "VS Code Copilot"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -23648,8 +23649,8 @@
         "Hermes Agent"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -23844,8 +23845,8 @@
         "Windsurf"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-02",
       "deploy_spec": {
         "as_of": "2026-11-02",
@@ -24005,8 +24006,8 @@
         "Cline"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-10-15",
       "deploy_spec": {
         "as_of": "2026-10-15",
@@ -24105,8 +24106,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -24279,8 +24280,8 @@
         "Any MCP-compatible client"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -24354,8 +24355,8 @@
       ],
       "supported_integrations": [],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -24434,9 +24435,9 @@
       "creator_name": "LunarCrush",
       "deployment_options": [],
       "supported_integrations": [],
-      "observed_success_pct": 12.1,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 11.1,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -24673,9 +24674,9 @@
         "Self-host (Bun runtime)"
       ],
       "supported_integrations": [],
-      "observed_success_pct": 22,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 21.1,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -24742,7 +24743,7 @@
       "trust_tier": "Medium",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-25T10:43:43.000Z",
+      "last_activity_at": "2026-11-28T15:37:35.000Z",
       "github_stars": 81,
       "verified_install": false,
       "verification_status": "Self-Reported",
@@ -24889,8 +24890,8 @@
         "x402"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -24986,8 +24987,8 @@
         "Claude Desktop"
       ],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -25061,8 +25062,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -25186,8 +25187,8 @@
         "Chainlink"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -25247,8 +25248,8 @@
       ],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -25308,9 +25309,9 @@
       "supported_integrations": [
         "Claude Desktop"
       ],
-      "observed_success_pct": 50.5,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 50,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -25387,8 +25388,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 98.9,
-      "observed_days": 89,
-      "observed_window_start": "2026-09-01",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -25526,8 +25527,8 @@
         "BeeAI"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-16",
@@ -25684,8 +25685,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -25756,8 +25757,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-16",
@@ -25857,8 +25858,8 @@
         "OpenClaw"
       ],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -25924,8 +25925,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -26026,8 +26027,8 @@
         "Zed"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -26176,8 +26177,8 @@
         "MistTrack OpenAPI"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -26279,9 +26280,9 @@
         "docker"
       ],
       "supported_integrations": [],
-      "observed_success_pct": 89,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 88.9,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -26353,9 +26354,9 @@
       "creator_name": null,
       "deployment_options": [],
       "supported_integrations": [],
-      "observed_success_pct": 92.3,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 92.2,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -26451,8 +26452,8 @@
         "Codex"
       ],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -26542,8 +26543,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -26688,8 +26689,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -26762,9 +26763,9 @@
         "wagmi",
         "Copilot"
       ],
-      "observed_success_pct": 72.5,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 72.2,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-10-15",
@@ -26834,7 +26835,7 @@
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-28T00:03:55.000Z",
+      "last_activity_at": "2026-11-29T00:03:52.000Z",
       "github_stars": 192,
       "verified_install": false,
       "verification_status": "Self-Reported",
@@ -26897,8 +26898,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -26949,8 +26950,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-09-07",
       "deploy_spec": {
         "as_of": "2026-09-07",
@@ -27037,8 +27038,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-10-19",
       "deploy_spec": {
         "as_of": "2026-10-19",
@@ -27122,7 +27123,7 @@
       ],
       "status": "Early",
       "open_source_status": "Yes",
-      "trust_score": 89,
+      "trust_score": 85,
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Active",
@@ -27154,7 +27155,7 @@
       "custody_as_of": null,
       "date_added": "2026-10-14",
       "detail_url": "https://satohub.ai/resources/nanoparse",
-      "trust_score_delta_7d": -3
+      "trust_score_delta_7d": -7
     },
     {
       "slug": "nansen-mcp",
@@ -27219,8 +27220,8 @@
         "Slack"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-20",
@@ -27290,8 +27291,8 @@
         "Codex"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -27423,7 +27424,7 @@
       "custody_as_of": null,
       "date_added": "2026-10-08",
       "detail_url": "https://satohub.ai/resources/neuronto",
-      "trust_score_delta_7d": 0
+      "trust_score_delta_7d": 2
     },
     {
       "slug": "neuronto-payments",
@@ -27621,8 +27622,8 @@
         "Claude"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-20",
@@ -28203,8 +28204,8 @@
         "MCP Inspector"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -28401,8 +28402,8 @@
         "Cursor"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -28476,8 +28477,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -28562,8 +28563,8 @@
         "Gemini CLI"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-20",
@@ -28848,9 +28849,9 @@
       "creator_name": null,
       "deployment_options": [],
       "supported_integrations": [],
-      "observed_success_pct": 2.2,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 1.1,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -29144,8 +29145,8 @@
         "Chorus"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -29226,8 +29227,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-09-21",
       "deploy_spec": {
         "as_of": "2026-09-21",
@@ -29316,7 +29317,7 @@
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-28T00:15:37.000Z",
+      "last_activity_at": "2026-11-28T14:09:19.000Z",
       "github_stars": 4,
       "verified_install": true,
       "verification_status": "Unverified",
@@ -29332,8 +29333,8 @@
         "Safe"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-09-21",
       "deploy_spec": {
         "as_of": "2026-09-21",
@@ -29431,8 +29432,8 @@
         "Claude Desktop"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-10-15",
       "deploy_spec": {
         "as_of": "2026-10-15",
@@ -29608,8 +29609,8 @@
         "AgentKit"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-20",
@@ -29676,8 +29677,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -29755,8 +29756,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -29866,8 +29867,8 @@
         "WooCommerce"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -30046,8 +30047,8 @@
         "Windsurf"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -30213,8 +30214,8 @@
         "DALL-E"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -30300,8 +30301,8 @@
         "MCP"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -30400,7 +30401,7 @@
       "trust_tier": "Medium",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-25T15:22:48.000Z",
+      "last_activity_at": "2026-11-28T16:18:12.000Z",
       "github_stars": 30,
       "verified_install": false,
       "verification_status": "Unverified",
@@ -30408,8 +30409,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -30629,8 +30630,8 @@
         "Polymarket Gamma API"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -30828,9 +30829,9 @@
       "creator_name": null,
       "deployment_options": [],
       "supported_integrations": [],
-      "observed_success_pct": 14.3,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 13.3,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -30941,8 +30942,8 @@
         "Claude Code"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -31034,7 +31035,7 @@
       "trust_tier": "Medium",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-28T03:47:52.000Z",
+      "last_activity_at": "2026-11-29T03:47:56.000Z",
       "github_stars": 1,
       "verified_install": false,
       "verification_status": "Self-Reported",
@@ -31093,7 +31094,7 @@
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-27T22:55:40.000Z",
+      "last_activity_at": "2026-11-29T00:00:00.000Z",
       "github_stars": 0,
       "verified_install": false,
       "verification_status": "Self-Reported",
@@ -31124,7 +31125,7 @@
       "custody_as_of": null,
       "date_added": "2026-10-03",
       "detail_url": "https://satohub.ai/resources/pulsefeed",
-      "trust_score_delta_7d": 0
+      "trust_score_delta_7d": -2
     },
     {
       "slug": "pump-fun",
@@ -31417,8 +31418,8 @@
         "Windsurf"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -31668,8 +31669,8 @@
         "Devin Desktop"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-20",
@@ -31898,8 +31899,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-02",
       "deploy_spec": {
         "as_of": "2026-11-02",
@@ -32077,8 +32078,8 @@
         "Entropy Advisors"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -32295,8 +32296,8 @@
         "Ethereum MCP tools"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -32383,8 +32384,8 @@
         "Claude Desktop"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -32629,8 +32630,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-09-14",
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -32742,8 +32743,8 @@
         "ChatGPT"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-20",
@@ -32915,8 +32916,8 @@
         "xAI"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -32973,8 +32974,8 @@
         "LangGraph"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -33067,8 +33068,8 @@
         "Claude Code"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-09-21",
       "deploy_spec": {
         "as_of": "2026-09-21",
@@ -33155,8 +33156,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-09-21",
       "deploy_spec": {
         "as_of": "2026-09-21",
@@ -33300,8 +33301,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -33368,7 +33369,7 @@
       "trust_tier": "Medium",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-28T02:00:55.000Z",
+      "last_activity_at": "2026-11-28T08:14:31.000Z",
       "github_stars": 137,
       "verified_install": false,
       "verification_status": "Self-Reported",
@@ -33756,8 +33757,8 @@
         "WalletClient"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -33986,9 +33987,9 @@
         "Ollama",
         "DeepSeek"
       ],
-      "observed_success_pct": 65.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 65.6,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -34170,8 +34171,8 @@
         "Gemini CLI"
       ],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-23",
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -34267,8 +34268,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-20",
@@ -34411,8 +34412,8 @@
         "OpenCode"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -34500,8 +34501,8 @@
         "Codex"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -34566,8 +34567,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -34654,9 +34655,9 @@
       "creator_name": null,
       "deployment_options": [],
       "supported_integrations": [],
-      "observed_success_pct": 59.3,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 58.9,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -34717,8 +34718,8 @@
         "Claude Desktop"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -34791,8 +34792,8 @@
       ],
       "supported_integrations": [],
       "observed_success_pct": 96.7,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-16",
@@ -35022,8 +35023,8 @@
         "MCP Inspector"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -35100,8 +35101,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -35181,8 +35182,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -35232,8 +35233,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -35420,8 +35421,8 @@
         "Claude Code"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-20",
@@ -35607,8 +35608,8 @@
         "Claude Desktop"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-10-19",
       "deploy_spec": {
         "as_of": "2026-10-19",
@@ -35694,8 +35695,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -35825,8 +35826,8 @@
       ],
       "supported_integrations": [],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-20",
@@ -35912,8 +35913,8 @@
       ],
       "supported_integrations": [],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -36025,8 +36026,8 @@
         "VS Code"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-10-19",
       "deploy_spec": {
         "as_of": "2026-10-19",
@@ -36115,7 +36116,7 @@
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-27T23:41:09.000Z",
+      "last_activity_at": "2026-11-29T03:09:37.000Z",
       "github_stars": 1049,
       "verified_install": false,
       "verification_status": "Self-Reported",
@@ -36187,8 +36188,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -36343,8 +36344,8 @@
         "ChatGPT"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-10-15",
       "deploy_spec": {
         "as_of": "2026-10-15",
@@ -36520,8 +36521,8 @@
         "OpenClaw"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-16",
@@ -36706,9 +36707,9 @@
         "Coinbase AgentKit",
         "GOAT SDK"
       ],
-      "observed_success_pct": 30.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 30,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-26",
@@ -36861,7 +36862,7 @@
       ],
       "status": "Active",
       "open_source_status": "Yes",
-      "trust_score": 47,
+      "trust_score": 53,
       "trust_tier": "Medium",
       "provisional": false,
       "liveness": "Quiet",
@@ -36872,7 +36873,7 @@
       "creator_name": null,
       "deployment_options": [],
       "supported_integrations": [],
-      "observed_success_pct": 100,
+      "observed_success_pct": 98.5,
       "observed_days": 67,
       "observed_window_start": "2026-09-23",
       "install_verified_at": null,
@@ -36884,7 +36885,7 @@
       "custody_as_of": null,
       "date_added": "2026-09-23",
       "detail_url": "https://satohub.ai/resources/ton-agentic-wallets",
-      "trust_score_delta_7d": -7
+      "trust_score_delta_7d": -1
     },
     {
       "slug": "ton-agentkit-mcp",
@@ -36948,8 +36949,8 @@
         "Windsurf"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -37048,8 +37049,8 @@
         "Cline"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-09-14",
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -37147,7 +37148,7 @@
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-20T19:05:01.000Z",
+      "last_activity_at": "2026-11-28T18:39:31.000Z",
       "github_stars": 5329,
       "verified_install": true,
       "verification_status": "Unverified",
@@ -37164,8 +37165,8 @@
         "OpenClaw"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-10-26",
       "deploy_spec": {
         "as_of": "2026-10-26",
@@ -37271,8 +37272,8 @@
         "Codex"
       ],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -37352,8 +37353,8 @@
         "Claude"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -37441,8 +37442,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-10-15",
       "deploy_spec": {
         "as_of": "2026-10-15",
@@ -37544,8 +37545,8 @@
         "TypeScript SDK"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-10-15",
       "deploy_spec": {
         "as_of": "2026-10-15",
@@ -37650,8 +37651,8 @@
         "Universal Router"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -37731,8 +37732,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-09-14",
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -37867,8 +37868,8 @@
         "Claude Code"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -37978,8 +37979,8 @@
         "Cursor"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-10-26",
       "deploy_spec": {
         "as_of": "2026-10-26",
@@ -38082,8 +38083,8 @@
         "Flux (Fluid)"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -38249,8 +38250,8 @@
         "OpenCode"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -38319,7 +38320,7 @@
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-21T19:58:31.000Z",
+      "last_activity_at": "2026-11-28T15:15:50.000Z",
       "github_stars": 172,
       "verified_install": true,
       "verification_status": "Unverified",
@@ -38336,8 +38337,8 @@
         "DeFiLlama"
       ],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-07-21",
       "deploy_spec": {
         "as_of": "2026-07-21",
@@ -38435,8 +38436,8 @@
         "Smithery"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-16",
@@ -38571,8 +38572,8 @@
         "Codex CLI"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-14",
@@ -38695,8 +38696,8 @@
         "Windsurf"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-10-19",
       "deploy_spec": {
         "as_of": "2026-10-19",
@@ -38845,8 +38846,8 @@
         "Next.js"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -39107,8 +39108,8 @@
       ],
       "supported_integrations": [],
       "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -39202,8 +39203,8 @@
         "Cursor"
       ],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-11-23",
@@ -39285,8 +39286,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -39360,8 +39361,8 @@
         "RLUSD"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -39413,8 +39414,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 98.9,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -39731,8 +39732,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-07-20",
@@ -39797,8 +39798,8 @@
       "deployment_options": [],
       "supported_integrations": [],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -39880,8 +39881,8 @@
         "Cursor"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-16",
       "deploy_spec": {
         "as_of": "2026-11-16",
@@ -40114,8 +40115,8 @@
         "Telegram"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -40186,8 +40187,8 @@
         "ENS"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -40257,8 +40258,8 @@
         "OpenClaw"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": null,
       "install": null,
@@ -40699,7 +40700,7 @@
       "trust_score": 77,
       "trust_tier": "High",
       "provisional": false,
-      "liveness": "Active",
+      "liveness": "Recent",
       "last_activity_at": "2026-10-30T07:07:04.000Z",
       "github_stars": 180,
       "verified_install": false,
@@ -40718,8 +40719,8 @@
         "Bitget Wallet API"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -40800,7 +40801,7 @@
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-28T05:18:19.000Z",
+      "last_activity_at": "2026-11-28T21:07:18.000Z",
       "github_stars": 391,
       "verified_install": true,
       "verification_status": "Unverified",
@@ -40817,8 +40818,8 @@
         "ChatGPT Desktop"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-16",
       "deploy_spec": {
         "as_of": "2026-11-16",
@@ -41295,8 +41296,8 @@
         "Bittensor"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-16",
       "deploy_spec": {
         "as_of": "2026-11-16",
@@ -41386,7 +41387,7 @@
       ],
       "status": "Early",
       "open_source_status": "Yes",
-      "trust_score": 77,
+      "trust_score": 87,
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Active",
@@ -41415,8 +41416,8 @@
         "x402"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -41450,7 +41451,7 @@
       "custody_as_of": null,
       "date_added": "2026-06-16",
       "detail_url": "https://satohub.ai/resources/cryptocurrency-cv",
-      "trust_score_delta_7d": -10
+      "trust_score_delta_7d": 0
     },
     {
       "slug": "daydreams",
@@ -41741,8 +41742,8 @@
       ],
       "status": "Early",
       "open_source_status": "Yes",
-      "trust_score": 55,
-      "trust_tier": "Medium",
+      "trust_score": 70,
+      "trust_tier": "High",
       "provisional": false,
       "liveness": "Quiet",
       "last_activity_at": "2026-05-18T14:09:56.000Z",
@@ -41764,9 +41765,9 @@
         "ElizaOS",
         "Windsurf"
       ],
-      "observed_success_pct": 97.8,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 96.7,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-16",
       "deploy_spec": {
         "as_of": "2026-11-16",
@@ -41823,7 +41824,7 @@
       "custody_as_of": "2026-11-10T20:24:17.840Z",
       "date_added": "2026-06-16",
       "detail_url": "https://satohub.ai/resources/emblem-agent-skills",
-      "trust_score_delta_7d": -15
+      "trust_score_delta_7d": 0
     },
     {
       "slug": "franklin-blockrun",
@@ -41863,7 +41864,7 @@
       "trust_tier": "High",
       "provisional": false,
       "liveness": "Active",
-      "last_activity_at": "2026-11-28T03:29:47.000Z",
+      "last_activity_at": "2026-11-28T16:54:53.000Z",
       "github_stars": 569,
       "verified_install": true,
       "verification_status": "Unverified",
@@ -41879,8 +41880,8 @@
         "BlockRun gateway"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-10-15",
       "deploy_spec": {
         "as_of": "2026-10-15",
@@ -41985,9 +41986,9 @@
         "Slack",
         "Lark"
       ],
-      "observed_success_pct": 92.3,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_success_pct": 92.2,
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-09",
       "deploy_spec": {
         "as_of": "2026-11-09",
@@ -42425,8 +42426,8 @@
         "Mastercard"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-11-16",
       "deploy_spec": {
         "as_of": "2026-11-16",
@@ -42537,8 +42538,8 @@
         "Docker"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": "2026-10-26",
       "deploy_spec": {
         "as_of": "2026-10-26",
@@ -42671,8 +42672,8 @@
         "Alchemy"
       ],
       "observed_success_pct": 100,
-      "observed_days": 91,
-      "observed_window_start": "2026-08-30",
+      "observed_days": 90,
+      "observed_window_start": "2026-08-31",
       "install_verified_at": null,
       "deploy_spec": {
         "as_of": "2026-09-14",
@@ -42915,7 +42916,7 @@
       "verification_status": "Self-Reported",
       "liveness_status": "Unknown",
       "onchain": {
-        "checked_at": "2026-11-28T07:26:14.531+00:00",
+        "checked_at": "2026-11-29T05:58:37.516+00:00",
         "erc8004_registered": true,
         "erc8004_agent_id": null,
         "mcp_live": false,
@@ -42965,7 +42966,7 @@
       "verification_status": "Self-Reported",
       "liveness_status": "Unknown",
       "onchain": {
-        "checked_at": "2026-11-28T07:26:12.693+00:00",
+        "checked_at": "2026-11-29T05:58:36.113+00:00",
         "erc8004_registered": false,
         "erc8004_agent_id": null,
         "mcp_live": false,

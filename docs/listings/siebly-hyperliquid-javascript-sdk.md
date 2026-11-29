@@ -19,7 +19,7 @@ Sato Score: **⬡ 69** (Medium), +1 over 7 days — a measure of how open, activ
 - **Creator:** Siebly
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 3 days ago
+- **Activity:** Active — last activity 4 days ago
 - **GitHub stars:** 4
 
 ## What we checked
@@ -33,6 +33,6 @@ Sato Score: **⬡ 69** (Medium), +1 over 7 days — a measure of how open, activ
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `siebly-hyperliquid-javascript-sdk`. https://satohub.ai/resources/siebly-hyperliquid-javascript-sdk — retrieved 2026-11-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `siebly-hyperliquid-javascript-sdk`. https://satohub.ai/resources/siebly-hyperliquid-javascript-sdk — retrieved 2026-11-29.
 
 [← All layers](../index.md)

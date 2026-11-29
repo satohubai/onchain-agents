@@ -21,7 +21,7 @@ Sato Score: **⬡ 63** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Pump.fun
 - **Open source:** Unknown
 - **Status:** Active
-- **Activity:** Active — last activity today
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 492
 
 ## What we checked
@@ -35,6 +35,6 @@ Sato Score: **⬡ 63** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `pump-fun`. https://satohub.ai/resources/pump-fun — retrieved 2026-11-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `pump-fun`. https://satohub.ai/resources/pump-fun — retrieved 2026-11-29.
 
 [← All layers](../index.md)

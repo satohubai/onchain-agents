@@ -35,6 +35,6 @@ Sato Score: **⬡ 75** (High), -1 over 7 days — a measure of how open, active 
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `mpp-services-directory`. https://satohub.ai/resources/mpp-services-directory — retrieved 2026-11-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `mpp-services-directory`. https://satohub.ai/resources/mpp-services-directory — retrieved 2026-11-29.
 
 [← All layers](../index.md)

@@ -36,6 +36,6 @@ Sato Score: not scored (non-product listing) — a measure of how open, active a
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `messari`. https://satohub.ai/resources/messari — retrieved 2026-11-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `messari`. https://satohub.ai/resources/messari — retrieved 2026-11-29.
 
 [← All layers](../index.md)

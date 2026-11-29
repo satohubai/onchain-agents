@@ -36,6 +36,6 @@ Sato Score: **⬡ 83** (High), +1 over 7 days — a measure of how open, active 
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `402registry`. https://satohub.ai/resources/402registry — retrieved 2026-11-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `402registry`. https://satohub.ai/resources/402registry — retrieved 2026-11-29.
 
 [← All layers](../index.md)

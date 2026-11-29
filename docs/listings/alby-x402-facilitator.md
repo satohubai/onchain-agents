@@ -37,6 +37,6 @@ Sato Score: **⬡ 36** (Low), -8 over 7 days — a measure of how open, active a
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `alby-x402-facilitator`. https://satohub.ai/resources/alby-x402-facilitator — retrieved 2026-11-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `alby-x402-facilitator`. https://satohub.ai/resources/alby-x402-facilitator — retrieved 2026-11-29.
 
 [← All layers](../index.md)

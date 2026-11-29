@@ -22,7 +22,7 @@ Sato Score: **⬡ 60** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Fireblocks
 - **Open source:** Yes
 - **Status:** Unknown
-- **Activity:** Dormant — last activity 14 months ago
+- **Activity:** Dormant — last activity 15 months ago
 - **GitHub stars:** 10
 - **Deploys as:** npm, mcp server
 - **Works with:** Claude Desktop, Cursor
@@ -38,6 +38,6 @@ Sato Score: **⬡ 60** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `fireblocks-mcp`. https://satohub.ai/resources/fireblocks-mcp — retrieved 2026-11-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `fireblocks-mcp`. https://satohub.ai/resources/fireblocks-mcp — retrieved 2026-11-29.
 
 [← All layers](../index.md)

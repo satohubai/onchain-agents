@@ -30,6 +30,6 @@ Sato Score: **⬡ 21** (Low), -12 over 7 days — a measure of how open, active 
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `rugcheck`. https://satohub.ai/resources/rugcheck — retrieved 2026-11-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `rugcheck`. https://satohub.ai/resources/rugcheck — retrieved 2026-11-29.
 
 [← All layers](../index.md)

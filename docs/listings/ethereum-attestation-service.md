@@ -35,6 +35,6 @@ Sato Score: **⬡ 56** (Medium), -5 over 7 days — a measure of how open, activ
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `ethereum-attestation-service`. https://satohub.ai/resources/ethereum-attestation-service — retrieved 2026-11-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `ethereum-attestation-service`. https://satohub.ai/resources/ethereum-attestation-service — retrieved 2026-11-29.
 
 [← All layers](../index.md)

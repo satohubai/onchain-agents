@@ -21,7 +21,7 @@ Sato Score: **⬡ 67** (Medium), -1 over 7 days — a measure of how open, activ
 - **Use cases:** trading
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Active — last activity 4 days ago
+- **Activity:** Active — last activity 5 days ago
 - **GitHub stars:** 56
 - **Works with:** OpenClaw, ClawHub, MCP, Polymarket, Kalshi, Hyperliquid, PyPI, npm
 
@@ -36,6 +36,6 @@ Sato Score: **⬡ 67** (Medium), -1 over 7 days — a measure of how open, activ
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `simmer`. https://satohub.ai/resources/simmer — retrieved 2026-11-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `simmer`. https://satohub.ai/resources/simmer — retrieved 2026-11-29.
 
 [← All layers](../index.md)

@@ -21,7 +21,7 @@ Sato Score: **⬡ 67** (Medium), +10 over 7 days — a measure of how open, acti
 - **Creator:** OpenGradient
 - **Open source:** Partial
 - **Status:** Beta
-- **Activity:** Active — last activity 5 days ago
+- **Activity:** Active — last activity 6 days ago
 - **GitHub stars:** 100
 
 ## What we checked
@@ -35,6 +35,6 @@ Sato Score: **⬡ 67** (Medium), +10 over 7 days — a measure of how open, acti
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `opengradient`. https://satohub.ai/resources/opengradient — retrieved 2026-11-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `opengradient`. https://satohub.ai/resources/opengradient — retrieved 2026-11-29.
 
 [← All layers](../index.md)

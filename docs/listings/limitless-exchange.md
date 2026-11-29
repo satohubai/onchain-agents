@@ -35,6 +35,6 @@ Sato Score: **⬡ 56** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `limitless-exchange`. https://satohub.ai/resources/limitless-exchange — retrieved 2026-11-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `limitless-exchange`. https://satohub.ai/resources/limitless-exchange — retrieved 2026-11-29.
 
 [← All layers](../index.md)

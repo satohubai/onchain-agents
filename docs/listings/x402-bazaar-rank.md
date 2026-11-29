@@ -32,6 +32,6 @@ Sato Score: **⬡ 60** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `x402-bazaar-rank`. https://satohub.ai/resources/x402-bazaar-rank — retrieved 2026-11-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `x402-bazaar-rank`. https://satohub.ai/resources/x402-bazaar-rank — retrieved 2026-11-29.
 
 [← All layers](../index.md)
