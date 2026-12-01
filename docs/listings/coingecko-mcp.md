@@ -22,7 +22,7 @@ Sato Score: **⬡ 89** (High) — a measure of how open, active and verifiable t
 - **Creator:** CoinGecko
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 12 days ago
+- **Activity:** Active — last activity 13 days ago
 - **GitHub stars:** 59
 - **Deploys as:** Hosted API (free keyless + Pro key, Streamable HTTP/SSE), npm (local, Pro/Demo key), Hosted remote server (free keyless), Hosted remote server (Pro API key), Streamable HTTP (/mcp), SSE (/sse), Local via npm (@coingecko/coingecko-mcp, Pro or Demo API key)
 - **Works with:** Claude Web, Claude Desktop, Claude Code, Cursor, VS Code, OpenAI Codex, AWS Kiro, Google Antigravity, OpenClaw, Notion
@@ -51,6 +51,6 @@ claude mcp add --transport http coingecko https://mcp.api.coingecko.com/mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `coingecko-mcp`. https://satohub.ai/resources/coingecko-mcp — retrieved 2026-11-29.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `coingecko-mcp`. https://satohub.ai/resources/coingecko-mcp — retrieved 2026-12-01.
 
 [← All layers](../index.md)

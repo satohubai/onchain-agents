@@ -39,7 +39,7 @@ npx -y crypto-quant-signal-mcp
 - **License:** MIT
 - **MCP native:** yes
 - **Deploy status:** unknown
-- **As of:** 2026-11-23
+- **As of:** 2026-11-30
 
 ## What we checked
 
@@ -52,6 +52,6 @@ npx -y crypto-quant-signal-mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `algovault-quant-signal-mcp`. https://satohub.ai/resources/algovault-quant-signal-mcp — retrieved 2026-11-29.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `algovault-quant-signal-mcp`. https://satohub.ai/resources/algovault-quant-signal-mcp — retrieved 2026-12-01.
 
 [← All layers](../index.md)

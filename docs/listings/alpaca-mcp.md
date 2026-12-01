@@ -22,7 +22,7 @@ Sato Score: **⬡ 71** (High), +1 over 7 days — a measure of how open, active 
 - **Creator:** Alpaca
 - **Open source:** Unknown
 - **Status:** Active
-- **Activity:** Active — last activity 5 days ago
+- **Activity:** Active — last activity 6 days ago
 - **GitHub stars:** 1.1k
 - **Deploys as:** PyPI (uvx/pipx, stdio), Docker, PyPI (uvx), stdio
 - **Works with:** Claude Desktop, Claude Code, Cursor, VS Code, PyCharm, Antigravity CLI
@@ -39,7 +39,7 @@ uvx alpaca-mcp-server
 - **License:** MIT
 - **MCP native:** yes
 - **Deploy status:** unknown
-- **As of:** 2026-11-23
+- **As of:** 2026-11-30
 
 ## What we checked
 
@@ -52,6 +52,6 @@ uvx alpaca-mcp-server
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `alpaca-mcp`. https://satohub.ai/resources/alpaca-mcp — retrieved 2026-11-29.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `alpaca-mcp`. https://satohub.ai/resources/alpaca-mcp — retrieved 2026-12-01.
 
 [← All layers](../index.md)

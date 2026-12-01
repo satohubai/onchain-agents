@@ -22,7 +22,7 @@ Sato Score: **⬡ 55** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Hashgraph Online
 - **Open source:** Unknown
 - **Status:** Active
-- **Activity:** Recent — last activity 1 month ago
+- **Activity:** Recent — last activity 2 months ago
 - **GitHub stars:** 13
 - **Deploys as:** npx / pnpm (stdio or HTTP modes), npm package, Streamable HTTP, legacy HTTP + SSE, CodeSandbox
 
@@ -38,7 +38,7 @@ npx @hol-org/hashnet-mcp --stdio
 - **License:** Apache-2.0
 - **MCP native:** yes
 - **Deploy status:** unknown
-- **As of:** 2026-11-23
+- **As of:** 2026-11-30
 
 ## What we checked
 
@@ -51,6 +51,6 @@ npx @hol-org/hashnet-mcp --stdio
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hashnet-mcp`. https://satohub.ai/resources/hashnet-mcp — retrieved 2026-11-29.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hashnet-mcp`. https://satohub.ai/resources/hashnet-mcp — retrieved 2026-12-01.
 
 [← All layers](../index.md)

@@ -9,7 +9,7 @@ layout: "default"
 
 Anthropic's open standard for connecting AI systems to external tools and data sources.
 
-Sato Score: **⬡ 89** (High), +2 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 89** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -22,7 +22,7 @@ Sato Score: **⬡ 89** (High), +2 over 7 days — a measure of how open, active 
 - **Creator:** David Soria Parra and Justin Spahr-Summers
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 4 days ago
+- **Activity:** Active — last activity 5 days ago
 - **GitHub stars:** 9.8k
 - **Deploys as:** Self-hosted, Hosted, MCP server
 - **Works with:** Claude, ChatGPT, Visual Studio Code, Cursor, MCPJam
@@ -38,6 +38,6 @@ Sato Score: **⬡ 89** (High), +2 over 7 days — a measure of how open, active 
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `model-context-protocol`. https://satohub.ai/resources/model-context-protocol — retrieved 2026-11-29.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `model-context-protocol`. https://satohub.ai/resources/model-context-protocol — retrieved 2026-12-01.
 
 [← All layers](../index.md)

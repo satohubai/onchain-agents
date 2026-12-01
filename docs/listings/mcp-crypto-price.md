@@ -22,7 +22,7 @@ Sato Score: **⬡ 67** (Medium) — a measure of how open, active and verifiable
 - **Creator:** truss44
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 5 days ago
+- **Activity:** Active — last activity 6 days ago
 - **GitHub stars:** 42
 - **Deploys as:** npm, Streamable HTTP (self-hosted)
 - **Works with:** Claude Desktop
@@ -39,7 +39,7 @@ npx -y mcp-crypto-price
 - **License:** MIT
 - **MCP native:** yes
 - **Deploy status:** unknown
-- **As of:** 2026-11-23
+- **As of:** 2026-11-30
 
 ## What we checked
 
@@ -52,6 +52,6 @@ npx -y mcp-crypto-price
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `mcp-crypto-price`. https://satohub.ai/resources/mcp-crypto-price — retrieved 2026-11-29.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `mcp-crypto-price`. https://satohub.ai/resources/mcp-crypto-price — retrieved 2026-12-01.
 
 [← All layers](../index.md)

@@ -1,0 +1,35 @@
+---
+title: "Lianxiaozhi MCP (链小知区块链) — Sato Hub index"
+description: "Lianxiaozhi MCP (链小知区块链) is an MCP server."
+canonical: "https://satohub.ai/resources/lianxiaozhi-mcp"
+layout: "default"
+---
+
+# Lianxiaozhi MCP (链小知区块链)
+
+Lianxiaozhi MCP (链小知区块链) is an MCP server.
+
+Sato Score: **⬡ 55** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+
+## Facts
+
+- **Category:** MCP
+- **Type:** Tool/Service
+- **Standards:** mcp
+- **Interfaces:** mcp, api
+- **Open source:** Unknown
+- **Status:** Unknown
+
+## What we checked
+
+- Verification status: **Self-Reported**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
+
+## Links
+
+[Website](https://lianxiaozhi.com/) · [Docs](https://lianxiaozhi.com/agent) · [Sato Hub page ↗](https://satohub.ai/resources/lianxiaozhi-mcp?utm_source=github&utm_medium=index&utm_campaign=onchain-agents)
+
+## Cite
+
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lianxiaozhi-mcp`. https://satohub.ai/resources/lianxiaozhi-mcp — retrieved 2026-12-01.
+
+[← All layers](../index.md)

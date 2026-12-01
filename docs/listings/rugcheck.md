@@ -9,7 +9,7 @@ layout: "default"
 
 Public Solana token-report API: mint and freeze authority, metadata mutability, LP lockers and insider graphs, with a published OpenAPI document.
 
-Sato Score: **⬡ 21** (Low), -12 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 33** (Low) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -21,7 +21,7 @@ Sato Score: **⬡ 21** (Low), -12 over 7 days — a measure of how open, active 
 
 ## What we checked
 
-- Live endpoint probed by us: 97.1% of our checks succeeded over 68 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 95.7% of our checks succeeded over 69 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Unverified**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -30,6 +30,6 @@ Sato Score: **⬡ 21** (Low), -12 over 7 days — a measure of how open, active 
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `rugcheck`. https://satohub.ai/resources/rugcheck — retrieved 2026-11-29.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `rugcheck`. https://satohub.ai/resources/rugcheck — retrieved 2026-12-01.
 
 [← All layers](../index.md)
