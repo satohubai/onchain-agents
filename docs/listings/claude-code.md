@@ -22,8 +22,8 @@ Sato Score: **⬡ 84** (High) — a measure of how open, active and verifiable t
 - **Creator:** Anthropic
 - **Open source:** No
 - **Status:** Active
-- **Activity:** Active — last activity 5 days ago
-- **GitHub stars:** 156.9k
+- **Activity:** Active — last activity today
+- **GitHub stars:** 157.8k
 - **Deploys as:** npm
 - **Works with:** Model Context Protocol, GitHub, VS Code, JetBrains, Slack
 
@@ -53,6 +53,6 @@ npm install -g @anthropic-ai/claude-code
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `claude-code`. https://satohub.ai/resources/claude-code — retrieved 2026-12-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `claude-code`. https://satohub.ai/resources/claude-code — retrieved 2026-12-02.
 
 [← All layers](../index.md)

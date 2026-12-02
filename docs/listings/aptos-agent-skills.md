@@ -9,7 +9,7 @@ layout: "default"
 
 Official Aptos Labs skill pack giving Claude Code, Cursor, and Copilot deep Aptos/Move expertise.
 
-Sato Score: **⬡ 58** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 73** (High), +15 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -19,7 +19,7 @@ Sato Score: **⬡ 58** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Aptos Labs
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Quiet — last activity 4 months ago
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 21
 - **Works with:** Claude Code, Cursor, GitHub Copilot
 
@@ -47,6 +47,6 @@ npx skills add aptos-labs/aptos-agent-skills
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `aptos-agent-skills`. https://satohub.ai/resources/aptos-agent-skills — retrieved 2026-12-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `aptos-agent-skills`. https://satohub.ai/resources/aptos-agent-skills — retrieved 2026-12-02.
 
 [← All layers](../index.md)

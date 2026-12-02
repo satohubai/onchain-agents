@@ -23,7 +23,7 @@ Sato Score: **⬡ 58** (Medium) — a measure of how open, active and verifiable
 - **Open source:** Partial
 - **Status:** Active
 - **Activity:** Dormant — last activity 20 months ago
-- **GitHub stars:** 52
+- **GitHub stars:** 53
 - **Deploys as:** Self-hosted, Docker, MCP server
 - **Works with:** OpenAI, Injective MCP Server, Helix, Injective Trader SDK, LangChain, CrewAI, Exchange Precompile
 
@@ -54,6 +54,6 @@ pip install -r requirements.txt
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `injective-agents`. https://satohub.ai/resources/injective-agents — retrieved 2026-12-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `injective-agents`. https://satohub.ai/resources/injective-agents — retrieved 2026-12-02.
 
 [← All layers](../index.md)

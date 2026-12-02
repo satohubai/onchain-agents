@@ -9,7 +9,7 @@ layout: "default"
 
 MCP server bridging AI assistants to the x402 micropayment protocol on Solana, so agents can discover and pay for services in USDC.
 
-Sato Score: **⬡ 42** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 43** (Medium), +1 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -19,11 +19,11 @@ Sato Score: **⬡ 42** (Medium) — a measure of how open, active and verifiable
 - **Open source:** Yes
 - **Status:** Early
 - **Activity:** Quiet — last activity 9 months ago
-- **GitHub stars:** 7
+- **GitHub stars:** 10
 
 ## What we checked
 
-- Live endpoint probed by us: 71.1% of our checks succeeded over 90 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 73.3% of our checks succeeded over 90 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Unverified**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -32,6 +32,6 @@ Sato Score: **⬡ 42** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `solx402-mcp-server`. https://satohub.ai/resources/solx402-mcp-server — retrieved 2026-12-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `solx402-mcp-server`. https://satohub.ai/resources/solx402-mcp-server — retrieved 2026-12-02.
 
 [← All layers](../index.md)

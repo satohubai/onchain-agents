@@ -1,0 +1,35 @@
+---
+title: "Quote.Trade MCP Adapter — Sato Hub index"
+description: "Quote.Trade MCP Adapter is an MCP server."
+canonical: "https://satohub.ai/resources/quote-trade-mcp-adapter"
+layout: "default"
+---
+
+# Quote.Trade MCP Adapter
+
+Quote.Trade MCP Adapter is an MCP server.
+
+Sato Score: **⬡ 48** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+
+## Facts
+
+- **Category:** MCP
+- **Type:** Tool/Service
+- **Standards:** mcp
+- **Interfaces:** mcp
+- **Open source:** Unknown
+- **Status:** Unknown
+
+## What we checked
+
+- Verification status: **Self-Reported**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
+
+## Links
+
+[Website](https://quote.trade/) · [Sato Hub page ↗](https://satohub.ai/resources/quote-trade-mcp-adapter?utm_source=github&utm_medium=index&utm_campaign=onchain-agents)
+
+## Cite
+
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `quote-trade-mcp-adapter`. https://satohub.ai/resources/quote-trade-mcp-adapter — retrieved 2026-12-02.
+
+[← All layers](../index.md)

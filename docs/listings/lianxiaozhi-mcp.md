@@ -9,7 +9,7 @@ layout: "default"
 
 Lianxiaozhi MCP (链小知区块链) is an MCP server.
 
-Sato Score: **⬡ 55** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 59** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -19,6 +19,7 @@ Sato Score: **⬡ 55** (Medium) — a measure of how open, active and verifiable
 - **Interfaces:** mcp, api
 - **Open source:** Unknown
 - **Status:** Unknown
+- **Works with:** Claude Code, Codex, MCP, RSS, REST API, OpenAPI
 
 ## What we checked
 
@@ -30,6 +31,6 @@ Sato Score: **⬡ 55** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lianxiaozhi-mcp`. https://satohub.ai/resources/lianxiaozhi-mcp — retrieved 2026-12-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lianxiaozhi-mcp`. https://satohub.ai/resources/lianxiaozhi-mcp — retrieved 2026-12-02.
 
 [← All layers](../index.md)

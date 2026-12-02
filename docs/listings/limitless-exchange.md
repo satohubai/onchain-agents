@@ -22,11 +22,11 @@ Sato Score: **⬡ 56** (Medium) — a measure of how open, active and verifiable
 - **Open source:** Partial
 - **Status:** Active
 - **Activity:** Recent — last activity 1 month ago
-- **GitHub stars:** 7
+- **GitHub stars:** 8
 
 ## What we checked
 
-- Live endpoint probed by us: 100% of our checks succeeded over 46 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 100% of our checks succeeded over 48 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Self-Reported**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -35,6 +35,6 @@ Sato Score: **⬡ 56** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `limitless-exchange`. https://satohub.ai/resources/limitless-exchange — retrieved 2026-12-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `limitless-exchange`. https://satohub.ai/resources/limitless-exchange — retrieved 2026-12-02.
 
 [← All layers](../index.md)

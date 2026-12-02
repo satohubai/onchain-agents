@@ -9,7 +9,7 @@ layout: "default"
 
 Open-source kit that gives an always-on agent (built for Grok Bot) its own Base and Solana wallet, with spending limits its owner sets and Sato Hub checks before it spends.
 
-Sato Score: **⬡ 74** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 64** (Medium), -10 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -19,14 +19,14 @@ Sato Score: **⬡ 74** (High) — a measure of how open, active and verifiable t
 - **Creator:** Sato Hub
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Recent — last activity 30 days ago
-- **GitHub stars:** 1
+- **Activity:** Recent — last activity 1 month ago
+- **GitHub stars:** 3
 - **Deploys as:** Self-hosted, Grok Bot, Any always-on machine (Node 20.18+)
 - **Works with:** Grok Bot, x402, ERC-8004, Sato Hub, Jupiter, Bitrefill, Solana Pay, EIP-681, MCP
 
 ## What we checked
 
-- Live endpoint probed by us: 98% of our checks succeeded over 50 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 98.1% of our checks succeeded over 52 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Unverified**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -35,6 +35,6 @@ Sato Score: **⬡ 74** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `sato-agent`. https://satohub.ai/resources/sato-agent — retrieved 2026-12-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `sato-agent`. https://satohub.ai/resources/sato-agent — retrieved 2026-12-02.
 
 [← All layers](../index.md)

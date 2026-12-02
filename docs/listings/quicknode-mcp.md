@@ -23,7 +23,7 @@ Sato Score: **⬡ 35** (Low) — a measure of how open, active and verifiable th
 - **Open source:** No
 - **Status:** Active
 - **Deploys as:** Hosted API (remote MCP over OAuth), API key (CI/CD, non-interactive), API key (CI/CD and non-interactive)
-- **Works with:** ChatGPT, Codex, Claude Code, Claude Desktop, Cursor, VS Code, Windsurf, Zed
+- **Works with:** ChatGPT, Codex, Claude Code, Claude Desktop, Cursor, VS Code, Windsurf, Zed, Grok, Grok Bot
 
 ## Deploy spec
 
@@ -51,6 +51,6 @@ claude mcp add quicknode --transport http https://mcp.quicknode.com/mcp --header
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `quicknode-mcp`. https://satohub.ai/resources/quicknode-mcp — retrieved 2026-12-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `quicknode-mcp`. https://satohub.ai/resources/quicknode-mcp — retrieved 2026-12-02.
 
 [← All layers](../index.md)

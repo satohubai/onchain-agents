@@ -32,6 +32,6 @@ Sato Score: **⬡ 34** (Low), -1 over 7 days — a measure of how open, active a
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `ethskills`. https://satohub.ai/resources/ethskills — retrieved 2026-12-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `ethskills`. https://satohub.ai/resources/ethskills — retrieved 2026-12-02.
 
 [← All layers](../index.md)
