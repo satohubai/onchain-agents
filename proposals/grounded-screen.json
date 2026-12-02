@@ -1,0 +1,10 @@
+{
+  "name": "Grounded Screen",
+  "website_url": "https://extract.sentinelintel.org/screen",
+  "category": "Security Tool",
+  "chains": [
+    "Base"
+  ],
+  "description": "Checks untrusted text for prompt injection and returns a verdict plus the suspicious spans, each with offsets the server verified against the text. Each call is 0.003 USDC on Base.",
+  "relationship": "maintainer"
+}
