@@ -31,6 +31,6 @@ Sato Score: **⬡ 59** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lianxiaozhi-mcp`. https://satohub.ai/resources/lianxiaozhi-mcp — retrieved 2026-12-02.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lianxiaozhi-mcp`. https://satohub.ai/resources/lianxiaozhi-mcp — retrieved 2026-12-03.
 
 [← All layers](../index.md)

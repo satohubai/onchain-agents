@@ -19,7 +19,7 @@ Sato Score: **⬡ 59** (Medium) — a measure of how open, active and verifiable
 - **Creator:** wkalidev
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Quiet — last activity 3 months ago
+- **Activity:** Quiet — last activity 4 months ago
 - **GitHub stars:** 1
 - **Works with:** Claude Desktop, Cursor, Windsurf
 
@@ -49,6 +49,6 @@ npm install @wkalidev/multichain-mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `wkalidev-multichain-mcp`. https://satohub.ai/resources/wkalidev-multichain-mcp — retrieved 2026-12-02.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `wkalidev-multichain-mcp`. https://satohub.ai/resources/wkalidev-multichain-mcp — retrieved 2026-12-03.
 
 [← All layers](../index.md)
