@@ -35,6 +35,6 @@ Sato Score: **⬡ 45** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `phantom-mcp`. https://satohub.ai/resources/phantom-mcp — retrieved 2026-12-03.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `phantom-mcp`. https://satohub.ai/resources/phantom-mcp — retrieved 2026-12-04.
 
 [← All layers](../index.md)

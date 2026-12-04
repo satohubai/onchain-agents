@@ -22,11 +22,11 @@ Sato Score: **⬡ 61** (Medium) — a measure of how open, active and verifiable
 - **Open source:** Partial
 - **Status:** Active
 - **Activity:** Active — last activity today
-- **GitHub stars:** 137
+- **GitHub stars:** 146
 
 ## What we checked
 
-- Live endpoint probed by us: 100% of our checks succeeded over 49 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 100% of our checks succeeded over 50 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Self-Reported**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -35,6 +35,6 @@ Sato Score: **⬡ 61** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `senpi-skills`. https://satohub.ai/resources/senpi-skills — retrieved 2026-12-03.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `senpi-skills`. https://satohub.ai/resources/senpi-skills — retrieved 2026-12-04.
 
 [← All layers](../index.md)

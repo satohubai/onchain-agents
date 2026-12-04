@@ -45,6 +45,6 @@ brickken --version
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `brickken`. https://satohub.ai/resources/brickken — retrieved 2026-12-03.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `brickken`. https://satohub.ai/resources/brickken — retrieved 2026-12-04.
 
 [← All layers](../index.md)

@@ -23,7 +23,7 @@ Sato Score: **⬡ 88** (High) — a measure of how open, active and verifiable t
 - **Open source:** Partial
 - **Status:** Active
 - **Activity:** Active — last activity today
-- **GitHub stars:** 136.6k
+- **GitHub stars:** 137.3k
 - **Deploys as:** Self-hosted, Hosted, npm
 - **Works with:** MCP, VS Code, Cursor, Windsurf, ChatGPT
 
@@ -54,6 +54,6 @@ npm install -g @openai/codex
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `openai-codex`. https://satohub.ai/resources/openai-codex — retrieved 2026-12-03.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `openai-codex`. https://satohub.ai/resources/openai-codex — retrieved 2026-12-04.
 
 [← All layers](../index.md)

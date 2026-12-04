@@ -22,7 +22,7 @@ Sato Score: **⬡ 80** (High) — a measure of how open, active and verifiable t
 - **Creator:** Nodit (Lambda256)
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 23 days ago
+- **Activity:** Active — last activity today
 - **GitHub stars:** 23
 - **Deploys as:** npx (local stdio), Remote MCP (hosted SSE endpoint)
 - **Works with:** Claude Desktop, Claude Code, Cursor, Claude (Web)
@@ -53,6 +53,6 @@ npx @noditlabs/nodit-mcp-server@latest
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `nodit-mcp`. https://satohub.ai/resources/nodit-mcp — retrieved 2026-12-03.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `nodit-mcp`. https://satohub.ai/resources/nodit-mcp — retrieved 2026-12-04.
 
 [← All layers](../index.md)

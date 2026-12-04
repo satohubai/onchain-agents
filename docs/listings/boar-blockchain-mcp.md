@@ -22,7 +22,7 @@ Sato Score: **⬡ 85** (High) — a measure of how open, active and verifiable t
 - **Creator:** Boar Network
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Quiet — last activity 4 months ago
+- **Activity:** Quiet — last activity 5 months ago
 - **GitHub stars:** 12
 - **Deploys as:** Hosted (remote MCP endpoint, no install)
 - **Works with:** Claude Desktop, Claude Code, Cursor, OpenCode, VS Code (GitHub Copilot), Windsurf, Gemini CLI
@@ -51,6 +51,6 @@ claude mcp add boar-blockchain-mcp-basic --transport http --scope project https:
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `boar-blockchain-mcp`. https://satohub.ai/resources/boar-blockchain-mcp — retrieved 2026-12-03.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `boar-blockchain-mcp`. https://satohub.ai/resources/boar-blockchain-mcp — retrieved 2026-12-04.
 
 [← All layers](../index.md)

@@ -9,7 +9,7 @@ layout: "default"
 
 24 modular markdown skill guides teaching AI agents production Ethereum development, from wallets to security.
 
-Sato Score: **⬡ 34** (Low), -1 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 34** (Low), +11 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -32,6 +32,6 @@ Sato Score: **⬡ 34** (Low), -1 over 7 days — a measure of how open, active a
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `ethskills`. https://satohub.ai/resources/ethskills — retrieved 2026-12-03.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `ethskills`. https://satohub.ai/resources/ethskills — retrieved 2026-12-04.
 
 [← All layers](../index.md)

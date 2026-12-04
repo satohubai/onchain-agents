@@ -21,7 +21,7 @@ Sato Score: **⬡ 84** (High) — a measure of how open, active and verifiable t
 - **Use cases:** payments, identity
 - **Open source:** Yes
 - **Status:** Unknown
-- **Activity:** Quiet — last activity 7 months ago
+- **Activity:** Quiet — last activity 8 months ago
 - **GitHub stars:** 3
 - **Deploys as:** npm, hosted SSE, local stdio, Docker
 - **Works with:** Claude, Cursor, GPT, Windsurf, LangChain, CrewAI, Vertex AI, AutoGen, BeeAI
@@ -51,6 +51,6 @@ npm install -g merx
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `merx-mcp`. https://satohub.ai/resources/merx-mcp — retrieved 2026-12-03.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `merx-mcp`. https://satohub.ai/resources/merx-mcp — retrieved 2026-12-04.
 
 [← All layers](../index.md)

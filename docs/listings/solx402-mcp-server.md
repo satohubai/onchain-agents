@@ -18,12 +18,12 @@ Sato Score: **⬡ 43** (Medium), +1 over 7 days — a measure of how open, activ
 - **Chains:** Solana
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Quiet — last activity 9 months ago
+- **Activity:** Quiet — last activity 10 months ago
 - **GitHub stars:** 10
 
 ## What we checked
 
-- Live endpoint probed by us: 74.4% of our checks succeeded over 90 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 75.6% of our checks succeeded over 90 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Unverified**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -32,6 +32,6 @@ Sato Score: **⬡ 43** (Medium), +1 over 7 days — a measure of how open, activ
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `solx402-mcp-server`. https://satohub.ai/resources/solx402-mcp-server — retrieved 2026-12-03.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `solx402-mcp-server`. https://satohub.ai/resources/solx402-mcp-server — retrieved 2026-12-04.
 
 [← All layers](../index.md)

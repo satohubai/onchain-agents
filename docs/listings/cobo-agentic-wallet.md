@@ -53,6 +53,6 @@ cobo skill install all --scope local
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `cobo-agentic-wallet`. https://satohub.ai/resources/cobo-agentic-wallet — retrieved 2026-12-03.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `cobo-agentic-wallet`. https://satohub.ai/resources/cobo-agentic-wallet — retrieved 2026-12-04.
 
 [← All layers](../index.md)

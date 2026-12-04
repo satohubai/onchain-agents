@@ -52,6 +52,6 @@ npm install -g openclaw@latest
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `openclaw`. https://satohub.ai/resources/openclaw — retrieved 2026-12-03.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `openclaw`. https://satohub.ai/resources/openclaw — retrieved 2026-12-04.
 
 [← All layers](../index.md)

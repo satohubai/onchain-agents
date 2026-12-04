@@ -9,7 +9,7 @@ layout: "default"
 
 Hosted MCP endpoint for natural-language queries over Bitquery's trading, OHLC, and token-economics datasets.
 
-Sato Score: **⬡ 26** (Low), +1 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 26** (Low) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -50,6 +50,6 @@ claude mcp add bitquery -- npx -y mcp-remote https://mcp.bitquery.io/mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `bitquery-mcp`. https://satohub.ai/resources/bitquery-mcp — retrieved 2026-12-03.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `bitquery-mcp`. https://satohub.ai/resources/bitquery-mcp — retrieved 2026-12-04.
 
 [← All layers](../index.md)
