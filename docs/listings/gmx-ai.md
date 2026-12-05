@@ -15,13 +15,13 @@ Sato Score: **⬡ 75** (High) — a measure of how open, active and verifiable t
 
 - **Category:** Skill Repo
 - **Type:** Tool/Service
-- **Chains:** Arbitrum, Avalanche
+- **Chains:** Arbitrum, Avalanche, MegaETH
 - **Interfaces:** sdk, rest-api, plugin
 - **Use cases:** trading, build
 - **Creator:** GMX
 - **Open source:** Yes
 - **Status:** Unknown
-- **Activity:** Active — last activity 7 days ago
+- **Activity:** Active — last activity 8 days ago
 - **GitHub stars:** 11
 - **Deploys as:** npm, Claude Code plugin, Vercel Skills CLI
 - **Works with:** Claude Code, Vercel Skills CLI, viem, @gmx-io/sdk
@@ -52,6 +52,6 @@ Sato Score: **⬡ 75** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `gmx-ai`. https://satohub.ai/resources/gmx-ai — retrieved 2026-12-04.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `gmx-ai`. https://satohub.ai/resources/gmx-ai — retrieved 2026-12-05.
 
 [← All layers](../index.md)

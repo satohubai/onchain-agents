@@ -53,6 +53,6 @@ npm install && npm run build
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `solanashield-mcp`. https://satohub.ai/resources/solanashield-mcp — retrieved 2026-12-04.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `solanashield-mcp`. https://satohub.ai/resources/solanashield-mcp — retrieved 2026-12-05.
 
 [← All layers](../index.md)

@@ -22,7 +22,7 @@ Sato Score: **⬡ 85** (High), +10 over 7 days — a measure of how open, active
 - **Creator:** legendaryabhi
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Active — last activity 3 days ago
+- **Activity:** Active — last activity 4 days ago
 - **GitHub stars:** 139
 - **Deploys as:** npx
 - **Works with:** Claude Code, Gemini CLI, Cursor, Kiro, Codex, Antigravity, OpenCode, AdaL, OpenClaw
@@ -52,6 +52,6 @@ npx agent-skills-hub
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `agent-skills-hub`. https://satohub.ai/resources/agent-skills-hub — retrieved 2026-12-04.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `agent-skills-hub`. https://satohub.ai/resources/agent-skills-hub — retrieved 2026-12-05.
 
 [← All layers](../index.md)

@@ -20,7 +20,7 @@ Sato Score: **⬡ 62** (Medium), +15 over 7 days — a measure of how open, acti
 - **Interfaces:** mcp
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 2 days ago
+- **Activity:** Active — last activity 3 days ago
 - **GitHub stars:** 13
 
 ## Deploy spec
@@ -51,6 +51,6 @@ npm run build
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `xrpl-mcp`. https://satohub.ai/resources/xrpl-mcp — retrieved 2026-12-04.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `xrpl-mcp`. https://satohub.ai/resources/xrpl-mcp — retrieved 2026-12-05.
 
 [← All layers](../index.md)

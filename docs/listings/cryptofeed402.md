@@ -1,0 +1,38 @@
+---
+title: "cryptofeed402 — Sato Hub index"
+description: "cryptofeed402 is a data service for agents on Base."
+canonical: "https://satohub.ai/resources/cryptofeed402"
+layout: "default"
+---
+
+# cryptofeed402
+
+cryptofeed402 is a data service for agents on Base.
+
+Sato Score: **⬡ 79** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+
+## Facts
+
+- **Category:** Data Tool
+- **Type:** Tool/Service
+- **Chains:** Base
+- **Standards:** mcp, x402
+- **Interfaces:** mcp, api
+- **Open source:** Yes
+- **Status:** Early
+- **Activity:** Recent — last activity 1 month ago
+- **GitHub stars:** 0
+
+## What we checked
+
+- Verification status: **Self-Reported**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
+
+## Links
+
+[Website](https://cryptofeed402.site) · [Docs](https://cryptofeed402.site/llms.txt) · [GitHub](https://github.com/stovepipes55-jpg/-cryptofeed402-mcp-) · [Sato Hub page ↗](https://satohub.ai/resources/cryptofeed402?utm_source=github&utm_medium=index&utm_campaign=onchain-agents)
+
+## Cite
+
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `cryptofeed402`. https://satohub.ai/resources/cryptofeed402 — retrieved 2026-12-05.
+
+[← All layers](../index.md)

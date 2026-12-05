@@ -9,7 +9,7 @@ layout: "default"
 
 Hosted MCP exposing 375+ crypto tools spanning market data, DeFi analytics, security scans, and wallet data.
 
-Sato Score: **⬡ 67** (Medium), +2 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 67** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -50,6 +50,6 @@ claude mcp add --transport http hive "https://mcp.hiveintelligence.xyz/mcp" --he
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hive-intelligence-mcp`. https://satohub.ai/resources/hive-intelligence-mcp — retrieved 2026-12-04.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hive-intelligence-mcp`. https://satohub.ai/resources/hive-intelligence-mcp — retrieved 2026-12-05.
 
 [← All layers](../index.md)

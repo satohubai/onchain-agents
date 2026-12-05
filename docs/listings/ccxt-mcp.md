@@ -52,6 +52,6 @@ npm install -g @lazydino/ccxt-mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `ccxt-mcp`. https://satohub.ai/resources/ccxt-mcp — retrieved 2026-12-04.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `ccxt-mcp`. https://satohub.ai/resources/ccxt-mcp — retrieved 2026-12-05.
 
 [← All layers](../index.md)

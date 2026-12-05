@@ -22,8 +22,8 @@ Sato Score: **⬡ 72** (High), +10 over 7 days — a measure of how open, active
 - **Creator:** mcpdotdirect
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity today
-- **GitHub stars:** 379
+- **Activity:** Active — last activity 1 day ago
+- **GitHub stars:** 381
 
 ## Deploy spec
 
@@ -51,6 +51,6 @@ npx @mcpdotdirect/evm-mcp-server
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `evm-mcp-server`. https://satohub.ai/resources/evm-mcp-server — retrieved 2026-12-04.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `evm-mcp-server`. https://satohub.ai/resources/evm-mcp-server — retrieved 2026-12-05.
 
 [← All layers](../index.md)
