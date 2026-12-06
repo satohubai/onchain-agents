@@ -1,0 +1,8 @@
+{
+  "name": "Spley Labs x402 Data API",
+  "github_url": "https://github.com/spleyapp/spley-x402-data-api",
+  "category": "API / SDK",
+  "chains": ["Base", "Solana", "Arbitrum", "Polygon"],
+  "description": "Self-hostable HTTP 402 data API gateway (Cloudflare Workers, Deno, Docker) settling USDC on Base, Solana, Arbitrum, and Polygon via PayAI for YouTube transcripts, Shopify catalogs, app store reviews, ATS tech jobs, and SEC Form D filings. Paired with MIT MCP server spleyapp/spley-mcp-data-apis.",
+  "relationship": "maintainer"
+}
