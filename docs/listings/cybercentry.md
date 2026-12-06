@@ -9,7 +9,7 @@ layout: "default"
 
 Pay-per-use security verification endpoints for AI agents, billed via x402 micropayments.
 
-Sato Score: **⬡ 28** (Low) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 16** (Low), -12 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -33,6 +33,6 @@ Sato Score: **⬡ 28** (Low) — a measure of how open, active and verifiable th
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `cybercentry`. https://satohub.ai/resources/cybercentry — retrieved 2026-12-05.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `cybercentry`. https://satohub.ai/resources/cybercentry — retrieved 2026-12-06.
 
 [← All layers](../index.md)

@@ -9,7 +9,7 @@ layout: "default"
 
 Official Helius MCP server for Solana: wallet, asset, transaction, and chain-state tools via npm package.
 
-Sato Score: **⬡ 51** (Medium), +1 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 51** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -52,6 +52,6 @@ export HELIUS_API_KEY=YOUR_API_KEY
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `helius-mcp`. https://satohub.ai/resources/helius-mcp — retrieved 2026-12-05.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `helius-mcp`. https://satohub.ai/resources/helius-mcp — retrieved 2026-12-06.
 
 [← All layers](../index.md)

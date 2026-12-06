@@ -9,7 +9,7 @@ layout: "default"
 
 cryptofeed402 is a data service for agents on Base.
 
-Sato Score: **⬡ 79** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 83** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -22,6 +22,7 @@ Sato Score: **⬡ 79** (High) — a measure of how open, active and verifiable t
 - **Status:** Early
 - **Activity:** Recent — last activity 1 month ago
 - **GitHub stars:** 0
+- **Deploys as:** hosted, self-hosted
 
 ## What we checked
 
@@ -33,6 +34,6 @@ Sato Score: **⬡ 79** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `cryptofeed402`. https://satohub.ai/resources/cryptofeed402 — retrieved 2026-12-05.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `cryptofeed402`. https://satohub.ai/resources/cryptofeed402 — retrieved 2026-12-06.
 
 [← All layers](../index.md)

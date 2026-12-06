@@ -22,7 +22,7 @@ Sato Score: **⬡ 77** (High) — a measure of how open, active and verifiable t
 - **Creator:** Circle
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 17 days ago
+- **Activity:** Active — last activity 18 days ago
 - **GitHub stars:** 165
 - **Deploys as:** npm, Claude Code plugin
 - **Works with:** Claude Code, Vercel Skills CLI, Cursor, Codex, Windsurf
@@ -52,6 +52,6 @@ npx skills add circlefin/skills
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `circle-skills`. https://satohub.ai/resources/circle-skills — retrieved 2026-12-05.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `circle-skills`. https://satohub.ai/resources/circle-skills — retrieved 2026-12-06.
 
 [← All layers](../index.md)
