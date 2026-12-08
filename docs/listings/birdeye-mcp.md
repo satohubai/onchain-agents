@@ -22,8 +22,8 @@ Sato Score: **⬡ 25** (Low) — a measure of how open, active and verifiable th
 - **Creator:** Birdeye
 - **Open source:** Unknown
 - **Status:** Active
-- **Deploys as:** npm/npx, Hosted API (keyless option)
-- **Works with:** Claude Desktop, Gemini CLI, Cursor
+- **Deploys as:** npm/npx, Hosted API (keyless option), Remote authenticated server (API key)
+- **Works with:** Claude Desktop, Gemini CLI, Cursor, Claude Code, Windsurf, GitHub Copilot (VS Code), OpenAI Codex CLI, Cline, Roo Code, Amazon Q Developer, JetBrains IDEs, Continue
 
 ## Deploy spec
 
@@ -50,6 +50,6 @@ npx -y mcp-remote@0.1.38 https://mcp.birdeye.so/mcp --header "x-api-key:<YOUR_AP
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `birdeye-mcp`. https://satohub.ai/resources/birdeye-mcp — retrieved 2026-12-06.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `birdeye-mcp`. https://satohub.ai/resources/birdeye-mcp — retrieved 2026-12-08.
 
 [← All layers](../index.md)

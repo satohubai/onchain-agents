@@ -21,7 +21,7 @@ Sato Score: **⬡ 71** (High) — a measure of how open, active and verifiable t
 - **Creator:** daydreamsai
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Recent — last activity 1 month ago
+- **Activity:** Recent — last activity 2 months ago
 - **GitHub stars:** 624
 - **Deploys as:** library, self-hosted
 - **Works with:** MCP, Discord, Supabase, OpenAI, Anthropic, Google, Groq, xAI
@@ -38,12 +38,12 @@ npm install @daydreamsai/core @ai-sdk/openai zod
 - **License:** MIT
 - **MCP native:** yes
 - **Deploy status:** verified
-- **As of:** 2026-11-30
+- **As of:** 2026-12-07
 
 ## What we checked
 
-- Install reproduced in an isolated container on 2026-11-30.
-- Live endpoint probed by us: 80% of our checks succeeded over 90 days. That is a success rate of our checks, not the project's uptime.
+- Install reproduced in an isolated container on 2026-12-07.
+- Live endpoint probed by us: 81.1% of our checks succeeded over 90 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Unverified**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -52,6 +52,6 @@ npm install @daydreamsai/core @ai-sdk/openai zod
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `daydreams`. https://satohub.ai/resources/daydreams — retrieved 2026-12-06.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `daydreams`. https://satohub.ai/resources/daydreams — retrieved 2026-12-08.
 
 [← All layers](../index.md)

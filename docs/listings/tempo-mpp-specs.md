@@ -19,8 +19,8 @@ Sato Score: **⬡ 63** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Tempo Labs, Stripe
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 2 days ago
-- **GitHub stars:** 97
+- **Activity:** Active — last activity 3 days ago
+- **GitHub stars:** 98
 
 ## What we checked
 
@@ -33,6 +33,6 @@ Sato Score: **⬡ 63** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `tempo-mpp-specs`. https://satohub.ai/resources/tempo-mpp-specs — retrieved 2026-12-06.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `tempo-mpp-specs`. https://satohub.ai/resources/tempo-mpp-specs — retrieved 2026-12-08.
 
 [← All layers](../index.md)

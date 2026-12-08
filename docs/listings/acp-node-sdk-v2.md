@@ -18,7 +18,7 @@ Sato Score: **⬡ 51** (Medium) — a measure of how open, active and verifiable
 - **Chains:** Base, Solana
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Recent — last activity 1 month ago
+- **Activity:** Recent — last activity 2 months ago
 - **GitHub stars:** 1
 
 ## Deploy spec
@@ -47,6 +47,6 @@ cp .env.example .env
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `acp-node-sdk-v2`. https://satohub.ai/resources/acp-node-sdk-v2 — retrieved 2026-12-06.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `acp-node-sdk-v2`. https://satohub.ai/resources/acp-node-sdk-v2 — retrieved 2026-12-08.
 
 [← All layers](../index.md)

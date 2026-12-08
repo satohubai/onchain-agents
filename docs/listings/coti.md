@@ -22,7 +22,7 @@ Sato Score: **⬡ 58** (Medium) — a measure of how open, active and verifiable
 - **Creator:** COTI
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Recent — last activity 6 days ago
+- **Activity:** Recent — last activity 2 days ago
 - **GitHub stars:** 14
 
 ## Deploy spec
@@ -37,7 +37,7 @@ npm install @coti-io/coti-sdk-typescript
 - **License:** Apache-2.0
 - **MCP native:** no
 - **Deploy status:** unknown
-- **As of:** 2026-11-30
+- **As of:** 2026-12-07
 
 ## What we checked
 
@@ -50,6 +50,6 @@ npm install @coti-io/coti-sdk-typescript
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `coti`. https://satohub.ai/resources/coti — retrieved 2026-12-06.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `coti`. https://satohub.ai/resources/coti — retrieved 2026-12-08.
 
 [← All layers](../index.md)

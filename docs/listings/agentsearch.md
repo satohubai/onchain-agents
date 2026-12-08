@@ -9,7 +9,7 @@ layout: "default"
 
 AgentSearch is an API and SDK on Base.
 
-Sato Score: **⬡ 84** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 84** (High), +7 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -19,7 +19,7 @@ Sato Score: **⬡ 84** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** api
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity today
+- **Activity:** Active — last activity 2 days ago
 - **GitHub stars:** 0
 - **Deploys as:** npm package (stdio MCP server), hosted MCP (Streamable HTTP), hosted API, self-hosted
 - **Works with:** Cursor, Claude Desktop, VS Code, Windsurf, Gemini CLI, Pocket Network, n8n, LangChain
@@ -34,6 +34,6 @@ Sato Score: **⬡ 84** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `agentsearch`. https://satohub.ai/resources/agentsearch — retrieved 2026-12-06.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `agentsearch`. https://satohub.ai/resources/agentsearch — retrieved 2026-12-08.
 
 [← All layers](../index.md)

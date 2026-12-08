@@ -33,7 +33,7 @@ cargo install solscan-mcp
 - **License:** MIT
 - **MCP native:** yes
 - **Deploy status:** unknown
-- **As of:** 2026-11-30
+- **As of:** 2026-12-07
 
 ## What we checked
 
@@ -46,6 +46,6 @@ cargo install solscan-mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `solscan-mcp`. https://satohub.ai/resources/solscan-mcp — retrieved 2026-12-06.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `solscan-mcp`. https://satohub.ai/resources/solscan-mcp — retrieved 2026-12-08.
 
 [← All layers](../index.md)

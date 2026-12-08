@@ -32,7 +32,7 @@ npm install -g @termix-it/cryptoclaw
 - **Requires:** wallet keys (EVM/Solana) supplied to the local gateway; messaging-channel credentials optional; TEE optional
 - **MCP native:** no
 - **Deploy status:** unknown
-- **As of:** 2026-11-30
+- **As of:** 2026-12-07
 
 ## What we checked
 
@@ -45,6 +45,6 @@ npm install -g @termix-it/cryptoclaw
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `termix`. https://satohub.ai/resources/termix — retrieved 2026-12-06.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `termix`. https://satohub.ai/resources/termix — retrieved 2026-12-08.
 
 [← All layers](../index.md)
