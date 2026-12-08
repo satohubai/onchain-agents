@@ -5,8 +5,8 @@ type: dataset
 authors:
   - name: "Sato Hub"
     website: "https://satohub.ai"
-version: "v2026.12.01"
-date-released: "2026-12-01"
+version: "v2026.12.08"
+date-released: "2026-12-08"
 repository-code: "https://github.com/satohubai/onchain-agents"
 url: "https://satohub.ai/datasets/onchain-agents-index"
 license: CC-BY-4.0
