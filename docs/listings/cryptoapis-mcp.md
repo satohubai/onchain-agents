@@ -22,7 +22,7 @@ Sato Score: **⬡ 73** (High) — a measure of how open, active and verifiable t
 - **Creator:** Crypto APIs
 - **Open source:** Unknown
 - **Status:** Unknown
-- **Activity:** Active — last activity 24 days ago
+- **Activity:** Active — last activity 25 days ago
 - **GitHub stars:** 0
 - **Deploys as:** npm/npx, Docker, Hosted API (multi-tenant HTTP)
 - **Works with:** Claude Desktop, Claude Code, Cursor, Windsurf, n8n

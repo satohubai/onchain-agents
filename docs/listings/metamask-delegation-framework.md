@@ -19,7 +19,7 @@ Sato Score: **⬡ 72** (High) — a measure of how open, active and verifiable t
 - **Creator:** MetaMask
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 21 days ago
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 230
 
 ## Deploy spec

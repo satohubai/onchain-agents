@@ -22,7 +22,7 @@ Sato Score: **⬡ 91** (High) — a measure of how open, active and verifiable t
 - **Creator:** CoinPaprika
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 4 days ago
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 120
 - **Deploys as:** npm install -g / npx, or one-line Smithery install, Smithery install, Hosted MCP server (streamable-http, SSE, JSON-RPC)
 - **Works with:** Claude Desktop, Cursor, Claude Code

@@ -21,7 +21,7 @@ Sato Score: **⬡ 74** (High) — a measure of how open, active and verifiable t
 - **Creator:** StarkWare
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 21 days ago
+- **Activity:** Active — last activity 22 days ago
 - **GitHub stars:** 115
 - **Deploys as:** pip install (Python, local stdio)
 - **Works with:** Claude Code

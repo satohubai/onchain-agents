@@ -1,0 +1,36 @@
+---
+title: "Polycool Polymarket MCP — Sato Hub index"
+description: "Polycool Polymarket MCP is an MCP server on Polygon."
+canonical: "https://satohub.ai/resources/polycool-polymarket-mcp"
+layout: "default"
+---
+
+# Polycool Polymarket MCP
+
+Polycool Polymarket MCP is an MCP server on Polygon.
+
+Sato Score: **⬡ 57** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+
+## Facts
+
+- **Category:** MCP
+- **Type:** Tool/Service
+- **Chains:** Polygon
+- **Standards:** mcp
+- **Interfaces:** mcp, api
+- **Open source:** Unknown
+- **Status:** Unknown
+
+## What we checked
+
+- Verification status: **Self-Reported**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
+
+## Links
+
+[Website](https://polycoolapp.com/polymarket-mcp) · [Docs](https://polycoolapp.com/polymarket-mcp) · [Sato Hub page ↗](https://satohub.ai/resources/polycool-polymarket-mcp?utm_source=github&utm_medium=index&utm_campaign=onchain-agents)
+
+## Cite
+
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `polycool-polymarket-mcp`. https://satohub.ai/resources/polycool-polymarket-mcp — retrieved 2026-12-08.
+
+[← All layers](../index.md)

@@ -20,14 +20,14 @@ Sato Score: **⬡ 83** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** mcp, api
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 23 days ago
+- **Activity:** Active — last activity 24 days ago
 - **GitHub stars:** 0
 - **Deploys as:** hosted
 - **Works with:** Claude, Cursor, Hermes, Windsurf, x402, Coinbase Payments MCP
 
 ## What we checked
 
-- Live endpoint probed by us: 83.3% of our checks succeeded over 54 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 81.8% of our checks succeeded over 55 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Self-Reported**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links

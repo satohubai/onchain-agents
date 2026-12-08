@@ -21,7 +21,7 @@ Sato Score: **⬡ 95** (High) — a measure of how open, active and verifiable t
 - **Creator:** Raydium
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 3 days ago
+- **Activity:** Active — last activity 4 days ago
 - **GitHub stars:** 355
 - **Deploys as:** npm, MCP server
 - **Works with:** Solana Web3.js, OpenBook, Orderly Network, Token-2022

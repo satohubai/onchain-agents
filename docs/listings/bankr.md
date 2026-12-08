@@ -22,7 +22,7 @@ Sato Score: **⬡ 87** (High) — a measure of how open, active and verifiable t
 - **Creator:** Bankr
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity today
 - **GitHub stars:** 1.2k
 - **Deploys as:** CLI, npm, API, Claude Plugin
 - **Works with:** Uniswap, Alchemy, Zerion, Base, Shopify, x402

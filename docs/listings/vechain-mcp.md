@@ -21,7 +21,7 @@ Sato Score: **⬡ 82** (High) — a measure of how open, active and verifiable t
 - **Creator:** VeChain
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 24 days ago
+- **Activity:** Active — last activity 25 days ago
 - **GitHub stars:** 5
 - **Deploys as:** npm install, or Docker (docker pull ghcr.io/vechain/vechain-mcp-server), Docker, npx
 - **Works with:** Claude Desktop, Cursor, Claude Code

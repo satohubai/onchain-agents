@@ -18,7 +18,7 @@ Sato Score: **⬡ 83** (High) — a measure of how open, active and verifiable t
 - **Chains:** Ethereum, Base, Arbitrum, Optimism, Polygon
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 3 days ago
+- **Activity:** Active — last activity today
 - **GitHub stars:** 9
 - **Deploys as:** hosted remote MCP server (streamable HTTP), SSE (legacy), Docker, self-hosted
 - **Works with:** Claude, Cursor, VS Code, Windsurf, ChatGPT, Gemini CLI

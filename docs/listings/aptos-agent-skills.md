@@ -19,8 +19,8 @@ Sato Score: **⬡ 73** (High) — a measure of how open, active and verifiable t
 - **Creator:** Aptos Labs
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 7 days ago
-- **GitHub stars:** 21
+- **Activity:** Active — last activity 8 days ago
+- **GitHub stars:** 20
 - **Works with:** Claude Code, Cursor, GitHub Copilot
 
 ## Deploy spec

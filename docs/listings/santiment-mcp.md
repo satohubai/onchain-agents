@@ -9,7 +9,7 @@ layout: "default"
 
 Official OAuth-backed Santiment MCP for on-chain, social, and financial crypto metrics.
 
-Sato Score: **⬡ 65** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 66** (Medium), +1 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 

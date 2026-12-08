@@ -22,7 +22,7 @@ Sato Score: **⬡ 72** (High), +10 over 7 days — a measure of how open, active
 - **Creator:** mcpdotdirect
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 3 days ago
+- **Activity:** Active — last activity 4 days ago
 - **GitHub stars:** 381
 
 ## Deploy spec

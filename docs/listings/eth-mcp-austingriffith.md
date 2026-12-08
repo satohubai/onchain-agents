@@ -18,7 +18,7 @@ Sato Score: **⬡ 55** (Medium) — a measure of how open, active and verifiable
 - **Chains:** Ethereum
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Quiet — last activity 10 months ago
+- **Activity:** Quiet — last activity 11 months ago
 - **GitHub stars:** 2
 - **Works with:** Cursor, Scaffold-ETH, Foundry, Next.js, Anvil, mcp-server-ens, Blockscout MCP server, DefiLlama
 

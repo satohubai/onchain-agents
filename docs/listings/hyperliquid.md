@@ -22,8 +22,8 @@ Sato Score: **⬡ 72** (High) — a measure of how open, active and verifiable t
 - **Creator:** Hyperliquid
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Quiet — last activity 3 days ago
-- **GitHub stars:** 517
+- **Activity:** Quiet — last activity 4 days ago
+- **GitHub stars:** 519
 - **Deploys as:** API, SDK
 - **Works with:** CCXT, Python SDK, TypeScript SDK
 

@@ -22,8 +22,8 @@ Sato Score: **⬡ 82** (High) — a measure of how open, active and verifiable t
 - **Creator:** AIBTC
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 3 days ago
-- **GitHub stars:** 12
+- **Activity:** Active — last activity today
+- **GitHub stars:** 13
 - **Deploys as:** npx
 - **Works with:** Claude Code, Claude Desktop, Cursor, Windsurf, Gemini CLI, OpenAI Codex CLI, VS Code, Zed, Cline, Roo Code, OpenRouter
 

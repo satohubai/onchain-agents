@@ -20,14 +20,14 @@ Sato Score: **⬡ 71** (High) — a measure of how open, active and verifiable t
 - **Creator:** Phala Network
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Active — last activity 3 days ago
+- **Activity:** Active — last activity today
 - **GitHub stars:** 33
 - **Deploys as:** Hosted TEE VM, CLI, SDK, Terraform, Docker Compose
 - **Works with:** Docker Compose, Terraform, MCP, Claude Code, Codex, Cursor, OpenAI-compatible API
 
 ## What we checked
 
-- Live endpoint probed by us: 100% of our checks succeeded over 53 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 100% of our checks succeeded over 54 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Self-Reported**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links

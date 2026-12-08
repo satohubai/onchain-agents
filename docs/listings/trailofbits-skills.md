@@ -21,7 +21,7 @@ Sato Score: **⬡ 61** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Trail of Bits
 - **Open source:** Unknown
 - **Status:** Active
-- **Activity:** Active — last activity 5 days ago
+- **Activity:** Active — last activity 6 days ago
 - **GitHub stars:** 8.6k
 - **Deploys as:** Claude Code plugin, Codex plugin, ChatGPT workspace marketplace
 - **Works with:** Claude Code, Codex

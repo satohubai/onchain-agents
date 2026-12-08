@@ -9,7 +9,7 @@ layout: "default"
 
 Covalent's official GoldRush MCP: 50+ tools for multichain wallet balances and token data.
 
-Sato Score: **⬡ 58** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 59** (Medium), +1 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -22,8 +22,8 @@ Sato Score: **⬡ 58** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Covalent
 - **Open source:** Yes
 - **Status:** Active
-- **Deploys as:** npx
-- **Works with:** Claude Desktop, Claude Code, Cursor, Windsurf
+- **Deploys as:** npx, hosted remote server
+- **Works with:** Claude Desktop, Claude Code, Cursor, Windsurf, Claude.ai
 
 ## Deploy spec
 

@@ -21,7 +21,7 @@ Sato Score: **⬡ 91** (High) — a measure of how open, active and verifiable t
 - **Creator:** Hyperliquid
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 3 days ago
+- **Activity:** Active — last activity 4 days ago
 - **GitHub stars:** 1.9k
 - **Deploys as:** Self-hosted, pip
 - **Works with:** Hyperliquid API

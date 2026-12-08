@@ -22,7 +22,7 @@ Sato Score: **⬡ 82** (High) — a measure of how open, active and verifiable t
 - **Creator:** PayRam
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Active — last activity 2 days ago
+- **Activity:** Active — last activity 3 days ago
 - **GitHub stars:** 158
 - **Deploys as:** Hosted API, Self-hosted (Docker/VPS), Local mode
 - **Works with:** OpenClaw, Hermes, Claude, Cursor, GitHub Copilot, n8n, LangChain, Claude Desktop, Shopify, WooCommerce

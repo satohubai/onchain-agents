@@ -19,7 +19,7 @@ Sato Score: **⬡ 56** (Medium) — a measure of how open, active and verifiable
 - **Open source:** Yes
 - **Status:** Early
 - **Activity:** Dormant — last activity 20 months ago
-- **GitHub stars:** 26
+- **GitHub stars:** 27
 - **Works with:** Claude 3 Sonnet, GPT-4, DeepSeek Chat, Solana Agent Kit, Next.js, Tailwind CSS, Shadcn UI, Langchain SDK, Vercel AI SDK
 
 ## Deploy spec

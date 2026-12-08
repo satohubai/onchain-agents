@@ -22,7 +22,7 @@ Sato Score: **⬡ 71** (High) — a measure of how open, active and verifiable t
 - **Open source:** Partial
 - **Status:** Active
 - **Activity:** Quiet — last activity 9 months ago
-- **GitHub stars:** 137
+- **GitHub stars:** 140
 - **Deploys as:** npm, Self-hosted, CLI, API
 - **Works with:** OpenAI SDK, Anthropic SDK, LangChain, Eliza, MCP
 

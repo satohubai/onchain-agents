@@ -22,7 +22,7 @@ Sato Score: **⬡ 77** (High) — a measure of how open, active and verifiable t
 - **Creator:** Circle
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 19 days ago
+- **Activity:** Active — last activity 20 days ago
 - **GitHub stars:** 165
 - **Deploys as:** npm, Claude Code plugin
 - **Works with:** Claude Code, Vercel Skills CLI, Cursor, Codex, Windsurf

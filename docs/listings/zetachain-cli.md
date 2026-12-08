@@ -9,7 +9,7 @@ layout: "default"
 
 Official ZetaChain CLI with MCP installation support for universal smart-contract workflows across connected chains.
 
-Sato Score: **⬡ 58** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 73** (High), +15 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -21,7 +21,7 @@ Sato Score: **⬡ 58** (Medium) — a measure of how open, active and verifiable
 - **Creator:** ZetaChain
 - **Open source:** Unknown
 - **Status:** Unknown
-- **Activity:** Quiet — last activity 9 months ago
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 6
 - **Deploys as:** npm install -g / npx
 - **Works with:** Claude Code, Cursor

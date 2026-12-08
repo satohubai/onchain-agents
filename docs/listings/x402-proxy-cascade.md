@@ -18,7 +18,7 @@ Sato Score: **⬡ 63** (Medium) — a measure of how open, active and verifiable
 - **Chains:** Base, Solana, Monad
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 12 days ago
+- **Activity:** Active — last activity 13 days ago
 - **GitHub stars:** 10
 - **Deploys as:** CLI, npm package, MCP proxy, Node.js library
 

@@ -18,7 +18,7 @@ Sato Score: **⬡ 75** (High) — a measure of how open, active and verifiable t
 - **Chains:** Ethereum, Base
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 3 days ago
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 0
 
 ## Deploy spec

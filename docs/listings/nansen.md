@@ -22,7 +22,7 @@ Sato Score: **⬡ 82** (High) — a measure of how open, active and verifiable t
 - **Creator:** Nansen
 - **Open source:** No
 - **Status:** Active
-- **Activity:** Active — last activity 3 days ago
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 153
 - **Deploys as:** API, MCP server, npm
 - **Works with:** MCP, REST API, CLI, x402

@@ -22,7 +22,7 @@ Sato Score: **⬡ 87** (High) — a measure of how open, active and verifiable t
 - **Creator:** Vybe Network
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 11 days ago
+- **Activity:** Active — last activity 12 days ago
 - **GitHub stars:** 3.3k
 - **Deploys as:** Hosted API (remote MCP over OAuth)
 - **Works with:** Cursor, Claude Desktop, Claude.ai, Windsurf, VS Code (Copilot), Cline, Continue, OpenCode

@@ -23,13 +23,13 @@ Sato Score: **⬡ 62** (Medium) — a measure of how open, active and verifiable
 - **Open source:** Yes
 - **Status:** Active
 - **Activity:** Quiet — last activity 6 months ago
-- **GitHub stars:** 61
+- **GitHub stars:** 60
 - **Deploys as:** Docker, self-hosted, local, npx
 - **Works with:** Claude Code, Codex, MCP, Docker, lnd, Lightning Node Connect, Aperture, L402
 
 ## What we checked
 
-- Live endpoint probed by us: 100% of our checks succeeded over 75 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 100% of our checks succeeded over 76 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Self-Reported**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links

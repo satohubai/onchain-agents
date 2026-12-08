@@ -22,7 +22,7 @@ Sato Score: **⬡ 92** (High) — a measure of how open, active and verifiable t
 - **Creator:** Nous Research
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity today
 - **GitHub stars:** 267.5k
 - **Deploys as:** Self-hosted, Docker
 - **Works with:** Telegram, Discord, Slack, WhatsApp, Signal, MCP, OpenRouter, OpenAI

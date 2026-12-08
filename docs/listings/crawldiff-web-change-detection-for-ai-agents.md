@@ -9,7 +9,7 @@ layout: "default"
 
 CrawlDiff — Web Change Detection for AI Agents is an API and SDK on Base.
 
-Sato Score: **⬡ 44** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 51** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -17,6 +17,7 @@ Sato Score: **⬡ 44** (Medium) — a measure of how open, active and verifiable
 - **Chains:** Base
 - **Standards:** x402
 - **Interfaces:** api
+- **Creator:** Script Master Labs
 - **Open source:** Unknown
 - **Status:** Unknown
 

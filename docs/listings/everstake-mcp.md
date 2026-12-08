@@ -18,7 +18,7 @@ Sato Score: **⬡ 59** (Medium) — a measure of how open, active and verifiable
 - **Chains:** Multichain
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Active — last activity 17 days ago
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 1
 - **Deploys as:** Docker, stdio, local
 

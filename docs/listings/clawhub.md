@@ -21,7 +21,7 @@ Sato Score: **⬡ 78** (High) — a measure of how open, active and verifiable t
 - **Creator:** openclaw
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity today
 - **GitHub stars:** 9.6k
 - **Deploys as:** Hosted, CLI
 - **Works with:** OpenClaw

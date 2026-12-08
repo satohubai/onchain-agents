@@ -21,8 +21,8 @@ Sato Score: **⬡ 81** (High), +10 over 7 days — a measure of how open, active
 - **Use cases:** trading, data
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 3 days ago
-- **GitHub stars:** 51
+- **Activity:** Active — last activity 4 days ago
+- **GitHub stars:** 52
 - **Deploys as:** pip, uv
 - **Works with:** Claude, Cursor AI, ChatGPT
 

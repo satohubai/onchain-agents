@@ -18,8 +18,8 @@ Sato Score: **⬡ 62** (Medium) — a measure of how open, active and verifiable
 - **Chains:** Solana
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 2 days ago
-- **GitHub stars:** 113
+- **Activity:** Active — last activity today
+- **GitHub stars:** 114
 
 ## Deploy spec
 

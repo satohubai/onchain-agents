@@ -22,7 +22,7 @@ Sato Score: **⬡ 74** (High) — a measure of how open, active and verifiable t
 - **Creator:** cLabs
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity 2 days ago
 - **GitHub stars:** 5
 - **Deploys as:** pip install (git clone + pip install -e .), uvx, Streamable HTTP remote server, self-hosted, hosted endpoint (https://mcp.celo.org/mcp)
 - **Works with:** Cursor, Claude Desktop, Claude Code

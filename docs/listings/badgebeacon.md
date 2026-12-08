@@ -19,7 +19,7 @@ Sato Score: **⬡ 68** (Medium) — a measure of how open, active and verifiable
 - **Interfaces:** mcp
 - **Open source:** Partial
 - **Status:** Early
-- **Activity:** Active — last activity 3 days ago
+- **Activity:** Active — last activity 4 days ago
 - **GitHub stars:** 0
 - **Deploys as:** Remote streamable HTTP MCP, local stdio bridge (npm)
 - **Works with:** Claude, Cursor, Windsurf, Codex, Antigravity, OpenAI Agents, n8n, Zapier, Make, Kiro

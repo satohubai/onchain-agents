@@ -21,7 +21,7 @@ Sato Score: **⬡ 75** (High) — a measure of how open, active and verifiable t
 - **Creator:** GMX
 - **Open source:** Yes
 - **Status:** Unknown
-- **Activity:** Active — last activity 10 days ago
+- **Activity:** Active — last activity 11 days ago
 - **GitHub stars:** 11
 - **Deploys as:** npm, Claude Code plugin, Vercel Skills CLI
 - **Works with:** Claude Code, Vercel Skills CLI, viem, @gmx-io/sdk

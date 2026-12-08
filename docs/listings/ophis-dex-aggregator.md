@@ -18,7 +18,7 @@ Sato Score: **⬡ 80** (High) — a measure of how open, active and verifiable t
 - **Chains:** Ethereum, Optimism, BNB Chain, Gnosis, Polygon, Base, Arbitrum, Avalanche, Solana, Multichain
 - **Open source:** Partial
 - **Status:** Early
-- **Activity:** Active — last activity 2 days ago
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 4
 - **Works with:** MCP, @ophis/sdk, Intent API, CoW Protocol, Claude, Cursor, Safe
 

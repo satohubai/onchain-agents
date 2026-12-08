@@ -22,7 +22,7 @@ Sato Score: **⬡ 73** (High), -10 over 7 days — a measure of how open, active
 - **Open source:** Yes
 - **Status:** Active
 - **Activity:** Recent — last activity 1 month ago
-- **GitHub stars:** 570
+- **GitHub stars:** 571
 - **Deploys as:** npm, Rust crate
 - **Works with:** Solana Web3.js, Anchor
 
