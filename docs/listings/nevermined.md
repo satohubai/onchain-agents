@@ -22,14 +22,14 @@ Sato Score: **⬡ 72** (High) — a measure of how open, active and verifiable t
 - **Creator:** Nevermined
 - **Open source:** Yes
 - **Status:** Unknown
-- **Activity:** Active — last activity 8 days ago
+- **Activity:** Active — last activity 9 days ago
 - **GitHub stars:** 16
 - **Deploys as:** npm
 - **Works with:** A2A, x402, Stripe, LangChain, LangSmith, MCP
 
 ## What we checked
 
-- Live endpoint probed by us: 96.7% of our checks succeeded over 60 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 96.7% of our checks succeeded over 61 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Unverified**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -38,6 +38,6 @@ Sato Score: **⬡ 72** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `nevermined`. https://satohub.ai/resources/nevermined — retrieved 2026-12-08.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `nevermined`. https://satohub.ai/resources/nevermined — retrieved 2026-12-10.
 
 [← All layers](../index.md)

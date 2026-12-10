@@ -52,6 +52,6 @@ pip install defillama-sdk
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `defillama`. https://satohub.ai/resources/defillama — retrieved 2026-12-08.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `defillama`. https://satohub.ai/resources/defillama — retrieved 2026-12-10.
 
 [← All layers](../index.md)

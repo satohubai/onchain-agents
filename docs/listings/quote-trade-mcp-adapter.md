@@ -30,6 +30,6 @@ Sato Score: **⬡ 48** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `quote-trade-mcp-adapter`. https://satohub.ai/resources/quote-trade-mcp-adapter — retrieved 2026-12-08.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `quote-trade-mcp-adapter`. https://satohub.ai/resources/quote-trade-mcp-adapter — retrieved 2026-12-10.
 
 [← All layers](../index.md)

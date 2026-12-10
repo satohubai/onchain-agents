@@ -18,7 +18,7 @@ Sato Score: **⬡ 50** (Medium) — a measure of how open, active and verifiable
 - **Chains:** Sei
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Quiet — last activity 12 months ago
+- **Activity:** Dormant — last activity 12 months ago
 - **GitHub stars:** 11
 - **Works with:** Symphony, Takara, Silo, Citrex, LangChain, LangGraph
 
@@ -49,6 +49,6 @@ npm run test
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `sei-agent-kit`. https://satohub.ai/resources/sei-agent-kit — retrieved 2026-12-08.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `sei-agent-kit`. https://satohub.ai/resources/sei-agent-kit — retrieved 2026-12-10.
 
 [← All layers](../index.md)

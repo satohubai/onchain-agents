@@ -9,7 +9,7 @@ layout: "default"
 
 PulseFeed checks an x402 endpoint before an agent pays it (liveness, a 0-100 score, receiver and price flags) and tracks changes to MCP servers and npm packages. Ships a guard SDK, an MCP server, and Vercel AI SDK and LangChain tools.
 
-Sato Score: **⬡ 85** (High), +2 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 85** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -18,14 +18,14 @@ Sato Score: **⬡ 85** (High), +2 over 7 days — a measure of how open, active 
 - **Standards:** x402
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 7 days ago
+- **Activity:** Active — last activity today
 - **GitHub stars:** 0
 - **Deploys as:** hosted, self-hosted, npm package
 - **Works with:** MCP, Vercel AI SDK, LangChain, Claude Desktop, Cursor, Cline, GitHub Actions
 
 ## What we checked
 
-- Live endpoint probed by us: 95.4% of our checks succeeded over 65 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 95.5% of our checks succeeded over 66 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Self-Reported**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -34,6 +34,6 @@ Sato Score: **⬡ 85** (High), +2 over 7 days — a measure of how open, active 
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `pulsefeed`. https://satohub.ai/resources/pulsefeed — retrieved 2026-12-08.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `pulsefeed`. https://satohub.ai/resources/pulsefeed — retrieved 2026-12-10.
 
 [← All layers](../index.md)

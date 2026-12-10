@@ -9,7 +9,7 @@ layout: "default"
 
 Polycool Polymarket MCP is an MCP server on Polygon.
 
-Sato Score: **⬡ 57** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 63** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -20,6 +20,8 @@ Sato Score: **⬡ 57** (Medium) — a measure of how open, active and verifiable
 - **Interfaces:** mcp, api
 - **Open source:** Unknown
 - **Status:** Unknown
+- **Deploys as:** hosted, remote MCP (Streamable HTTP), REST API
+- **Works with:** Claude, ChatGPT, Cursor, VS Code, Codex, Gemini CLI, Windsurf, Cline, Zed
 
 ## What we checked
 
@@ -31,6 +33,6 @@ Sato Score: **⬡ 57** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `polycool-polymarket-mcp`. https://satohub.ai/resources/polycool-polymarket-mcp — retrieved 2026-12-08.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `polycool-polymarket-mcp`. https://satohub.ai/resources/polycool-polymarket-mcp — retrieved 2026-12-10.
 
 [← All layers](../index.md)

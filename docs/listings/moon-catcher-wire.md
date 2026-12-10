@@ -1,0 +1,37 @@
+---
+title: "Moon Catcher Wire — Sato Hub index"
+description: "Moon Catcher Wire is an MCP server."
+canonical: "https://satohub.ai/resources/moon-catcher-wire"
+layout: "default"
+---
+
+# Moon Catcher Wire
+
+Moon Catcher Wire is an MCP server.
+
+Sato Score: **⬡ 71** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+
+## Facts
+
+- **Category:** MCP
+- **Type:** Tool/Service
+- **Standards:** mcp
+- **Interfaces:** mcp, api
+- **Open source:** Partial
+- **Status:** Early
+- **Activity:** Active — last activity 29 days ago
+- **GitHub stars:** 0
+
+## What we checked
+
+- Verification status: **Self-Reported**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
+
+## Links
+
+[Website](https://www.mooncatcherwire.com/) · [Docs](https://www.mooncatcherwire.com/agents/) · [GitHub](https://github.com/TEA-Core/mooncatcherwire-mcp) · [Sato Hub page ↗](https://satohub.ai/resources/moon-catcher-wire?utm_source=github&utm_medium=index&utm_campaign=onchain-agents)
+
+## Cite
+
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `moon-catcher-wire`. https://satohub.ai/resources/moon-catcher-wire — retrieved 2026-12-10.
+
+[← All layers](../index.md)

@@ -20,7 +20,7 @@ Sato Score: **⬡ 86** (High), +1 over 7 days — a measure of how open, active 
 - **Interfaces:** mcp, api
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity today
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 1
 - **Deploys as:** remote MCP server, pip package, npm package
 - **Works with:** LangChain, OpenAI Agents SDK, LangGraph, Llama Stack, LlamaIndex, Microsoft Agent Framework, Vercel AI SDK, Google ADK, CrewAI, Pydantic AI, Mastra, Cursor
@@ -35,6 +35,6 @@ Sato Score: **⬡ 86** (High), +1 over 7 days — a measure of how open, active 
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `botsrated`. https://satohub.ai/resources/botsrated — retrieved 2026-12-08.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `botsrated`. https://satohub.ai/resources/botsrated — retrieved 2026-12-10.
 
 [← All layers](../index.md)

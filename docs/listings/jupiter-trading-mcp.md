@@ -22,7 +22,7 @@ Sato Score: **⬡ 78** (High), +10 over 7 days — a measure of how open, active
 - **Creator:** Jupiter
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Recent — last activity 1 month ago
+- **Activity:** Recent — last activity 2 months ago
 - **GitHub stars:** 66
 - **Deploys as:** Hosted, Local CLI
 
@@ -43,7 +43,7 @@ npm i -g @jup-ag/cli
 ## What we checked
 
 - Install reproduced in an isolated container on 2026-12-07.
-- Live endpoint probed by us: 78.9% of our checks succeeded over 76 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 79.2% of our checks succeeded over 77 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Self-Reported**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -52,6 +52,6 @@ npm i -g @jup-ag/cli
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `jupiter-trading-mcp`. https://satohub.ai/resources/jupiter-trading-mcp — retrieved 2026-12-08.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `jupiter-trading-mcp`. https://satohub.ai/resources/jupiter-trading-mcp — retrieved 2026-12-10.
 
 [← All layers](../index.md)
