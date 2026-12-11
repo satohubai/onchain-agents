@@ -31,6 +31,6 @@ Sato Score: **⬡ 51** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `crawldiff-web-change-detection-for-ai-agents`. https://satohub.ai/resources/crawldiff-web-change-detection-for-ai-agents — retrieved 2026-12-10.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `crawldiff-web-change-detection-for-ai-agents`. https://satohub.ai/resources/crawldiff-web-change-detection-for-ai-agents — retrieved 2026-12-11.
 
 [← All layers](../index.md)

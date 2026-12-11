@@ -9,7 +9,7 @@ layout: "default"
 
 Moon Catcher Wire is an MCP server.
 
-Sato Score: **⬡ 71** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 77** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -19,8 +19,10 @@ Sato Score: **⬡ 71** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** mcp, api
 - **Open source:** Partial
 - **Status:** Early
-- **Activity:** Active — last activity 29 days ago
+- **Activity:** Recent — last activity 1 month ago
 - **GitHub stars:** 0
+- **Deploys as:** hosted, remote
+- **Works with:** Claude, Claude Code, Cursor, Windsurf, VS Code, MCP
 
 ## What we checked
 
@@ -32,6 +34,6 @@ Sato Score: **⬡ 71** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `moon-catcher-wire`. https://satohub.ai/resources/moon-catcher-wire — retrieved 2026-12-10.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `moon-catcher-wire`. https://satohub.ai/resources/moon-catcher-wire — retrieved 2026-12-11.
 
 [← All layers](../index.md)

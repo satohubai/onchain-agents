@@ -21,7 +21,7 @@ Sato Score: **⬡ 73** (High), +15 over 7 days — a measure of how open, active
 - **Creator:** ZetaChain
 - **Open source:** Unknown
 - **Status:** Unknown
-- **Activity:** Active — last activity 2 days ago
+- **Activity:** Active — last activity today
 - **GitHub stars:** 6
 - **Deploys as:** npm install -g / npx
 - **Works with:** Claude Code, Cursor
@@ -51,6 +51,6 @@ npm install -g zetachain@latest
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `zetachain-cli`. https://satohub.ai/resources/zetachain-cli — retrieved 2026-12-10.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `zetachain-cli`. https://satohub.ai/resources/zetachain-cli — retrieved 2026-12-11.
 
 [← All layers](../index.md)

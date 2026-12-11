@@ -1,0 +1,35 @@
+---
+title: "HIVE402 Futures — Sato Hub index"
+description: "HIVE402 Futures is an API and SDK on Base."
+canonical: "https://satohub.ai/resources/hive402-futures"
+layout: "default"
+---
+
+# HIVE402 Futures
+
+HIVE402 Futures is an API and SDK on Base.
+
+Sato Score: **⬡ 60** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+
+## Facts
+
+- **Category:** API / SDK
+- **Chains:** Base
+- **Standards:** mcp, x402
+- **Interfaces:** mcp, api
+- **Open source:** Unknown
+- **Status:** Unknown
+
+## What we checked
+
+- Verification status: **Self-Reported**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
+
+## Links
+
+[Website](https://futures.hive402.scriptmasterlabs.com/) · [Docs](https://futures.hive402.scriptmasterlabs.com/openapi.json) · [Sato Hub page ↗](https://satohub.ai/resources/hive402-futures?utm_source=github&utm_medium=index&utm_campaign=onchain-agents)
+
+## Cite
+
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hive402-futures`. https://satohub.ai/resources/hive402-futures — retrieved 2026-12-11.
+
+[← All layers](../index.md)
