@@ -9,7 +9,7 @@ layout: "default"
 
 MCP-native swap router on Base querying 0x and Velora in parallel, with a built-in risk-screen tool.
 
-Sato Score: **⬡ 54** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 39** (Low), -15 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -46,6 +46,6 @@ claude mcp add --transport http --scope user paladin-swap https://swap.paladinfi
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `paladinfi-swap-mcp`. https://satohub.ai/resources/paladinfi-swap-mcp — retrieved 2026-12-11.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `paladinfi-swap-mcp`. https://satohub.ai/resources/paladinfi-swap-mcp — retrieved 2026-12-12.
 
 [← All layers](../index.md)

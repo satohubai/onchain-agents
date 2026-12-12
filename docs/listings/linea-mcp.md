@@ -19,7 +19,7 @@ Sato Score: **⬡ 58** (Medium) — a measure of how open, active and verifiable
 - **Interfaces:** mcp
 - **Open source:** Yes
 - **Status:** Unknown
-- **Activity:** Quiet — last activity 10 months ago
+- **Activity:** Quiet — last activity 11 months ago
 - **GitHub stars:** 2
 - **Deploys as:** npm
 - **Works with:** Claude, Cursor, Windsurf, Cline
@@ -53,6 +53,6 @@ cp .env.example .env
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `linea-mcp`. https://satohub.ai/resources/linea-mcp — retrieved 2026-12-11.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `linea-mcp`. https://satohub.ai/resources/linea-mcp — retrieved 2026-12-12.
 
 [← All layers](../index.md)

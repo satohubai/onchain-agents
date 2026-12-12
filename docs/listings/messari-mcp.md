@@ -36,6 +36,6 @@ Sato Score: **⬡ 28** (Low) — a measure of how open, active and verifiable th
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `messari-mcp`. https://satohub.ai/resources/messari-mcp — retrieved 2026-12-11.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `messari-mcp`. https://satohub.ai/resources/messari-mcp — retrieved 2026-12-12.
 
 [← All layers](../index.md)

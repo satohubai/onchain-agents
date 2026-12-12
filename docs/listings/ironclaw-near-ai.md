@@ -50,6 +50,6 @@ ironclaw onboard
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `ironclaw-near-ai`. https://satohub.ai/resources/ironclaw-near-ai — retrieved 2026-12-11.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `ironclaw-near-ai`. https://satohub.ai/resources/ironclaw-near-ai — retrieved 2026-12-12.
 
 [← All layers](../index.md)

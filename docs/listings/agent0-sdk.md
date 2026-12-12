@@ -22,14 +22,14 @@ Sato Score: **⬡ 50** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Agent0
 - **Open source:** Yes
 - **Status:** Unknown
-- **Activity:** Quiet — last activity 8 months ago
+- **Activity:** Quiet — last activity 9 months ago
 - **GitHub stars:** 67
 - **Deploys as:** npm, pip
 - **Works with:** MCP, A2A, x402, OASF, IPFS, Pinata, Filecoin Pin, ENS
 
 ## What we checked
 
-- Live endpoint probed by us: 98.4% of our checks succeeded over 63 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 98.4% of our checks succeeded over 64 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Unverified**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -38,6 +38,6 @@ Sato Score: **⬡ 50** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `agent0-sdk`. https://satohub.ai/resources/agent0-sdk — retrieved 2026-12-11.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `agent0-sdk`. https://satohub.ai/resources/agent0-sdk — retrieved 2026-12-12.
 
 [← All layers](../index.md)

@@ -50,6 +50,6 @@ claude mcp add bitquery -- npx -y mcp-remote https://mcp.bitquery.io/mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `bitquery-mcp`. https://satohub.ai/resources/bitquery-mcp — retrieved 2026-12-11.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `bitquery-mcp`. https://satohub.ai/resources/bitquery-mcp — retrieved 2026-12-12.
 
 [← All layers](../index.md)

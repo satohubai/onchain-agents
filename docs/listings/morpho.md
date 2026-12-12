@@ -19,7 +19,7 @@ Sato Score: **⬡ 62** (Medium) — a measure of how open, active and verifiable
 - **Open source:** Yes
 - **Status:** Active
 - **Activity:** Active — last activity today
-- **GitHub stars:** 369
+- **GitHub stars:** 373
 
 ## What we checked
 
@@ -32,6 +32,6 @@ Sato Score: **⬡ 62** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `morpho`. https://satohub.ai/resources/morpho — retrieved 2026-12-11.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `morpho`. https://satohub.ai/resources/morpho — retrieved 2026-12-12.
 
 [← All layers](../index.md)

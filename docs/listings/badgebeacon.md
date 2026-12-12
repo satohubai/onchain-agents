@@ -9,7 +9,7 @@ layout: "default"
 
 BadgeBeacon is an MCP server.
 
-Sato Score: **⬡ 68** (Medium), +7 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 68** (Medium), +2 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -19,7 +19,7 @@ Sato Score: **⬡ 68** (Medium), +7 over 7 days — a measure of how open, activ
 - **Interfaces:** mcp
 - **Open source:** Partial
 - **Status:** Early
-- **Activity:** Active — last activity 6 days ago
+- **Activity:** Active — last activity 7 days ago
 - **GitHub stars:** 0
 - **Deploys as:** Remote streamable HTTP MCP, local stdio bridge (npm)
 - **Works with:** Claude, Cursor, Windsurf, Codex, Antigravity, OpenAI Agents, n8n, Zapier, Make, Kiro
@@ -34,6 +34,6 @@ Sato Score: **⬡ 68** (Medium), +7 over 7 days — a measure of how open, activ
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `badgebeacon`. https://satohub.ai/resources/badgebeacon — retrieved 2026-12-11.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `badgebeacon`. https://satohub.ai/resources/badgebeacon — retrieved 2026-12-12.
 
 [← All layers](../index.md)

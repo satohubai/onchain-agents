@@ -23,7 +23,7 @@ Sato Score: **⬡ 43** (Medium), -8 over 7 days — a measure of how open, activ
 - **Open source:** Yes
 - **Status:** Early
 - **Activity:** Quiet — last activity 6 months ago
-- **GitHub stars:** 54
+- **GitHub stars:** 60
 - **Deploys as:** npm package, MCP server (Claude Code, Claude Desktop, Cursor, Kiro IDE), Kiro IDE, GitHub Copilot, Gemini CLI)
 - **Works with:** CoinGecko, Alchemy
 
@@ -53,6 +53,6 @@ npm install -g defi-trading-mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `defi-trading-mcp`. https://satohub.ai/resources/defi-trading-mcp — retrieved 2026-12-11.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `defi-trading-mcp`. https://satohub.ai/resources/defi-trading-mcp — retrieved 2026-12-12.
 
 [← All layers](../index.md)

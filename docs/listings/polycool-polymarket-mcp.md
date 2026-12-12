@@ -33,6 +33,6 @@ Sato Score: **⬡ 63** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `polycool-polymarket-mcp`. https://satohub.ai/resources/polycool-polymarket-mcp — retrieved 2026-12-11.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `polycool-polymarket-mcp`. https://satohub.ai/resources/polycool-polymarket-mcp — retrieved 2026-12-12.
 
 [← All layers](../index.md)

@@ -9,7 +9,7 @@ layout: "default"
 
 HIVE402 Futures is an API and SDK on Base.
 
-Sato Score: **⬡ 60** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 66** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -17,8 +17,10 @@ Sato Score: **⬡ 60** (Medium) — a measure of how open, active and verifiable
 - **Chains:** Base
 - **Standards:** mcp, x402
 - **Interfaces:** mcp, api
+- **Creator:** Script Master Labs LLC
 - **Open source:** Unknown
 - **Status:** Unknown
+- **Works with:** x402
 
 ## What we checked
 
@@ -30,6 +32,6 @@ Sato Score: **⬡ 60** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hive402-futures`. https://satohub.ai/resources/hive402-futures — retrieved 2026-12-11.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hive402-futures`. https://satohub.ai/resources/hive402-futures — retrieved 2026-12-12.
 
 [← All layers](../index.md)

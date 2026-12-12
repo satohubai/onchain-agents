@@ -34,6 +34,6 @@ Sato Score: **⬡ 84** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `celery-agent-skill-and-mcp`. https://satohub.ai/resources/celery-agent-skill-and-mcp — retrieved 2026-12-11.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `celery-agent-skill-and-mcp`. https://satohub.ai/resources/celery-agent-skill-and-mcp — retrieved 2026-12-12.
 
 [← All layers](../index.md)

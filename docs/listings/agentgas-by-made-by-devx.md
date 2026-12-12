@@ -9,7 +9,7 @@ layout: "default"
 
 AgentGas by Made By DevX is an MCP server.
 
-Sato Score: **⬡ 54** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 61** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -17,8 +17,10 @@ Sato Score: **⬡ 54** (Medium) — a measure of how open, active and verifiable
 - **Type:** Tool/Service
 - **Standards:** mcp
 - **Interfaces:** mcp
+- **Creator:** Made by DevX
 - **Open source:** Unknown
 - **Status:** Unknown
+- **Works with:** x402, USDC, MCP, Chainlink
 
 ## What we checked
 
@@ -30,6 +32,6 @@ Sato Score: **⬡ 54** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `agentgas-by-made-by-devx`. https://satohub.ai/resources/agentgas-by-made-by-devx — retrieved 2026-12-11.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `agentgas-by-made-by-devx`. https://satohub.ai/resources/agentgas-by-made-by-devx — retrieved 2026-12-12.
 
 [← All layers](../index.md)

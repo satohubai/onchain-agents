@@ -19,7 +19,7 @@ Sato Score: **⬡ 47** (Medium) — a measure of how open, active and verifiable
 - **Open source:** Yes
 - **Status:** Unknown
 - **Activity:** Dormant — last activity 16 months ago
-- **GitHub stars:** 49
+- **GitHub stars:** 48
 
 ## Deploy spec
 
@@ -46,6 +46,6 @@ cargo install solscan-mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `solscan-mcp`. https://satohub.ai/resources/solscan-mcp — retrieved 2026-12-11.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `solscan-mcp`. https://satohub.ai/resources/solscan-mcp — retrieved 2026-12-12.
 
 [← All layers](../index.md)
