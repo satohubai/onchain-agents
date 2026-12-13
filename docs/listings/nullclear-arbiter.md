@@ -19,7 +19,7 @@ Sato Score: **⬡ 83** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** mcp
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 14 days ago
+- **Activity:** Active — last activity 15 days ago
 - **GitHub stars:** 1
 - **Works with:** Coinbase AgentKit, ElizaOS, Model Context Protocol, x402, ERC-8004, Coinbase CDP Bazaar, PayAI
 
@@ -34,6 +34,6 @@ Sato Score: **⬡ 83** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `nullclear-arbiter`. https://satohub.ai/resources/nullclear-arbiter — retrieved 2026-12-12.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `nullclear-arbiter`. https://satohub.ai/resources/nullclear-arbiter — retrieved 2026-12-13.
 
 [← All layers](../index.md)

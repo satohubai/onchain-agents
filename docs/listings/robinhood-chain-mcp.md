@@ -37,6 +37,6 @@ Sato Score: **⬡ 54** (Medium), -5 over 7 days — a measure of how open, activ
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `robinhood-chain-mcp`. https://satohub.ai/resources/robinhood-chain-mcp — retrieved 2026-12-12.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `robinhood-chain-mcp`. https://satohub.ai/resources/robinhood-chain-mcp — retrieved 2026-12-13.
 
 [← All layers](../index.md)

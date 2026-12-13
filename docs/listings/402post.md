@@ -21,7 +21,7 @@ Sato Score: **⬡ 84** (High), +2 over 7 days — a measure of how open, active 
 - **Creator:** Georgi Kalchev
 - **Open source:** Partial
 - **Status:** Early
-- **Activity:** Active — last activity 26 days ago
+- **Activity:** Active — last activity 27 days ago
 - **GitHub stars:** 0
 - **Deploys as:** hosted, remote MCP (Streamable HTTP)
 
@@ -36,6 +36,6 @@ Sato Score: **⬡ 84** (High), +2 over 7 days — a measure of how open, active 
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `402post`. https://satohub.ai/resources/402post — retrieved 2026-12-12.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `402post`. https://satohub.ai/resources/402post — retrieved 2026-12-13.
 
 [← All layers](../index.md)

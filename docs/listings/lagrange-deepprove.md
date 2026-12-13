@@ -20,7 +20,7 @@ Sato Score: **⬡ 61** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Lagrange Labs
 - **Open source:** Partial
 - **Status:** Unknown
-- **Activity:** Active — last activity 4 days ago
+- **Activity:** Active — last activity 5 days ago
 - **GitHub stars:** 3.4k
 
 ## What we checked
@@ -34,6 +34,6 @@ Sato Score: **⬡ 61** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lagrange-deepprove`. https://satohub.ai/resources/lagrange-deepprove — retrieved 2026-12-12.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lagrange-deepprove`. https://satohub.ai/resources/lagrange-deepprove — retrieved 2026-12-13.
 
 [← All layers](../index.md)

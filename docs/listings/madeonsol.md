@@ -36,6 +36,6 @@ Sato Score: **⬡ 82** (High), +10 over 7 days — a measure of how open, active
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `madeonsol`. https://satohub.ai/resources/madeonsol — retrieved 2026-12-12.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `madeonsol`. https://satohub.ai/resources/madeonsol — retrieved 2026-12-13.
 
 [← All layers](../index.md)

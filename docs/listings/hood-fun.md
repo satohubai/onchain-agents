@@ -33,6 +33,6 @@ Sato Score: **⬡ 22** (Low) — a measure of how open, active and verifiable th
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hood-fun`. https://satohub.ai/resources/hood-fun — retrieved 2026-12-12.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hood-fun`. https://satohub.ai/resources/hood-fun — retrieved 2026-12-13.
 
 [← All layers](../index.md)

@@ -19,7 +19,7 @@ Sato Score: **⬡ 84** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** api
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity today
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 0
 - **Deploys as:** local, self-hosted
 - **Works with:** Binance Agentic Wallet, Agent ID, MCP, skills CLI, Codex, MCPB
@@ -34,6 +34,6 @@ Sato Score: **⬡ 84** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `celery-agent-skill-and-mcp`. https://satohub.ai/resources/celery-agent-skill-and-mcp — retrieved 2026-12-12.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `celery-agent-skill-and-mcp`. https://satohub.ai/resources/celery-agent-skill-and-mcp — retrieved 2026-12-13.
 
 [← All layers](../index.md)

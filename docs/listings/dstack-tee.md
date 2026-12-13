@@ -20,7 +20,7 @@ Sato Score: **⬡ 74** (High) — a measure of how open, active and verifiable t
 - **Creator:** Dstack-TEE
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity today
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 597
 - **Deploys as:** self-hosted bare metal Intel TDX, self-hosted bare metal AMD SEV-SNP, Phala Cloud, GCP Confidential VMs, AWS Nitro Enclaves
 - **Works with:** Docker Compose, NVIDIA Confidential Computing, Python SDK, TypeScript SDK, Rust SDK, Go SDK, Ethereum smart contracts
@@ -36,6 +36,6 @@ Sato Score: **⬡ 74** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `dstack-tee`. https://satohub.ai/resources/dstack-tee — retrieved 2026-12-12.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `dstack-tee`. https://satohub.ai/resources/dstack-tee — retrieved 2026-12-13.
 
 [← All layers](../index.md)

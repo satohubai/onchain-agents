@@ -22,7 +22,7 @@ Sato Score: **⬡ 67** (Medium), -10 over 7 days — a measure of how open, acti
 - **Creator:** ChainAware
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Recent — last activity 30 days ago
+- **Activity:** Recent — last activity 1 month ago
 - **GitHub stars:** 10
 - **Deploys as:** MCP server, API
 - **Works with:** MCP, Telegram, Discord
@@ -52,6 +52,6 @@ claude mcp add --transport sse chainaware-behavioural-prediction-mcp-server http
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `chainaware`. https://satohub.ai/resources/chainaware — retrieved 2026-12-12.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `chainaware`. https://satohub.ai/resources/chainaware — retrieved 2026-12-13.
 
 [← All layers](../index.md)

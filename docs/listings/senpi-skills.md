@@ -21,7 +21,7 @@ Sato Score: **⬡ 61** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Senpi
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity 2 days ago
 - **GitHub stars:** 150
 
 ## What we checked
@@ -35,6 +35,6 @@ Sato Score: **⬡ 61** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `senpi-skills`. https://satohub.ai/resources/senpi-skills — retrieved 2026-12-12.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `senpi-skills`. https://satohub.ai/resources/senpi-skills — retrieved 2026-12-13.
 
 [← All layers](../index.md)

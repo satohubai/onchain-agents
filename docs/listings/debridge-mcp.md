@@ -22,7 +22,7 @@ Sato Score: **⬡ 78** (High) — a measure of how open, active and verifiable t
 - **Creator:** deBridge
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Recent — last activity 1 month ago
+- **Activity:** Recent — last activity 2 months ago
 - **GitHub stars:** 31
 - **Deploys as:** Hosted API, npm, Docker, Streamable HTTP, stdio
 - **Works with:** Claude Code, Claude Web, Claude Desktop, Cursor, GitHub Copilot, Windsurf, Cline, Continue, Zed, OpenClaw
@@ -52,6 +52,6 @@ claude mcp add debridge --transport http https://agents.debridge.com/mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `debridge-mcp`. https://satohub.ai/resources/debridge-mcp — retrieved 2026-12-12.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `debridge-mcp`. https://satohub.ai/resources/debridge-mcp — retrieved 2026-12-13.
 
 [← All layers](../index.md)

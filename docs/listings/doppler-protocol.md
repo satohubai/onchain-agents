@@ -21,7 +21,7 @@ Sato Score: **⬡ 66** (Medium), +15 over 7 days — a measure of how open, acti
 - **Creator:** Whetstone Research
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Active — last activity 4 days ago
+- **Activity:** Active — last activity 5 days ago
 - **GitHub stars:** 105
 
 ## What we checked
@@ -35,6 +35,6 @@ Sato Score: **⬡ 66** (Medium), +15 over 7 days — a measure of how open, acti
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `doppler-protocol`. https://satohub.ai/resources/doppler-protocol — retrieved 2026-12-12.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `doppler-protocol`. https://satohub.ai/resources/doppler-protocol — retrieved 2026-12-13.
 
 [← All layers](../index.md)

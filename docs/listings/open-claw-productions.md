@@ -32,6 +32,6 @@ Sato Score: **⬡ 47** (Medium), +1 over 7 days — a measure of how open, activ
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `open-claw-productions`. https://satohub.ai/resources/open-claw-productions — retrieved 2026-12-12.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `open-claw-productions`. https://satohub.ai/resources/open-claw-productions — retrieved 2026-12-13.
 
 [← All layers](../index.md)

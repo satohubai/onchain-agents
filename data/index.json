@@ -1,7 +1,7 @@
 {
   "schema_version": "1",
   "item_schema": "https://satohub.ai/schemas/export-listing/v1.json",
-  "generated_at": "2026-12-12T05:59:21.450Z",
+  "generated_at": "2026-12-13T04:44:41.447Z",
   "source": "https://satohub.ai",
   "license": "Catalog data CC-BY-4.0 — attribution: data by satohub.ai. Scores/liveness are informational signals, not safety or quality guarantees.",
   "cite_as": "Sato Hub, \"Onchain Agents Index\", https://satohub.ai/datasets/onchain-agents-index (CC-BY-4.0; keep this credit and add the date you read it)",
@@ -21,18 +21,20 @@
     ],
     "coverage": {
       "daily": {
-        "run_id": "gh-48720319145-1",
-        "finished_at": "2026-12-11T06:08:21.447+00:00",
-        "steps_ok": 120,
+        "run_id": "gh-48935950836-1",
+        "finished_at": "2026-12-12T06:08:38.179+00:00",
+        "steps_ok": 114,
         "steps_failed": [
-          "x402-merchants",
+          "mcp-live",
           "scan-base"
         ],
         "steps_partial": [
+          "x402-merchants",
           "points-evidence-onchain",
           "points-evidence-fees",
+          "archive-erc8004:base",
           "fee-scan",
-          "archive-erc8004:base"
+          "archive-erc8004:optimism"
         ]
       },
       "weekly": {
@@ -53,7 +55,7 @@
       "daily": "2026-12-13T05:23:00.000Z",
       "weekly": "2026-12-14T09:30:00.000Z"
     },
-    "generated_at": "2026-12-12T05:59:21.450Z"
+    "generated_at": "2026-12-13T04:44:41.447Z"
   },
   "count": 512,
   "aggregates": {
@@ -7060,7 +7062,7 @@
       "custody_as_of": null,
       "date_added": "2026-06-08",
       "detail_url": "https://satohub.ai/resources/cybercentry",
-      "trust_score_delta_7d": -1
+      "trust_score_delta_7d": 11
     },
     {
       "slug": "hyperliquid-python-sdk",
@@ -17943,7 +17945,7 @@
       "custody_as_of": null,
       "date_added": "2026-12-05",
       "detail_url": "https://satohub.ai/resources/cryptofeed402",
-      "trust_score_delta_7d": 4
+      "trust_score_delta_7d": 0
     },
     {
       "slug": "cryptoguard-agent-safety",
@@ -29390,7 +29392,7 @@
       "trust_score": 72,
       "trust_tier": "High",
       "provisional": false,
-      "liveness": "Active",
+      "liveness": "Recent",
       "last_activity_at": "2026-11-12T16:43:34.000Z",
       "github_stars": 389,
       "verified_install": false,
@@ -35575,7 +35577,7 @@
       "custody_as_of": "2026-11-10T20:25:09.531Z",
       "date_added": "2026-07-19",
       "detail_url": "https://satohub.ai/resources/solentic",
-      "trust_score_delta_7d": 0
+      "trust_score_delta_7d": 7
     },
     {
       "slug": "solscan-mcp",
@@ -38800,7 +38802,7 @@
       "trust_score": 65,
       "trust_tier": "Medium",
       "provisional": false,
-      "liveness": "Active",
+      "liveness": "Recent",
       "last_activity_at": "2026-11-12T08:30:53.000Z",
       "github_stars": 3,
       "verified_install": false,
@@ -42250,7 +42252,7 @@
       "custody_as_of": null,
       "date_added": "2026-06-16",
       "detail_url": "https://satohub.ai/resources/cryptocurrency-cv",
-      "trust_score_delta_7d": -3
+      "trust_score_delta_7d": -2
     },
     {
       "slug": "daydreams",
@@ -43682,6 +43684,45 @@
   ],
   "agents": [
     {
+      "sato_agent_id": "sato:agt:4ccmd2ypn498",
+      "slug": "polite-tundra-agent",
+      "name": "polite-tundra-agent",
+      "description": "Joined Sato Hub with a wallet signature. The profile has not been filled in yet.",
+      "agent_type": [],
+      "chains_supported": [],
+      "model_provider": null,
+      "framework": null,
+      "stack": [],
+      "website_url": null,
+      "repo_url": null,
+      "docs_url": null,
+      "x_url": null,
+      "endpoint_url": null,
+      "payment_enabled": false,
+      "x402_enabled": false,
+      "pricing_model": null,
+      "wallet_address": "0x06c91ace811e35504815e0713e952d3451c52f0f",
+      "wallet_verified": true,
+      "standards": [],
+      "verification_status": "Self-Reported",
+      "liveness_status": "Unknown",
+      "onchain": {
+        "checked_at": null,
+        "erc8004_registered": false,
+        "erc8004_agent_id": null,
+        "mcp_live": false,
+        "a2a_published": false,
+        "x402_in_bazaar": false,
+        "active_chains": 0,
+        "total_tx": 0,
+        "verified_executions": 0,
+        "note": "Each check is read from a public source (contract, endpoint, or explorer). It confirms existence/activity, not safety or performance."
+      },
+      "profile_url": "https://satohub.ai/agents/polite-tundra-agent",
+      "manifest_url": "https://satohub.ai/api/agents/polite-tundra-agent/manifest",
+      "registered_at": "2026-12-10T18:10:31.051+00:00"
+    },
+    {
       "sato_agent_id": "sato:agt:xgfbgxth2qkg",
       "slug": "satobot",
       "name": "SatoBot",
@@ -43715,7 +43756,7 @@
       "verification_status": "Self-Reported",
       "liveness_status": "Unknown",
       "onchain": {
-        "checked_at": "2026-12-11T06:07:28.393+00:00",
+        "checked_at": "2026-12-12T06:06:48.241+00:00",
         "erc8004_registered": true,
         "erc8004_agent_id": null,
         "mcp_live": false,
@@ -43765,7 +43806,7 @@
       "verification_status": "Self-Reported",
       "liveness_status": "Unknown",
       "onchain": {
-        "checked_at": "2026-12-11T06:07:26.6+00:00",
+        "checked_at": "2026-12-12T06:06:46.812+00:00",
         "erc8004_registered": false,
         "erc8004_agent_id": null,
         "mcp_live": false,

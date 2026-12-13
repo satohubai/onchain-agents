@@ -20,7 +20,7 @@ Sato Score: **⬡ 64** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Marlin
 - **Open source:** Unknown
 - **Status:** Unknown
-- **Activity:** Active — last activity 5 days ago
+- **Activity:** Active — last activity 6 days ago
 - **GitHub stars:** 81
 - **Deploys as:** Confidential VMs, Serverless
 
@@ -35,6 +35,6 @@ Sato Score: **⬡ 64** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `marlin-oyster`. https://satohub.ai/resources/marlin-oyster — retrieved 2026-12-12.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `marlin-oyster`. https://satohub.ai/resources/marlin-oyster — retrieved 2026-12-13.
 
 [← All layers](../index.md)

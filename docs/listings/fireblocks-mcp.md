@@ -38,6 +38,6 @@ Sato Score: **⬡ 60** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `fireblocks-mcp`. https://satohub.ai/resources/fireblocks-mcp — retrieved 2026-12-12.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `fireblocks-mcp`. https://satohub.ai/resources/fireblocks-mcp — retrieved 2026-12-13.
 
 [← All layers](../index.md)

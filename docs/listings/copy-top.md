@@ -20,7 +20,7 @@ Sato Score: **⬡ 75** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** mcp, api
 - **Open source:** Partial
 - **Status:** Early
-- **Activity:** Active — last activity 7 days ago
+- **Activity:** Active — last activity 8 days ago
 - **GitHub stars:** 0
 - **Deploys as:** hosted
 
@@ -35,6 +35,6 @@ Sato Score: **⬡ 75** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `copy-top`. https://satohub.ai/resources/copy-top — retrieved 2026-12-12.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `copy-top`. https://satohub.ai/resources/copy-top — retrieved 2026-12-13.
 
 [← All layers](../index.md)
