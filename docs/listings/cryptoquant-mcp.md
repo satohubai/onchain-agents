@@ -9,7 +9,7 @@ layout: "default"
 
 Official CryptoQuant MCP server exposing on-chain metrics like MVRV, SOPR, and exchange flows to agents.
 
-Sato Score: **⬡ 83** (High), +10 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 84** (High), +11 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -22,8 +22,8 @@ Sato Score: **⬡ 83** (High), +10 over 7 days — a measure of how open, active
 - **Creator:** CryptoQuant
 - **Open source:** Yes
 - **Status:** Unknown
-- **Activity:** Active — last activity 5 days ago
-- **GitHub stars:** 7
+- **Activity:** Active — last activity 6 days ago
+- **GitHub stars:** 10
 - **Deploys as:** npm, remote server
 - **Works with:** Claude Desktop, Claude Code, Cursor, Claude (claude.ai), ChatGPT, VS Code
 
@@ -53,6 +53,6 @@ npx -y cryptoquant-mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `cryptoquant-mcp`. https://satohub.ai/resources/cryptoquant-mcp — retrieved 2026-12-13.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `cryptoquant-mcp`. https://satohub.ai/resources/cryptoquant-mcp — retrieved 2026-12-14.
 
 [← All layers](../index.md)

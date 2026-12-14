@@ -9,7 +9,7 @@ layout: "default"
 
 Pre-built MCP blockchain capability modules giving agents fraud detection, AML scoring, wallet profiling, and token analysis.
 
-Sato Score: **⬡ 67** (Medium), -10 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 77** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -22,7 +22,7 @@ Sato Score: **⬡ 67** (Medium), -10 over 7 days — a measure of how open, acti
 - **Creator:** ChainAware
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Recent — last activity 1 month ago
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 10
 - **Deploys as:** MCP server, API
 - **Works with:** MCP, Telegram, Discord
@@ -52,6 +52,6 @@ claude mcp add --transport sse chainaware-behavioural-prediction-mcp-server http
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `chainaware`. https://satohub.ai/resources/chainaware — retrieved 2026-12-13.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `chainaware`. https://satohub.ai/resources/chainaware — retrieved 2026-12-14.
 
 [← All layers](../index.md)

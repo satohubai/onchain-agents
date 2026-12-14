@@ -23,7 +23,7 @@ Sato Score: **⬡ 51** (Medium) — a measure of how open, active and verifiable
 - **Open source:** Yes
 - **Status:** Active
 - **Activity:** Quiet — last activity 8 months ago
-- **GitHub stars:** 59
+- **GitHub stars:** 58
 - **Deploys as:** Docker, Local (uv), Docker Compose
 - **Works with:** Claude Code, Gemini CLI, Hummingbot API
 
@@ -53,6 +53,6 @@ cd mcp && uv sync
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hummingbot-mcp`. https://satohub.ai/resources/hummingbot-mcp — retrieved 2026-12-13.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hummingbot-mcp`. https://satohub.ai/resources/hummingbot-mcp — retrieved 2026-12-14.
 
 [← All layers](../index.md)
