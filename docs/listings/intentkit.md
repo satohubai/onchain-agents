@@ -9,7 +9,7 @@ layout: "default"
 
 Open-source, self-hosted framework for running collaborative clusters of onchain AI agents.
 
-Sato Score: **⬡ 83** (High), +10 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 75** (High), +2 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -20,7 +20,7 @@ Sato Score: **⬡ 83** (High), +10 over 7 days — a measure of how open, active
 - **Creator:** Crestal Network
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity today
 - **GitHub stars:** 6.5k
 - **Deploys as:** self-hosted, Docker, library, API, Docker Compose, Docker Swarm
 - **Works with:** Twitter, Telegram, Web3, Slack, Lark
@@ -37,12 +37,11 @@ pip install intentkit
 - **Requires:** an LLM key (OPENAI_API_KEY or others), PostgreSQL + Redis for the cluster
 - **License:** MIT
 - **MCP native:** no
-- **Deploy status:** verified
-- **As of:** 2026-12-07
+- **Deploy status:** failed
+- **As of:** 2026-12-14
 
 ## What we checked
 
-- Install reproduced in an isolated container on 2026-12-07.
 - Live endpoint probed by us: 85.6% of our checks succeeded over 90 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Unverified**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
@@ -52,6 +51,6 @@ pip install intentkit
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `intentkit`. https://satohub.ai/resources/intentkit — retrieved 2026-12-14.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `intentkit`. https://satohub.ai/resources/intentkit — retrieved 2026-12-15.
 
 [← All layers](../index.md)

@@ -18,7 +18,7 @@ Sato Score: **⬡ 52** (Medium) — a measure of how open, active and verifiable
 - **Chains:** Base, Solana, BNB Chain, Ethereum, Arbitrum, Avalanche, Monad
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Quiet — last activity 4 months ago
+- **Activity:** Quiet — last activity 5 months ago
 - **GitHub stars:** 4
 
 ## Deploy spec
@@ -47,6 +47,6 @@ npx -y @printr/mcp@latest
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `printr`. https://satohub.ai/resources/printr — retrieved 2026-12-14.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `printr`. https://satohub.ai/resources/printr — retrieved 2026-12-15.
 
 [← All layers](../index.md)

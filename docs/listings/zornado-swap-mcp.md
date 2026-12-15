@@ -31,6 +31,6 @@ Sato Score: **⬡ 59** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `zornado-swap-mcp`. https://satohub.ai/resources/zornado-swap-mcp — retrieved 2026-12-14.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `zornado-swap-mcp`. https://satohub.ai/resources/zornado-swap-mcp — retrieved 2026-12-15.
 
 [← All layers](../index.md)

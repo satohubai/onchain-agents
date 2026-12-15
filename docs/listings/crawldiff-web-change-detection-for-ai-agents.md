@@ -9,7 +9,7 @@ layout: "default"
 
 CrawlDiff — Web Change Detection for AI Agents is an API and SDK on Base.
 
-Sato Score: **⬡ 51** (Medium), +7 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 51** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -31,6 +31,6 @@ Sato Score: **⬡ 51** (Medium), +7 over 7 days — a measure of how open, activ
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `crawldiff-web-change-detection-for-ai-agents`. https://satohub.ai/resources/crawldiff-web-change-detection-for-ai-agents — retrieved 2026-12-14.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `crawldiff-web-change-detection-for-ai-agents`. https://satohub.ai/resources/crawldiff-web-change-detection-for-ai-agents — retrieved 2026-12-15.
 
 [← All layers](../index.md)

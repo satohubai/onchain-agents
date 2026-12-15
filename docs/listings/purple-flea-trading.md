@@ -18,7 +18,7 @@ Sato Score: **⬡ 37** (Low) — a measure of how open, active and verifiable th
 - **Chains:** Hyperliquid
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Quiet — last activity 8 months ago
+- **Activity:** Quiet — last activity 9 months ago
 - **GitHub stars:** 0
 - **Deploys as:** hosted API, self-hosted
 
@@ -50,6 +50,6 @@ npm run dev
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `purple-flea-trading`. https://satohub.ai/resources/purple-flea-trading — retrieved 2026-12-14.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `purple-flea-trading`. https://satohub.ai/resources/purple-flea-trading — retrieved 2026-12-15.
 
 [← All layers](../index.md)

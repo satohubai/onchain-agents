@@ -18,7 +18,7 @@ Sato Score: **⬡ 34** (Low) — a measure of how open, active and verifiable th
 - **Chains:** Base, Bitcoin, XRP Ledger, Tron
 - **Open source:** Partial
 - **Status:** Early
-- **Activity:** Quiet — last activity 8 months ago
+- **Activity:** Quiet — last activity 9 months ago
 - **GitHub stars:** 0
 
 ## What we checked
@@ -32,6 +32,6 @@ Sato Score: **⬡ 34** (Low) — a measure of how open, active and verifiable th
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `eruditepay-blockchain-intelligence`. https://satohub.ai/resources/eruditepay-blockchain-intelligence — retrieved 2026-12-14.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `eruditepay-blockchain-intelligence`. https://satohub.ai/resources/eruditepay-blockchain-intelligence — retrieved 2026-12-15.
 
 [← All layers](../index.md)

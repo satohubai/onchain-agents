@@ -23,7 +23,7 @@ Sato Score: **⬡ 72** (High) — a measure of how open, active and verifiable t
 - **Open source:** Yes
 - **Status:** Active
 - **Activity:** Active — last activity 2 days ago
-- **GitHub stars:** 92.6k
+- **GitHub stars:** 92.8k
 
 ## Deploy spec
 
@@ -50,6 +50,6 @@ npx -y @modelcontextprotocol/server-everything
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `mcp-reference-servers`. https://satohub.ai/resources/mcp-reference-servers — retrieved 2026-12-14.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `mcp-reference-servers`. https://satohub.ai/resources/mcp-reference-servers — retrieved 2026-12-15.
 
 [← All layers](../index.md)

@@ -33,7 +33,7 @@ npm install defi-yield-scanner-mcp
 - **License:** MIT
 - **MCP native:** yes
 - **Deploy status:** unknown
-- **As of:** 2026-12-07
+- **As of:** 2026-12-14
 
 ## What we checked
 
@@ -46,6 +46,6 @@ npm install defi-yield-scanner-mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `defi-yield-scanner-mcp`. https://satohub.ai/resources/defi-yield-scanner-mcp — retrieved 2026-12-14.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `defi-yield-scanner-mcp`. https://satohub.ai/resources/defi-yield-scanner-mcp — retrieved 2026-12-15.
 
 [← All layers](../index.md)
