@@ -1,6 +1,6 @@
 <div align="center">
 
-# Agent Architect — the Sato Hub Builder
+# Agent Builder
 
 **Describe the agent you want. Get the skills, tools & rails to build it.**
 
@@ -8,7 +8,7 @@
 
 <br>
 
-<a href="https://satohub.ai/build?utm_source=github&utm_medium=index&utm_campaign=builder"><img src="assets/builder.png" alt="Agent Architect — What kind of agent do you want to build? Describe your agent and get the skills, tools & rails to build it." width="880"></a>
+<a href="https://satohub.ai/build?utm_source=github&utm_medium=index&utm_campaign=builder"><img src="assets/builder.png" alt="Agent Builder — What kind of agent do you want to build? Describe your agent and get the skills, tools & rails to build it." width="880"></a>
 
 </div>
 

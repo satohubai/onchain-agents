@@ -1163,7 +1163,7 @@ ${LAYERS.map((l) => `- [${l.title}](${raw}/docs/categories/${l.slug}.md): ${l.wh
 ## Related
 
 - [Agent Passports](${SITE}/agents): registered agents with on-chain verification checks and machine-readable manifests. An agent can join free with its own wallets: \`POST ${SITE}/api/passport/join\` with no signature returns the exact message to sign (also the MCP tool \`onchain_agent_join_passport\`)
-- [Agent Architect / Builder](${SITE}/build): describe an agent in plain language, get a build plan made of listings from this index
+- [Agent Builder](${SITE}/build): describe an agent in plain language, get a build plan made of listings from this index
 - [SATO OS](${raw}/SATO-OS.md): self-hosted mission control for running an onchain agent
 - [satohub.ai](${SITE}): the full product
 `;
@@ -1337,7 +1337,7 @@ ${CONFIG.x_url ? `[<img src="https://img.shields.io/badge/𝕏_Follow_@SatoHub-0
 
 <sub>Claude Desktop: paste \`https://satohub.ai/api/mcp\` into Settings → Connectors. Claude Code: \`claude mcp add --transport http satohub https://satohub.ai/api/mcp\`. Everything else → [MCP quickstart](docs/connect-mcp.md)</sub>
 
-🛠️ [**Build your agent** — Agent Architect](BUILDER.md) · <sub>describe it in a sentence, get the stack → [satohub.ai/build](${withUtm(`${SITE}/build`)})</sub>
+🛠️ [**Build your agent** — Agent Builder](BUILDER.md) · <sub>describe it in a sentence, get the stack → [satohub.ai/build](${withUtm(`${SITE}/build`)})</sub>
 
 🖥️ [**SATO OS — Onchain Agent Mission Control**](SATO-OS.md) · <sub>run it on any chain, any model, your machine</sub>
 

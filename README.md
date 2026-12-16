@@ -231,7 +231,7 @@ Per-layer pages with every listing: [docs/index.md](docs/index.md) · per-listin
 
 <sub>Claude Desktop: paste `https://satohub.ai/api/mcp` into Settings → Connectors. Claude Code: `claude mcp add --transport http satohub https://satohub.ai/api/mcp`. Everything else → [MCP quickstart](docs/connect-mcp.md)</sub>
 
-🛠️ [**Build your agent** — Agent Architect](BUILDER.md) · <sub>describe it in a sentence, get the stack → [satohub.ai/build](https://satohub.ai/build?utm_source=github&utm_medium=index&utm_campaign=onchain-agents)</sub>
+🛠️ [**Build your agent** — Agent Builder](BUILDER.md) · <sub>describe it in a sentence, get the stack → [satohub.ai/build](https://satohub.ai/build?utm_source=github&utm_medium=index&utm_campaign=onchain-agents)</sub>
 
 🖥️ [**SATO OS — Onchain Agent Mission Control**](SATO-OS.md) · <sub>run it on any chain, any model, your machine</sub>
 
