@@ -9,7 +9,7 @@ layout: "default"
 
 Moon Catcher Wire is an MCP server.
 
-Sato Score: **⬡ 77** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 77** (High), +6 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -34,6 +34,6 @@ Sato Score: **⬡ 77** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `moon-catcher-wire`. https://satohub.ai/resources/moon-catcher-wire — retrieved 2026-12-15.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `moon-catcher-wire`. https://satohub.ai/resources/moon-catcher-wire — retrieved 2026-12-16.
 
 [← All layers](../index.md)

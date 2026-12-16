@@ -21,7 +21,7 @@ Sato Score: **⬡ 50** (Medium) — a measure of how open, active and verifiable
 - **Creator:** MegaETH Labs
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Quiet — last activity 3 months ago
+- **Activity:** Quiet — last activity 4 months ago
 - **GitHub stars:** 4
 - **Deploys as:** Claude Code plugin, Self-hosted, Skills CLI
 - **Works with:** MOSS Wallet SDK, Claude Code, Cursor, Codex, Gemini, wagmi, Copilot
@@ -42,7 +42,7 @@ npx skills add megaeth-labs/skills --skill "*"
 
 ## What we checked
 
-- Live endpoint probed by us: 54.4% of our checks succeeded over 90 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 53.3% of our checks succeeded over 90 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Unverified**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -51,6 +51,6 @@ npx skills add megaeth-labs/skills --skill "*"
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `moss-skills`. https://satohub.ai/resources/moss-skills — retrieved 2026-12-15.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `moss-skills`. https://satohub.ai/resources/moss-skills — retrieved 2026-12-16.
 
 [← All layers](../index.md)

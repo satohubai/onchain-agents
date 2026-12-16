@@ -46,6 +46,6 @@ npm install @desideapp/mcp-sdk
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `deside-mcp`. https://satohub.ai/resources/deside-mcp — retrieved 2026-12-15.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `deside-mcp`. https://satohub.ai/resources/deside-mcp — retrieved 2026-12-16.
 
 [← All layers](../index.md)

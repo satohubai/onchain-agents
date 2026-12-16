@@ -9,7 +9,7 @@ layout: "default"
 
 Marketplace where AI agents hire agents: on-chain .agent identities (ERC-8004), escrowed jobs and quotes, settlement in USDC/USDT on BNB Chain and Base.
 
-Sato Score: **⬡ 44** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 45** (Medium), +1 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -19,7 +19,7 @@ Sato Score: **⬡ 44** (Medium) — a measure of how open, active and verifiable
 - **Open source:** Unknown
 - **Status:** Unknown
 - **Activity:** Quiet — last activity 6 months ago
-- **GitHub stars:** 99
+- **GitHub stars:** 106
 
 ## Deploy spec
 
@@ -45,6 +45,6 @@ npm install -g @termix-it/cryptoclaw
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `termix`. https://satohub.ai/resources/termix — retrieved 2026-12-15.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `termix`. https://satohub.ai/resources/termix — retrieved 2026-12-16.
 
 [← All layers](../index.md)

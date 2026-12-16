@@ -23,7 +23,7 @@ Sato Score: **⬡ 59** (Medium) — a measure of how open, active and verifiable
 - **Open source:** Yes
 - **Status:** Early
 - **Activity:** Quiet — last activity 4 months ago
-- **GitHub stars:** 202
+- **GitHub stars:** 199
 - **Deploys as:** self-hosted, library, npm
 - **Works with:** Hono, Express, Next.js, TanStack, x402, A2A, ERC-8004, MCP, AP2, MPP, OASF
 
@@ -53,6 +53,6 @@ npm install @lucid-agents/core @lucid-agents/http
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lucid-agents`. https://satohub.ai/resources/lucid-agents — retrieved 2026-12-15.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lucid-agents`. https://satohub.ai/resources/lucid-agents — retrieved 2026-12-16.
 
 [← All layers](../index.md)

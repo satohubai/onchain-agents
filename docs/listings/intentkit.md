@@ -20,7 +20,7 @@ Sato Score: **⬡ 75** (High), +2 over 7 days — a measure of how open, active 
 - **Creator:** Crestal Network
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity today
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 6.5k
 - **Deploys as:** self-hosted, Docker, library, API, Docker Compose, Docker Swarm
 - **Works with:** Twitter, Telegram, Web3, Slack, Lark
@@ -51,6 +51,6 @@ pip install intentkit
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `intentkit`. https://satohub.ai/resources/intentkit — retrieved 2026-12-15.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `intentkit`. https://satohub.ai/resources/intentkit — retrieved 2026-12-16.
 
 [← All layers](../index.md)

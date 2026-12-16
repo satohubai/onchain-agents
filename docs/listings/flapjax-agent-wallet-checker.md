@@ -29,6 +29,6 @@ Sato Score: **⬡ 29** (Low) — a measure of how open, active and verifiable th
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `flapjax-agent-wallet-checker`. https://satohub.ai/resources/flapjax-agent-wallet-checker — retrieved 2026-12-15.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `flapjax-agent-wallet-checker`. https://satohub.ai/resources/flapjax-agent-wallet-checker — retrieved 2026-12-16.
 
 [← All layers](../index.md)

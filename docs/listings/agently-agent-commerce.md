@@ -23,7 +23,7 @@ Sato Score: **⬡ 62** (Medium) — a measure of how open, active and verifiable
 - **Open source:** Yes
 - **Status:** Early
 - **Activity:** Quiet — last activity 5 months ago
-- **GitHub stars:** 73
+- **GitHub stars:** 71
 - **Deploys as:** CLI
 - **Works with:** MCP, A2A, x402, OpenClaw
 
@@ -53,6 +53,6 @@ npm install -g use-agently
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `agently-agent-commerce`. https://satohub.ai/resources/agently-agent-commerce — retrieved 2026-12-15.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `agently-agent-commerce`. https://satohub.ai/resources/agently-agent-commerce — retrieved 2026-12-16.
 
 [← All layers](../index.md)

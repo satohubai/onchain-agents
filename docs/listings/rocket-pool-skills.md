@@ -21,7 +21,7 @@ Sato Score: **⬡ 48** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Rocket Pool
 - **Open source:** Yes
 - **Status:** Unknown
-- **Activity:** Quiet — last activity 3 months ago
+- **Activity:** Quiet — last activity 4 months ago
 - **GitHub stars:** 3
 - **Works with:** Foundry, cast, Ethereum MCP tools
 
@@ -50,6 +50,6 @@ git clone https://github.com/rocket-pool/skills
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `rocket-pool-skills`. https://satohub.ai/resources/rocket-pool-skills — retrieved 2026-12-15.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `rocket-pool-skills`. https://satohub.ai/resources/rocket-pool-skills — retrieved 2026-12-16.
 
 [← All layers](../index.md)
