@@ -20,7 +20,7 @@ Sato Score: **⬡ 73** (High) — a measure of how open, active and verifiable t
 - **Use cases:** trading, data, security, build
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Active — last activity today
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 234
 
 ## Deploy spec

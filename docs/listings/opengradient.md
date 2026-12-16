@@ -21,7 +21,7 @@ Sato Score: **⬡ 67** (Medium) — a measure of how open, active and verifiable
 - **Creator:** OpenGradient
 - **Open source:** Partial
 - **Status:** Beta
-- **Activity:** Active — last activity 22 days ago
+- **Activity:** Active — last activity 23 days ago
 - **GitHub stars:** 100
 
 ## What we checked

@@ -21,7 +21,7 @@ Sato Score: **⬡ 60** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Polymarket
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Quiet — last activity 9 months ago
+- **Activity:** Quiet — last activity 10 months ago
 - **GitHub stars:** 208
 - **Works with:** Polymarket CLOB API, Gamma API, Data API, Bridge API, Relayer, WebSocket, TypeScript SDK, Python SDK, Rust SDK, Builder Relayer Client, Builder Signing SDK
 

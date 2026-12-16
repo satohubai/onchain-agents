@@ -22,7 +22,7 @@ Sato Score: **⬡ 85** (High) — a measure of how open, active and verifiable t
 - **Creator:** AlgoVault Labs
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity today
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 10
 - **Deploys as:** npm
 - **Works with:** Claude Desktop, Claude Code, Cursor, Cline, Codex, Windsurf, Continue.dev, LangChain, LlamaIndex, Microsoft Agent Framework, CrewAI, Binance

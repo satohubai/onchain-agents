@@ -22,7 +22,7 @@ Sato Score: **⬡ 78** (High) — a measure of how open, active and verifiable t
 - **Creator:** Socket
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Active — last activity today
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 351
 - **Deploys as:** npm, mcp server, hosted
 - **Works with:** npm, pnpm, yarn, Claude Desktop, GitHub, GitLab, Bitbucket, Jenkins, Azure DevOps, Slack, Jira, Linear

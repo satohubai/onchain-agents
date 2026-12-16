@@ -21,7 +21,7 @@ Sato Score: **⬡ 73** (High) — a measure of how open, active and verifiable t
 - **Creator:** ZetaChain
 - **Open source:** Unknown
 - **Status:** Unknown
-- **Activity:** Active — last activity 5 days ago
+- **Activity:** Active — last activity 6 days ago
 - **GitHub stars:** 6
 - **Deploys as:** npm install -g / npx
 - **Works with:** Claude Code, Cursor

@@ -22,7 +22,7 @@ Sato Score: **⬡ 75** (High), +10 over 7 days — a measure of how open, active
 - **Creator:** Kraken
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 5 days ago
+- **Activity:** Active — last activity 6 days ago
 - **GitHub stars:** 767
 - **Deploys as:** Binary install (curl installer script), Cargo install, Homebrew-style download from GitHub Releases
 - **Works with:** Cursor, Claude, Codex, Copilot, Gemini, Goose, OpenClaw

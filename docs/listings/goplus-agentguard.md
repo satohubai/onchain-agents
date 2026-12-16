@@ -18,7 +18,7 @@ Sato Score: **⬡ 77** (High) — a measure of how open, active and verifiable t
 - **Chains:** Unknown
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 20 days ago
+- **Activity:** Active — last activity 21 days ago
 - **GitHub stars:** 495
 - **Works with:** Claude Code, Codex, OpenClaw, Hermes, QClaw, DSH
 

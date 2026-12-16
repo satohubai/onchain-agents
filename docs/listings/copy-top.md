@@ -20,7 +20,7 @@ Sato Score: **⬡ 77** (High), +2 over 7 days — a measure of how open, active 
 - **Interfaces:** mcp, api
 - **Open source:** Partial
 - **Status:** Early
-- **Activity:** Active — last activity 11 days ago
+- **Activity:** Active — last activity 12 days ago
 - **GitHub stars:** 0
 - **Deploys as:** hosted
 

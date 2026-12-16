@@ -22,7 +22,7 @@ Sato Score: **⬡ 77** (High) — a measure of how open, active and verifiable t
 - **Creator:** aaronjmars
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 12 days ago
+- **Activity:** Active — last activity 13 days ago
 - **GitHub stars:** 174
 - **Deploys as:** Local (stdio)
 - **Works with:** Claude Desktop, Cursor, Smithery, CoinGecko, CoinMarketCap, DeFiLlama

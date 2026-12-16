@@ -22,7 +22,7 @@ Sato Score: **⬡ 58** (Medium) — a measure of how open, active and verifiable
 - **Creator:** COTI
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Recent — last activity today
+- **Activity:** Recent — last activity 1 day ago
 - **GitHub stars:** 14
 
 ## Deploy spec

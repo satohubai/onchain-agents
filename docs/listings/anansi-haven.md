@@ -20,7 +20,7 @@ Sato Score: **⬡ 77** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** mcp
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 21 days ago
+- **Activity:** Active — last activity 22 days ago
 - **GitHub stars:** 0
 - **Deploys as:** Hosted, Self-hosted, Cloudflare Workers
 - **Works with:** MCP, A2A, Claude Code, Cursor, VS Code, Windsurf, Codex, Gemini CLI, Claude Desktop, Farcaster

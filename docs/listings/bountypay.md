@@ -21,7 +21,7 @@ Sato Score: **⬡ 45** (Medium), -10 over 7 days — a measure of how open, acti
 - **Creator:** Lucci Labs
 - **Open source:** Unknown
 - **Status:** Active
-- **Activity:** Recent — last activity 30 days ago
+- **Activity:** Recent — last activity 1 month ago
 - **GitHub stars:** 3
 - **Works with:** GitHub
 

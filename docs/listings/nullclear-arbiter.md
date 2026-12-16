@@ -19,7 +19,7 @@ Sato Score: **⬡ 85** (High), +2 over 7 days — a measure of how open, active 
 - **Interfaces:** mcp
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 18 days ago
+- **Activity:** Active — last activity 19 days ago
 - **GitHub stars:** 1
 - **Works with:** Coinbase AgentKit, ElizaOS, Model Context Protocol, x402, ERC-8004, Coinbase CDP Bazaar, PayAI
 

@@ -19,7 +19,7 @@ Sato Score: **⬡ 71** (High), +2 over 7 days — a measure of how open, active 
 - **Creator:** Siebly
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 12 days ago
+- **Activity:** Active — last activity 13 days ago
 - **GitHub stars:** 5
 
 ## What we checked

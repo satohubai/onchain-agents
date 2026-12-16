@@ -19,7 +19,7 @@ Sato Score: **⬡ 85** (High), +1 over 7 days — a measure of how open, active 
 - **Interfaces:** api
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 6 days ago
+- **Activity:** Active — last activity 7 days ago
 - **GitHub stars:** 0
 - **Deploys as:** npm package (stdio MCP server), hosted MCP (Streamable HTTP), hosted API, self-hosted
 - **Works with:** Cursor, Claude Desktop, VS Code, Windsurf, Gemini CLI, Pocket Network, n8n, LangChain

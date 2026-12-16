@@ -20,7 +20,7 @@ Sato Score: **⬡ 64** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Marlin
 - **Open source:** Unknown
 - **Status:** Unknown
-- **Activity:** Active — last activity 9 days ago
+- **Activity:** Active — last activity 10 days ago
 - **GitHub stars:** 81
 - **Deploys as:** Confidential VMs, Serverless
 

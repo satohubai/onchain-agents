@@ -21,7 +21,7 @@ Sato Score: **⬡ 55** (Medium) — a measure of how open, active and verifiable
 - **Creator:** clawnchdev
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Recent — last activity 2 months ago
+- **Activity:** Quiet — last activity 3 months ago
 - **GitHub stars:** 25
 - **Deploys as:** pip, Hermes plugin, GitHub install
 - **Works with:** WalletConnect, 0x, Aave, Lido, Uniswap, LiFi, CoinGecko, Snapshot, Gnosis Safe, Rocket Pool, Tally, Bankr

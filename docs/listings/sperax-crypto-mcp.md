@@ -22,7 +22,7 @@ Sato Score: **⬡ 74** (High) — a measure of how open, active and verifiable t
 - **Creator:** Sperax
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 2 days ago
+- **Activity:** Active — last activity 3 days ago
 - **GitHub stars:** 16
 - **Deploys as:** npx (stdio for Claude Desktop, HTTP for other integrations), npx (stdio for Claude Desktop), HTTP server mode, self-hosted from source (pnpm)
 - **Works with:** Claude Desktop, Cursor, VS Code, SperaxOS, MCP Inspector

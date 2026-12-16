@@ -22,7 +22,7 @@ Sato Score: **⬡ 87** (High) — a measure of how open, active and verifiable t
 - **Creator:** Trust Wallet
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Active — last activity today
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 111
 - **Deploys as:** npm, CLI, MCP server, API
 - **Works with:** Claude Code, Cursor, Codex, Windsurf, GitHub Copilot, Wallet Core, x402

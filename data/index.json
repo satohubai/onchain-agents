@@ -1,7 +1,7 @@
 {
   "schema_version": "1",
   "item_schema": "https://satohub.ai/schemas/export-listing/v1.json",
-  "generated_at": "2026-12-16T06:01:16.027Z",
+  "generated_at": "2026-12-16T21:11:49.689Z",
   "source": "https://satohub.ai",
   "license": "Catalog data CC-BY-4.0 — attribution: data by satohub.ai. Scores/liveness are informational signals, not safety or quality guarantees.",
   "cite_as": "Sato Hub, \"Onchain Agents Index\", https://satohub.ai/datasets/onchain-agents-index (CC-BY-4.0; keep this credit and add the date you read it)",
@@ -21,20 +21,16 @@
     ],
     "coverage": {
       "daily": {
-        "run_id": "gh-49470612336-1",
-        "finished_at": "2026-12-15T06:09:19.612+00:00",
-        "steps_ok": 121,
-        "steps_failed": [
-          "archive-venues:l2beat-scaling-api"
-        ],
+        "run_id": "gh-49726047545-1",
+        "finished_at": "2026-12-16T06:08:30.134+00:00",
+        "steps_ok": 118,
+        "steps_failed": [],
         "steps_partial": [
           "x402-merchants",
-          "archive-erc8004:celo",
           "points-evidence-onchain",
-          "points-evidence-fees",
-          "scan-base",
+          "archive-erc8004:ethereum",
           "archive-erc8004:base",
-          "archive-erc8004:optimism"
+          "scan-base"
         ]
       },
       "weekly": {
@@ -58,7 +54,7 @@
       "daily": "2026-12-17T05:23:00.000Z",
       "weekly": "2026-12-21T09:30:00.000Z"
     },
-    "generated_at": "2026-12-16T06:01:16.027Z"
+    "generated_at": "2026-12-16T21:11:49.689Z"
   },
   "count": 514,
   "aggregates": {
@@ -36266,7 +36262,7 @@
       "trust_score": 74,
       "trust_tier": "High",
       "provisional": false,
-      "liveness": "Active",
+      "liveness": "Recent",
       "last_activity_at": "2026-11-16T11:52:46.000Z",
       "github_stars": 115,
       "verified_install": false,
@@ -42075,7 +42071,7 @@
       "trust_score": 55,
       "trust_tier": "Medium",
       "provisional": false,
-      "liveness": "Recent",
+      "liveness": "Quiet",
       "last_activity_at": "2026-09-17T17:43:11.000Z",
       "github_stars": 25,
       "verified_install": false,
@@ -43327,7 +43323,7 @@
       "trust_score": 85,
       "trust_tier": "High",
       "provisional": false,
-      "liveness": "Active",
+      "liveness": "Recent",
       "last_activity_at": "2026-11-16T17:18:21.000Z",
       "github_stars": 852,
       "verified_install": true,
@@ -43830,7 +43826,7 @@
       "verification_status": "Self-Reported",
       "liveness_status": "Unknown",
       "onchain": {
-        "checked_at": "2026-12-15T06:08:30.003+00:00",
+        "checked_at": "2026-12-16T06:06:39.272+00:00",
         "erc8004_registered": false,
         "erc8004_agent_id": null,
         "mcp_live": false,
@@ -43879,7 +43875,7 @@
       "verification_status": "Self-Reported",
       "liveness_status": "Unknown",
       "onchain": {
-        "checked_at": "2026-12-15T06:08:28.515+00:00",
+        "checked_at": "2026-12-16T06:06:37.613+00:00",
         "erc8004_registered": true,
         "erc8004_agent_id": null,
         "mcp_live": false,
@@ -43929,7 +43925,7 @@
       "verification_status": "Self-Reported",
       "liveness_status": "Unknown",
       "onchain": {
-        "checked_at": "2026-12-15T06:08:26.758+00:00",
+        "checked_at": "2026-12-16T06:06:36.098+00:00",
         "erc8004_registered": false,
         "erc8004_agent_id": null,
         "mcp_live": false,

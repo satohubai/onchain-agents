@@ -20,7 +20,7 @@ Sato Score: **⬡ 75** (High), +2 over 7 days — a measure of how open, active 
 - **Creator:** Crestal Network
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity 2 days ago
 - **GitHub stars:** 6.5k
 - **Deploys as:** self-hosted, Docker, library, API, Docker Compose, Docker Swarm
 - **Works with:** Twitter, Telegram, Web3, Slack, Lark

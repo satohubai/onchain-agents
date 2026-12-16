@@ -20,7 +20,7 @@ Sato Score: **⬡ 87** (High), +1 over 7 days — a measure of how open, active 
 - **Interfaces:** mcp, api
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 4 days ago
+- **Activity:** Active — last activity 5 days ago
 - **GitHub stars:** 1
 - **Deploys as:** remote MCP server, pip package, npm package
 - **Works with:** LangChain, OpenAI Agents SDK, LangGraph, Llama Stack, LlamaIndex, Microsoft Agent Framework, Vercel AI SDK, Google ADK, CrewAI, Pydantic AI, Mastra, Cursor

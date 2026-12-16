@@ -18,7 +18,7 @@ Sato Score: **⬡ 53** (Medium) — a measure of how open, active and verifiable
 - **Chains:** Base, Hyperliquid
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Quiet — last activity 3 months ago
+- **Activity:** Quiet — last activity 4 months ago
 - **GitHub stars:** 2
 
 ## Deploy spec

@@ -21,7 +21,7 @@ Sato Score: **⬡ 82** (High), +10 over 7 days — a measure of how open, active
 - **Use cases:** trading
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity 2 days ago
 - **GitHub stars:** 13.4k
 - **Deploys as:** Self-hosted, Docker, Railway, Linux/macOS install script, Build from source
 - **Works with:** Binance, Bybit, OKX, Hyperliquid, Bitget, KuCoin, Gate, Aster, Lighter, DeepSeek, OpenAI, Claude

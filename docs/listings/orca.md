@@ -21,7 +21,7 @@ Sato Score: **⬡ 83** (High), +10 over 7 days — a measure of how open, active
 - **Creator:** Orca
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity today
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 571
 - **Deploys as:** npm, Rust crate
 - **Works with:** Solana Web3.js, Anchor

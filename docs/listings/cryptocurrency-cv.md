@@ -21,7 +21,7 @@ Sato Score: **⬡ 74** (High), -2 over 7 days — a measure of how open, active 
 - **Creator:** nirholas
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 5 days ago
+- **Activity:** Active — last activity 6 days ago
 - **GitHub stars:** 341
 - **Deploys as:** API, Docker, MCP server, npm, Cloud Run, Vercel
 - **Works with:** ChatGPT, Claude, LangChain, Python SDK, TypeScript SDK, Go SDK, PHP SDK, React, x402

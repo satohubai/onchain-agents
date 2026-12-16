@@ -21,7 +21,7 @@ Sato Score: **⬡ 68** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Uniswap Labs
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 14 days ago
+- **Activity:** Active — last activity 15 days ago
 - **GitHub stars:** 236
 - **Deploys as:** Claude Code plugin, Skills CLI (npx skills add)
 - **Works with:** Claude Code, viem, wagmi, Uniswap Trading API, Universal Router
