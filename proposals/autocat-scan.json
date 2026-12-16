@@ -1,0 +1,11 @@
+{
+  "name": "AutoCat Scan",
+  "website_url": "https://autocatsol.com/",
+  "github_url": "https://github.com/ij8055563-wq/Autocat-mec",
+  "category": "Security Tool",
+  "chains": [
+    "Solana"
+  ],
+  "description": "Read-only Solana token risk checks as an MCP server and CLI: price, liquidity, mint and freeze authority, holder concentration and a RugCheck score, with no API key or wallet.",
+  "relationship": "maintainer"
+}
