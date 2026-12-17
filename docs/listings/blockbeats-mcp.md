@@ -22,7 +22,7 @@ Sato Score: **⬡ 50** (Medium) — a measure of how open, active and verifiable
 - **Creator:** BlockBeats
 - **Open source:** Yes
 - **Status:** Unknown
-- **Activity:** Quiet — last activity 8 months ago
+- **Activity:** Quiet — last activity 9 months ago
 - **GitHub stars:** 43
 - **Deploys as:** npm (global install), npx, local stdio
 - **Works with:** Claude Desktop, Cursor, Windsurf, Cline, OpenClaw
@@ -53,6 +53,6 @@ npm install -g blockbeats-mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `blockbeats-mcp`. https://satohub.ai/resources/blockbeats-mcp — retrieved 2026-12-16.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `blockbeats-mcp`. https://satohub.ai/resources/blockbeats-mcp — retrieved 2026-12-17.
 
 [← All layers](../index.md)

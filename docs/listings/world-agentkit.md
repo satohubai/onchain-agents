@@ -23,7 +23,7 @@ Sato Score: **⬡ 76** (High) — a measure of how open, active and verifiable t
 - **Open source:** Partial
 - **Status:** Beta
 - **Activity:** Recent — last activity 1 month ago
-- **GitHub stars:** 24
+- **GitHub stars:** 25
 - **Deploys as:** npm
 - **Works with:** x402, World ID, World Chain, Base, Hono
 
@@ -53,6 +53,6 @@ npm install @worldcoin/agentkit
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `world-agentkit`. https://satohub.ai/resources/world-agentkit — retrieved 2026-12-16.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `world-agentkit`. https://satohub.ai/resources/world-agentkit — retrieved 2026-12-17.
 
 [← All layers](../index.md)

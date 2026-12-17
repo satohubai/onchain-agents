@@ -9,7 +9,7 @@ layout: "default"
 
 Official Kraken CLI with a built-in MCP server for spot, futures, forex, and tokenized stock trading.
 
-Sato Score: **⬡ 75** (High), +10 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 76** (High), +11 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -23,7 +23,7 @@ Sato Score: **⬡ 75** (High), +10 over 7 days — a measure of how open, active
 - **Open source:** Yes
 - **Status:** Active
 - **Activity:** Active — last activity 6 days ago
-- **GitHub stars:** 767
+- **GitHub stars:** 1.0k
 - **Deploys as:** Binary install (curl installer script), Cargo install, Homebrew-style download from GitHub Releases
 - **Works with:** Cursor, Claude, Codex, Copilot, Gemini, Goose, OpenClaw
 
@@ -52,6 +52,6 @@ curl --proto '=https' --tlsv1.2 -LsSf https://github.com/krakenfx/kraken-cli/rel
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `kraken-cli`. https://satohub.ai/resources/kraken-cli — retrieved 2026-12-16.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `kraken-cli`. https://satohub.ai/resources/kraken-cli — retrieved 2026-12-17.
 
 [← All layers](../index.md)

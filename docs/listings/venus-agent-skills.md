@@ -22,7 +22,7 @@ Sato Score: **⬡ 55** (Medium), -10 over 7 days — a measure of how open, acti
 - **Open source:** Unknown
 - **Status:** Unknown
 - **Activity:** Recent — last activity 1 month ago
-- **GitHub stars:** 3
+- **GitHub stars:** 4
 - **Deploys as:** npm install (OpenClaw workspace skill), copy skill folder into OpenClaw workspace skills directory, import packaged dist/venus-protocol-ops.skill file
 - **Works with:** OpenClaw, Venus Protocol, Flux (Fluid)
 
@@ -52,6 +52,6 @@ npm install
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `venus-agent-skills`. https://satohub.ai/resources/venus-agent-skills — retrieved 2026-12-16.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `venus-agent-skills`. https://satohub.ai/resources/venus-agent-skills — retrieved 2026-12-17.
 
 [← All layers](../index.md)
