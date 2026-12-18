@@ -22,7 +22,7 @@ Sato Score: **⬡ 59** (Medium) — a measure of how open, active and verifiable
 - **Creator:** dRPC
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Quiet — last activity 5 months ago
+- **Activity:** Quiet — last activity 6 months ago
 - **GitHub stars:** 17
 - **Deploys as:** Agent skills package (install via git clone or per-client extension install)
 - **Works with:** Claude Code, Gemini CLI, Cursor, Codex, Pi Agent, Windsurf, Cline, OpenClaw
@@ -53,6 +53,6 @@ claude plugins install drpc-agent-skills
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `drpc-agent-skills`. https://satohub.ai/resources/drpc-agent-skills — retrieved 2026-12-17.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `drpc-agent-skills`. https://satohub.ai/resources/drpc-agent-skills — retrieved 2026-12-18.
 
 [← All layers](../index.md)

@@ -18,7 +18,7 @@ Sato Score: **⬡ 45** (Medium) — a measure of how open, active and verifiable
 - **Chains:** Solana
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Quiet — last activity 9 months ago
+- **Activity:** Quiet — last activity 10 months ago
 - **GitHub stars:** 7
 
 ## Deploy spec
@@ -46,6 +46,6 @@ cargo add solana-llm-oracle --features cpi
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `solana-llm-oracle`. https://satohub.ai/resources/solana-llm-oracle — retrieved 2026-12-17.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `solana-llm-oracle`. https://satohub.ai/resources/solana-llm-oracle — retrieved 2026-12-18.
 
 [← All layers](../index.md)

@@ -19,7 +19,7 @@ Sato Score: **⬡ 59** (Medium) — a measure of how open, active and verifiable
 - **Open source:** Yes
 - **Status:** Active
 - **Activity:** Quiet — last activity 7 months ago
-- **GitHub stars:** 1
+- **GitHub stars:** 2
 - **Works with:** Claude Desktop, Cursor, Codex, agentcash
 
 ## Deploy spec
@@ -49,6 +49,6 @@ npm install -g cryptoiz-mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `cryptoiz-mcp`. https://satohub.ai/resources/cryptoiz-mcp — retrieved 2026-12-17.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `cryptoiz-mcp`. https://satohub.ai/resources/cryptoiz-mcp — retrieved 2026-12-18.
 
 [← All layers](../index.md)

@@ -9,7 +9,7 @@ layout: "default"
 
 Celery Agent Skill and MCP is an MCP server on BNB Chain.
 
-Sato Score: **⬡ 84** (High), +11 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 84** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -19,7 +19,7 @@ Sato Score: **⬡ 84** (High), +11 over 7 days — a measure of how open, active
 - **Interfaces:** api
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity 2 days ago
 - **GitHub stars:** 0
 - **Deploys as:** local, self-hosted
 - **Works with:** Binance Agentic Wallet, Agent ID, MCP, skills CLI, Codex, MCPB
@@ -34,6 +34,6 @@ Sato Score: **⬡ 84** (High), +11 over 7 days — a measure of how open, active
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `celery-agent-skill-and-mcp`. https://satohub.ai/resources/celery-agent-skill-and-mcp — retrieved 2026-12-17.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `celery-agent-skill-and-mcp`. https://satohub.ai/resources/celery-agent-skill-and-mcp — retrieved 2026-12-18.
 
 [← All layers](../index.md)

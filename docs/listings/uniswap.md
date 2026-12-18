@@ -23,7 +23,7 @@ Sato Score: **⬡ 83** (High) — a measure of how open, active and verifiable t
 - **Open source:** Yes
 - **Status:** Active
 - **Activity:** Active — last activity today
-- **GitHub stars:** 139
+- **GitHub stars:** 140
 - **Deploys as:** API, SDK
 - **Works with:** UniswapX, Permit2, Universal Router
 
@@ -52,6 +52,6 @@ npx skills add Uniswap/uniswap-ai
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `uniswap`. https://satohub.ai/resources/uniswap — retrieved 2026-12-17.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `uniswap`. https://satohub.ai/resources/uniswap — retrieved 2026-12-18.
 
 [← All layers](../index.md)

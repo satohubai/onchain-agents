@@ -22,7 +22,7 @@ Sato Score: **⬡ 43** (Medium), -12 over 7 days — a measure of how open, acti
 - **Open source:** Yes
 - **Status:** Early
 - **Activity:** Quiet — last activity 3 months ago
-- **GitHub stars:** 25
+- **GitHub stars:** 28
 - **Deploys as:** pip, Hermes plugin, GitHub install
 - **Works with:** WalletConnect, 0x, Aave, Lido, Uniswap, LiFi, CoinGecko, Snapshot, Gnosis Safe, Rocket Pool, Tally, Bankr
 
@@ -52,6 +52,6 @@ hermes clawmes init
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `clawmes`. https://satohub.ai/resources/clawmes — retrieved 2026-12-17.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `clawmes`. https://satohub.ai/resources/clawmes — retrieved 2026-12-18.
 
 [← All layers](../index.md)
