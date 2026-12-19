@@ -18,7 +18,7 @@ Sato Score: **⬡ 69** (Medium), +1 over 7 days — a measure of how open, activ
 - **Chains:** Multichain
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 21 days ago
+- **Activity:** Active — last activity 22 days ago
 - **GitHub stars:** 1
 
 ## Deploy spec
@@ -47,6 +47,6 @@ npm install @blockchainacademics/mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `blockchain-academics-mcp`. https://satohub.ai/resources/blockchain-academics-mcp — retrieved 2026-12-18.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `blockchain-academics-mcp`. https://satohub.ai/resources/blockchain-academics-mcp — retrieved 2026-12-19.
 
 [← All layers](../index.md)

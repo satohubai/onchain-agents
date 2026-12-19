@@ -53,6 +53,6 @@ claude plugins install drpc-agent-skills
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `drpc-agent-skills`. https://satohub.ai/resources/drpc-agent-skills — retrieved 2026-12-18.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `drpc-agent-skills`. https://satohub.ai/resources/drpc-agent-skills — retrieved 2026-12-19.
 
 [← All layers](../index.md)

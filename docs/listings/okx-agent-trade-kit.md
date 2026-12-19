@@ -21,8 +21,8 @@ Sato Score: **⬡ 75** (High) — a measure of how open, active and verifiable t
 - **Creator:** OKX
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 1 day ago
-- **GitHub stars:** 481
+- **Activity:** Active — last activity 2 days ago
+- **GitHub stars:** 542
 - **Deploys as:** npm
 - **Works with:** Claude, Cursor
 
@@ -51,6 +51,6 @@ npm install -g @okx_ai/okx-trade-mcp @okx_ai/okx-trade-cli
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `okx-agent-trade-kit`. https://satohub.ai/resources/okx-agent-trade-kit — retrieved 2026-12-18.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `okx-agent-trade-kit`. https://satohub.ai/resources/okx-agent-trade-kit — retrieved 2026-12-19.
 
 [← All layers](../index.md)

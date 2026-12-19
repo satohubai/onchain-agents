@@ -19,7 +19,7 @@ Sato Score: **⬡ 47** (Medium) — a measure of how open, active and verifiable
 - **Open source:** Yes
 - **Status:** Active
 - **Activity:** Quiet — last activity 4 months ago
-- **GitHub stars:** 26
+- **GitHub stars:** 27
 
 ## Deploy spec
 
@@ -47,6 +47,6 @@ cargo install --git https://github.com/crypto-com/cdcx-cli.git --bin cdcx
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `crypto-com-cdcx-cli`. https://satohub.ai/resources/crypto-com-cdcx-cli — retrieved 2026-12-18.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `crypto-com-cdcx-cli`. https://satohub.ai/resources/crypto-com-cdcx-cli — retrieved 2026-12-19.
 
 [← All layers](../index.md)
