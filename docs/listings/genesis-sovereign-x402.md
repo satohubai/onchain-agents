@@ -9,7 +9,7 @@ layout: "default"
 
 Genesis Sovereign x402 is a security tool on Base, Ethereum, Solana.
 
-Sato Score: **⬡ 68** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 76** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -17,10 +17,13 @@ Sato Score: **⬡ 68** (Medium) — a measure of how open, active and verifiable
 - **Chains:** Base, Ethereum, Solana
 - **Standards:** mcp, x402
 - **Interfaces:** mcp
+- **Creator:** Dexter Mos
 - **Open source:** Yes
 - **Status:** Early
 - **Activity:** Active — last activity today
 - **GitHub stars:** 0
+- **Deploys as:** Hosted API, Self-hosted, npm package, GitHub Action
+- **Works with:** Claude Code, Cursor, MCP, x402, ElizaOS, LangChain, CrewAI, OpenAI Agents, GitHub Actions, AgentCash
 
 ## What we checked
 
@@ -32,6 +35,6 @@ Sato Score: **⬡ 68** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `genesis-sovereign-x402`. https://satohub.ai/resources/genesis-sovereign-x402 — retrieved 2026-12-19.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `genesis-sovereign-x402`. https://satohub.ai/resources/genesis-sovereign-x402 — retrieved 2026-12-20.
 
 [← All layers](../index.md)

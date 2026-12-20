@@ -9,7 +9,7 @@ layout: "default"
 
 MCP server that turns an AI assistant into an autonomous DeFi trading agent.
 
-Sato Score: **⬡ 43** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 73** (High), +30 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -22,7 +22,7 @@ Sato Score: **⬡ 43** (Medium) — a measure of how open, active and verifiable
 - **Creator:** edkdev
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Quiet — last activity 6 months ago
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 60
 - **Deploys as:** npm package, MCP server (Claude Code, Claude Desktop, Cursor, Kiro IDE), Kiro IDE, GitHub Copilot, Gemini CLI)
 - **Works with:** CoinGecko, Alchemy
@@ -53,6 +53,6 @@ npm install -g defi-trading-mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `defi-trading-mcp`. https://satohub.ai/resources/defi-trading-mcp — retrieved 2026-12-19.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `defi-trading-mcp`. https://satohub.ai/resources/defi-trading-mcp — retrieved 2026-12-20.
 
 [← All layers](../index.md)

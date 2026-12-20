@@ -19,14 +19,14 @@ Sato Score: **⬡ 74** (High) — a measure of how open, active and verifiable t
 - **Creator:** Sato Hub
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 10 days ago
+- **Activity:** Active — last activity today
 - **GitHub stars:** 3
 - **Deploys as:** Self-hosted, Grok Bot, Any always-on machine (Node 20.18+)
 - **Works with:** Grok Bot, x402, ERC-8004, Sato Hub, Jupiter, Bitrefill, Solana Pay, EIP-681, MCP
 
 ## What we checked
 
-- Live endpoint probed by us: 98.6% of our checks succeeded over 69 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 98.6% of our checks succeeded over 70 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Unverified**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -35,6 +35,6 @@ Sato Score: **⬡ 74** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `sato-agent`. https://satohub.ai/resources/sato-agent — retrieved 2026-12-19.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `sato-agent`. https://satohub.ai/resources/sato-agent — retrieved 2026-12-20.
 
 [← All layers](../index.md)

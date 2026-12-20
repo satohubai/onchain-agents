@@ -34,6 +34,6 @@ Sato Score: **⬡ 74** (High), +1 over 7 days — a measure of how open, active 
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `cryptopolitan-mcp`. https://satohub.ai/resources/cryptopolitan-mcp — retrieved 2026-12-19.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `cryptopolitan-mcp`. https://satohub.ai/resources/cryptopolitan-mcp — retrieved 2026-12-20.
 
 [← All layers](../index.md)

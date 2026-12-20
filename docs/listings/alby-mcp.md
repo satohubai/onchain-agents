@@ -22,7 +22,7 @@ Sato Score: **⬡ 55** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Alby
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Recent — last activity 1 month ago
+- **Activity:** Recent — last activity 2 months ago
 - **GitHub stars:** 66
 - **Deploys as:** Hosted API, npm, Self-hosted
 - **Works with:** Claude Web, Claude Desktop, Goose Desktop, Goose CLI, Cline, Claude Code, N8N, Windsurf
@@ -52,6 +52,6 @@ Add custom connector in Claude with endpoint https://mcp.getalby.com/mcp?nwc=ENC
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `alby-mcp`. https://satohub.ai/resources/alby-mcp — retrieved 2026-12-19.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `alby-mcp`. https://satohub.ai/resources/alby-mcp — retrieved 2026-12-20.
 
 [← All layers](../index.md)
