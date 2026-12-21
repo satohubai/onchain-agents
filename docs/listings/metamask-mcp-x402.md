@@ -34,7 +34,7 @@ yarn build
 - **License:** MIT
 - **MCP native:** yes
 - **Deploy status:** failed
-- **As of:** 2026-11-16
+- **As of:** 2026-12-21
 
 ## What we checked
 
@@ -47,6 +47,6 @@ yarn build
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `metamask-mcp-x402`. https://satohub.ai/resources/metamask-mcp-x402 — retrieved 2026-12-20.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `metamask-mcp-x402`. https://satohub.ai/resources/metamask-mcp-x402 — retrieved 2026-12-21.
 
 [← All layers](../index.md)

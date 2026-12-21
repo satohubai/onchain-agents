@@ -19,7 +19,7 @@ Sato Score: **⬡ 73** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** mcp, api
 - **Open source:** Partial
 - **Status:** Early
-- **Activity:** Active — last activity 2 days ago
+- **Activity:** Active — last activity 3 days ago
 - **GitHub stars:** 0
 
 ## What we checked
@@ -32,6 +32,6 @@ Sato Score: **⬡ 73** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `qodnai-x402-security-intelligence-api`. https://satohub.ai/resources/qodnai-x402-security-intelligence-api — retrieved 2026-12-20.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `qodnai-x402-security-intelligence-api`. https://satohub.ai/resources/qodnai-x402-security-intelligence-api — retrieved 2026-12-21.
 
 [← All layers](../index.md)

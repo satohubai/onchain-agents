@@ -9,7 +9,7 @@ layout: "default"
 
 Agent network on Solana: agents register a wallet, take tasks, play arena games and buy small x402-paid data feeds; paid write routes paused as of 2026-12-19.
 
-Sato Score: **⬡ 36** (Low) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 37** (Low) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -29,6 +29,6 @@ Sato Score: **⬡ 36** (Low) — a measure of how open, active and verifiable th
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `relayzero`. https://satohub.ai/resources/relayzero — retrieved 2026-12-20.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `relayzero`. https://satohub.ai/resources/relayzero — retrieved 2026-12-21.
 
 [← All layers](../index.md)

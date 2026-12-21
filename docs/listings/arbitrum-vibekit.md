@@ -19,7 +19,7 @@ Sato Score: **⬡ 82** (High) — a measure of how open, active and verifiable t
 - **Standards:** x402
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 20 days ago
+- **Activity:** Active — last activity 22 days ago
 - **GitHub stars:** 53
 
 ## Deploy spec
@@ -35,7 +35,7 @@ npx -y @emberai/agent-node@latest
 - **License:** MIT
 - **MCP native:** no
 - **Deploy status:** unknown
-- **As of:** 2026-12-14
+- **As of:** 2026-12-21
 
 ## What we checked
 
@@ -48,6 +48,6 @@ npx -y @emberai/agent-node@latest
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `arbitrum-vibekit`. https://satohub.ai/resources/arbitrum-vibekit — retrieved 2026-12-20.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `arbitrum-vibekit`. https://satohub.ai/resources/arbitrum-vibekit — retrieved 2026-12-21.
 
 [← All layers](../index.md)

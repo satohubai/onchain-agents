@@ -17,7 +17,7 @@ Sato Score: **⬡ 47** (Medium) — a measure of how open, active and verifiable
 - **Type:** Tool/Service
 - **Chains:** Bitcoin
 - **Open source:** Yes
-- **Status:** Early
+- **Status:** Unknown
 - **Activity:** Dormant — last activity 2 years ago
 - **GitHub stars:** 143
 
@@ -48,6 +48,6 @@ pip install -r requirements.txt
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `langchainbitcoin`. https://satohub.ai/resources/langchainbitcoin — retrieved 2026-12-20.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `langchainbitcoin`. https://satohub.ai/resources/langchainbitcoin — retrieved 2026-12-21.
 
 [← All layers](../index.md)

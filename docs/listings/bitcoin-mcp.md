@@ -1,15 +1,15 @@
 ---
 title: "Bitcoin MCP (Bortlesboat) — Sato Hub index"
-description: "Zero-config Bitcoin data MCP: fees, mempool, blocks, transactions, mining, price, and supply."
+description: "MIT-licensed Bitcoin MCP with 50 tools for fees, mempool, blocks, transactions, mining and PSBT checks, backed by your own Bitcoin Core or Knots node…"
 canonical: "https://satohub.ai/resources/bitcoin-mcp"
 layout: "default"
 ---
 
 # Bitcoin MCP (Bortlesboat)
 
-Zero-config Bitcoin data MCP: fees, mempool, blocks, transactions, mining, price, and supply.
+MIT-licensed Bitcoin MCP with 50 tools for fees, mempool, blocks, transactions, mining and PSBT checks, backed by your own Bitcoin Core or Knots node or a compatible API.
 
-Sato Score: **⬡ 82** (High), +10 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 82** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -22,7 +22,7 @@ Sato Score: **⬡ 82** (High), +10 over 7 days — a measure of how open, active
 - **Creator:** Bortlesboat
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 6 days ago
+- **Activity:** Active — last activity 7 days ago
 - **GitHub stars:** 5
 - **Deploys as:** pip, uvx, docker, docker compose, self-hosted
 - **Works with:** Claude Desktop, Claude Code, Cursor, VS Code, Zed
@@ -53,6 +53,6 @@ pip install bitcoin-mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `bitcoin-mcp`. https://satohub.ai/resources/bitcoin-mcp — retrieved 2026-12-20.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `bitcoin-mcp`. https://satohub.ai/resources/bitcoin-mcp — retrieved 2026-12-21.
 
 [← All layers](../index.md)

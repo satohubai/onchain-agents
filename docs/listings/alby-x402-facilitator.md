@@ -1,13 +1,13 @@
 ---
 title: "Alby x402 Facilitator — Sato Hub index"
-description: "Multi-tenant x402 facilitator for Lightning built on Nostr Wallet Connect. Predates the merged lnbtc spec and still advertises bip122."
+description: "Alby's multi-tenant x402 facilitator for Lightning on Nostr Wallet Connect. The repo is archived and the hosted endpoint was not answering on…"
 canonical: "https://satohub.ai/resources/alby-x402-facilitator"
 layout: "default"
 ---
 
 # Alby x402 Facilitator
 
-Multi-tenant x402 facilitator for Lightning built on Nostr Wallet Connect. Predates the merged lnbtc spec and still advertises bip122.
+Alby's multi-tenant x402 facilitator for Lightning on Nostr Wallet Connect. The repo is archived and the hosted endpoint was not answering on 2026-12-20.
 
 Sato Score: **⬡ 36** (Low) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
@@ -21,14 +21,14 @@ Sato Score: **⬡ 36** (Low) — a measure of how open, active and verifiable th
 - **Use cases:** payments
 - **Creator:** Alby
 - **Open source:** Yes
-- **Status:** Early
+- **Status:** Unknown
 - **Activity:** Quiet — last activity 6 months ago
 - **GitHub stars:** 2
 - **Works with:** Nostr Wallet Connect, Alby, Redis, Upstash, Express, x402
 
 ## What we checked
 
-- Live endpoint probed by us: 39.3% of our checks succeeded over 84 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 38.8% of our checks succeeded over 85 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Unverified**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -37,6 +37,6 @@ Sato Score: **⬡ 36** (Low) — a measure of how open, active and verifiable th
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `alby-x402-facilitator`. https://satohub.ai/resources/alby-x402-facilitator — retrieved 2026-12-20.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `alby-x402-facilitator`. https://satohub.ai/resources/alby-x402-facilitator — retrieved 2026-12-21.
 
 [← All layers](../index.md)

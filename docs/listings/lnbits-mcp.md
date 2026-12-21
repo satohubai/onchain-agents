@@ -9,7 +9,7 @@ layout: "default"
 
 Open-source MCP server for the LNbits Lightning accounts system: wallet balances, payments, and admin tools.
 
-Sato Score: **⬡ 64** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 56** (Medium), -8 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -20,8 +20,8 @@ Sato Score: **⬡ 64** (Medium) — a measure of how open, active and verifiable
 - **Interfaces:** mcp
 - **Use cases:** payments, wallets
 - **Creator:** LNbits
-- **Open source:** Yes
-- **Status:** Active
+- **Open source:** Unknown
+- **Status:** Unknown
 - **Activity:** Quiet — last activity 9 months ago
 - **GitHub stars:** 7
 - **Deploys as:** pip install (git clone + pip install -e .)
@@ -54,6 +54,6 @@ pip install -e .
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lnbits-mcp`. https://satohub.ai/resources/lnbits-mcp — retrieved 2026-12-20.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lnbits-mcp`. https://satohub.ai/resources/lnbits-mcp — retrieved 2026-12-21.
 
 [← All layers](../index.md)

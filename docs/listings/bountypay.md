@@ -27,7 +27,7 @@ Sato Score: **⬡ 45** (Medium), -10 over 7 days — a measure of how open, acti
 
 ## What we checked
 
-- Live endpoint probed by us: 98.6% of our checks succeeded over 72 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 98.6% of our checks succeeded over 73 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Unverified**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -36,6 +36,6 @@ Sato Score: **⬡ 45** (Medium), -10 over 7 days — a measure of how open, acti
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `bountypay`. https://satohub.ai/resources/bountypay — retrieved 2026-12-20.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `bountypay`. https://satohub.ai/resources/bountypay — retrieved 2026-12-21.
 
 [← All layers](../index.md)

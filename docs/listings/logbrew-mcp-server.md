@@ -9,7 +9,7 @@ layout: "default"
 
 LogBrew MCP Server is an MCP server.
 
-Sato Score: **⬡ 75** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 81** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -21,6 +21,7 @@ Sato Score: **⬡ 75** (High) — a measure of how open, active and verifiable t
 - **Status:** Early
 - **Activity:** Active — last activity today
 - **GitHub stars:** 5
+- **Deploys as:** hosted
 
 ## What we checked
 
@@ -32,6 +33,6 @@ Sato Score: **⬡ 75** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `logbrew-mcp-server`. https://satohub.ai/resources/logbrew-mcp-server — retrieved 2026-12-20.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `logbrew-mcp-server`. https://satohub.ai/resources/logbrew-mcp-server — retrieved 2026-12-21.
 
 [← All layers](../index.md)

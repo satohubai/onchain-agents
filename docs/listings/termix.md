@@ -18,7 +18,7 @@ Sato Score: **⬡ 45** (Medium), +1 over 7 days — a measure of how open, activ
 - **Chains:** BNB Chain, Base
 - **Open source:** Unknown
 - **Status:** Unknown
-- **Activity:** Quiet — last activity 6 months ago
+- **Activity:** Quiet — last activity 7 months ago
 - **GitHub stars:** 106
 
 ## Deploy spec
@@ -32,7 +32,7 @@ npm install -g @termix-it/cryptoclaw
 - **Requires:** wallet keys (EVM/Solana) supplied to the local gateway; messaging-channel credentials optional; TEE optional
 - **MCP native:** no
 - **Deploy status:** unknown
-- **As of:** 2026-12-14
+- **As of:** 2026-12-21
 
 ## What we checked
 
@@ -45,6 +45,6 @@ npm install -g @termix-it/cryptoclaw
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `termix`. https://satohub.ai/resources/termix — retrieved 2026-12-20.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `termix`. https://satohub.ai/resources/termix — retrieved 2026-12-21.
 
 [← All layers](../index.md)
