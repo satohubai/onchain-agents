@@ -1,0 +1,8 @@
+{
+  "name": "x402nano exact",
+  "github_url": "https://github.com/x402nano/exact",
+  "category": "API / SDK",
+  "chains": ["Nano"],
+  "description": "MIT TypeScript implementation (npm @x402nano/exact) of the x402 exact scheme for fixed-amount Nano (XNO) payments: Client, Resource Server and Facilitator components, CAIP-2 ids nano:mainnet, nano:betanet and nano:testnet.",
+  "relationship": "unaffiliated"
+}
