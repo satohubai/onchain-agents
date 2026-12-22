@@ -9,7 +9,7 @@ layout: "default"
 
 Permissionless fixed-supply token launchpad on Robinhood Chain, with liquidity migrated into a locked Uniswap v3 position.
 
-Sato Score: **⬡ 44** (Medium), -5 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 44** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -34,6 +34,6 @@ Sato Score: **⬡ 44** (Medium), -5 over 7 days — a measure of how open, activ
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `pons`. https://satohub.ai/resources/pons — retrieved 2026-12-21.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `pons`. https://satohub.ai/resources/pons — retrieved 2026-12-22.
 
 [← All layers](../index.md)

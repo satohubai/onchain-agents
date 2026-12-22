@@ -30,6 +30,6 @@ Sato Score: **⬡ 45** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `onchain-risk-oracle`. https://satohub.ai/resources/onchain-risk-oracle — retrieved 2026-12-21.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `onchain-risk-oracle`. https://satohub.ai/resources/onchain-risk-oracle — retrieved 2026-12-22.
 
 [← All layers](../index.md)

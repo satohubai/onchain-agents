@@ -33,6 +33,6 @@ Sato Score: **⬡ 33** (Low) — a measure of how open, active and verifiable th
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `xverse-agent-wallet`. https://satohub.ai/resources/xverse-agent-wallet — retrieved 2026-12-21.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `xverse-agent-wallet`. https://satohub.ai/resources/xverse-agent-wallet — retrieved 2026-12-22.
 
 [← All layers](../index.md)

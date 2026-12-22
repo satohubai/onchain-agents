@@ -9,15 +9,16 @@ layout: "default"
 
 ASIN-HHC is a security tool on Base, Celo.
 
-Sato Score: **⬡ 65** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 68** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
 - **Category:** Security Tool
 - **Chains:** Base, Celo
+- **Creator:** Dennis M. Christie
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity today
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 0
 
 ## What we checked
@@ -30,6 +31,6 @@ Sato Score: **⬡ 65** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `asin-hhc`. https://satohub.ai/resources/asin-hhc — retrieved 2026-12-21.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `asin-hhc`. https://satohub.ai/resources/asin-hhc — retrieved 2026-12-22.
 
 [← All layers](../index.md)

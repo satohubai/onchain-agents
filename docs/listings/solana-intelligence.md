@@ -9,7 +9,7 @@ layout: "default"
 
 Solana Intelligence is an MCP server on Solana.
 
-Sato Score: **⬡ 79** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 79** (High), +14 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -21,7 +21,7 @@ Sato Score: **⬡ 79** (High) — a measure of how open, active and verifiable t
 - **Creator:** SNE Labs
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity 2 days ago
 - **GitHub stars:** 0
 - **Deploys as:** hosted, self-hosted
 - **Works with:** CoinGecko, Jupiter, x402, Telegram, Glama
@@ -36,6 +36,6 @@ Sato Score: **⬡ 79** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `solana-intelligence`. https://satohub.ai/resources/solana-intelligence — retrieved 2026-12-21.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `solana-intelligence`. https://satohub.ai/resources/solana-intelligence — retrieved 2026-12-22.
 
 [← All layers](../index.md)

@@ -9,7 +9,7 @@ layout: "default"
 
 Open-source, self-hosted framework for running collaborative clusters of onchain AI agents.
 
-Sato Score: **⬡ 75** (High), -8 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 75** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -20,7 +20,7 @@ Sato Score: **⬡ 75** (High), -8 over 7 days — a measure of how open, active 
 - **Creator:** Crestal Network
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 7 days ago
+- **Activity:** Active — last activity 8 days ago
 - **GitHub stars:** 6.5k
 - **Deploys as:** self-hosted, Docker, library, API, Docker Compose, Docker Swarm
 - **Works with:** Twitter, Telegram, Web3, Slack, Lark
@@ -51,6 +51,6 @@ pip install intentkit
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `intentkit`. https://satohub.ai/resources/intentkit — retrieved 2026-12-21.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `intentkit`. https://satohub.ai/resources/intentkit — retrieved 2026-12-22.
 
 [← All layers](../index.md)
