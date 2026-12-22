@@ -1,0 +1,9 @@
+{
+  "name": "Nirium",
+  "website_url": "https://nirium.xyz",
+  "github_url": "https://github.com/nirium-protocol/nirium",
+  "category": "Security Tool",
+  "chains": ["Stellar", "Solana", "Avalanche", "Base", "Arbitrum"],
+  "description": "Signed receipts tied to one exact payment, and a pre-sign policy that refuses a payment before it is signed and records the refusal, for x402 payments. Anyone can check a receipt in the browser at nirium.xyz/verify. Non-custodial: keys stay with the user.",
+  "relationship": "maintainer"
+}
