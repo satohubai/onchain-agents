@@ -1,0 +1,8 @@
+{
+  "name": "Scavenger Security Labs",
+  "website_url": "https://api.leanupjs.org",
+  "category": "Security Tool",
+  "chains": ["Base", "Solana", "Ethereum", "Arbitrum", "Optimism", "BNB Chain"],
+  "description": "Pay-per-call x402 v2 (Base USDC) and Streamable HTTP MCP v1.7.0 server offering 8 security audit tools: Solana rug-pull, EVM token and hook bytecode, wallet risk, SSRF URL safety, npm/PyPI supply chain, MCP tool-poisoning, and domain DNS checks.",
+  "relationship": "maintainer"
+}
