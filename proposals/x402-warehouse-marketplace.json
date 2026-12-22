@@ -1,0 +1,15 @@
+{
+  "name": "x402 Warehouse Marketplace",
+  "website_url": "https://x402warehouse.com/marketplace/",
+  "category": "Agent Marketplace",
+  "chains": [
+    "Base",
+    "Solana",
+    "Polygon",
+    "Arbitrum",
+    "Robinhood Chain",
+    "Arc"
+  ],
+  "description": "Open marketplace of pay-per-call x402 v2 APIs and MCP tools, with a Managed Proxy gateway that lets API builders list an existing HTTP API behind /p/<slug>/* and get paid per call in USDC, USDG or EURC on six chains without writing payment code. Operated by Van Born Labs.",
+  "relationship": "maintainer"
+}
