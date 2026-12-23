@@ -21,7 +21,7 @@ Sato Score: **⬡ 60** (Medium) — a measure of how open, active and verifiable
 - **Creator:** ContextVM
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 12 days ago
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 17
 - **Deploys as:** npm
 
@@ -35,6 +35,6 @@ Sato Score: **⬡ 60** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `contextvm-sdk`. https://satohub.ai/resources/contextvm-sdk — retrieved 2026-12-22.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `contextvm-sdk`. https://satohub.ai/resources/contextvm-sdk — retrieved 2026-12-23.
 
 [← All layers](../index.md)

@@ -18,7 +18,7 @@ Sato Score: **⬡ 83** (High) — a measure of how open, active and verifiable t
 - **Chains:** Ethereum, Base, Arbitrum, Optimism, Polygon
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 4 days ago
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 9
 - **Deploys as:** hosted remote MCP server (streamable HTTP), SSE (legacy), Docker, self-hosted
 - **Works with:** Claude, Cursor, VS Code, Windsurf, ChatGPT, Gemini CLI
@@ -42,7 +42,7 @@ pnpm build
 
 ## What we checked
 
-- Install reproduced in an isolated container on 2026-12-21.
+- Install reproduced in an isolated container on 2026-11-30.
 - Live endpoint probed by us: 98.9% of our checks succeeded over 90 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Unverified**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
@@ -52,6 +52,6 @@ pnpm build
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `sodax-builders-mcp`. https://satohub.ai/resources/sodax-builders-mcp — retrieved 2026-12-22.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `sodax-builders-mcp`. https://satohub.ai/resources/sodax-builders-mcp — retrieved 2026-12-23.
 
 [← All layers](../index.md)

@@ -23,7 +23,7 @@ Sato Score: **⬡ 87** (High) — a measure of how open, active and verifiable t
 - **Open source:** Yes
 - **Status:** Active
 - **Activity:** Active — last activity 5 days ago
-- **GitHub stars:** 3.5k
+- **GitHub stars:** 3.7k
 - **Deploys as:** Hosted API (remote MCP over OAuth)
 - **Works with:** Cursor, Claude Desktop, Claude.ai, Windsurf, VS Code (Copilot), Cline, Continue, OpenCode
 
@@ -51,6 +51,6 @@ Add MCP connector with URL https://mcp.vybenetwork.xyz (client authenticates via
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `vybe-solana-mcp`. https://satohub.ai/resources/vybe-solana-mcp — retrieved 2026-12-22.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `vybe-solana-mcp`. https://satohub.ai/resources/vybe-solana-mcp — retrieved 2026-12-23.
 
 [← All layers](../index.md)

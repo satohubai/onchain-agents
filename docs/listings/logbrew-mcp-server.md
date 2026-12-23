@@ -33,6 +33,6 @@ Sato Score: **⬡ 81** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `logbrew-mcp-server`. https://satohub.ai/resources/logbrew-mcp-server — retrieved 2026-12-22.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `logbrew-mcp-server`. https://satohub.ai/resources/logbrew-mcp-server — retrieved 2026-12-23.
 
 [← All layers](../index.md)

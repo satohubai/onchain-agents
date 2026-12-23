@@ -23,7 +23,7 @@ Sato Score: **⬡ 64** (Medium), -10 over 7 days — a measure of how open, acti
 - **Open source:** Partial
 - **Status:** Active
 - **Activity:** Recent — last activity 1 month ago
-- **GitHub stars:** 404
+- **GitHub stars:** 405
 - **Deploys as:** Hosted/Remote
 - **Works with:** MCP, Claude Code, Claude Desktop, Cursor, ChatGPT, Codex, Copilot, Gemini CLI, Coinbase x402, Agentic.Market, x402 Bazaar
 
@@ -38,6 +38,6 @@ Sato Score: **⬡ 64** (Medium), -10 over 7 days — a measure of how open, acti
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `massive`. https://satohub.ai/resources/massive — retrieved 2026-12-22.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `massive`. https://satohub.ai/resources/massive — retrieved 2026-12-23.
 
 [← All layers](../index.md)

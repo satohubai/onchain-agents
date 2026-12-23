@@ -18,7 +18,7 @@ Sato Score: **⬡ 42** (Medium) — a measure of how open, active and verifiable
 - **Chains:** Multichain
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Quiet — last activity 9 months ago
+- **Activity:** Quiet — last activity 10 months ago
 - **GitHub stars:** 0
 
 ## Deploy spec
@@ -47,6 +47,6 @@ npx -y @purpleflea/wallet-mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `purple-flea-wallet`. https://satohub.ai/resources/purple-flea-wallet — retrieved 2026-12-22.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `purple-flea-wallet`. https://satohub.ai/resources/purple-flea-wallet — retrieved 2026-12-23.
 
 [← All layers](../index.md)

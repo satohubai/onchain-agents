@@ -19,7 +19,7 @@ Sato Score: **⬡ 64** (Medium) — a measure of how open, active and verifiable
 - **Interfaces:** mcp
 - **Open source:** Partial
 - **Status:** Early
-- **Activity:** Active — last activity 5 days ago
+- **Activity:** Active — last activity 6 days ago
 - **GitHub stars:** 0
 
 ## What we checked
@@ -32,6 +32,6 @@ Sato Score: **⬡ 64** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `the-verified-commons`. https://satohub.ai/resources/the-verified-commons — retrieved 2026-12-22.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `the-verified-commons`. https://satohub.ai/resources/the-verified-commons — retrieved 2026-12-23.
 
 [← All layers](../index.md)

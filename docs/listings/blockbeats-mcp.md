@@ -53,6 +53,6 @@ npm install -g blockbeats-mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `blockbeats-mcp`. https://satohub.ai/resources/blockbeats-mcp — retrieved 2026-12-22.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `blockbeats-mcp`. https://satohub.ai/resources/blockbeats-mcp — retrieved 2026-12-23.
 
 [← All layers](../index.md)

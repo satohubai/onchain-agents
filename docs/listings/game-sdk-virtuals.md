@@ -9,7 +9,7 @@ layout: "default"
 
 Virtuals Protocol's official Python SDK for building autonomous agents with planning, worker, and function layers.
 
-Sato Score: **⬡ 48** (Medium), -16 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 46** (Medium), -18 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -38,7 +38,7 @@ pip install game_sdk
 ## What we checked
 
 - Install reproduced in an isolated container on 2026-07-21.
-- Live endpoint probed by us: 95.6% of our checks succeeded over 90 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 94.4% of our checks succeeded over 90 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Unverified**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -47,6 +47,6 @@ pip install game_sdk
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `game-sdk-virtuals`. https://satohub.ai/resources/game-sdk-virtuals — retrieved 2026-12-22.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `game-sdk-virtuals`. https://satohub.ai/resources/game-sdk-virtuals — retrieved 2026-12-23.
 
 [← All layers](../index.md)

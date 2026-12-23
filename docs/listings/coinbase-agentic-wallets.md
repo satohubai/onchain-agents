@@ -51,6 +51,6 @@ pipx run create-onchain-agent
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `coinbase-agentic-wallets`. https://satohub.ai/resources/coinbase-agentic-wallets — retrieved 2026-12-22.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `coinbase-agentic-wallets`. https://satohub.ai/resources/coinbase-agentic-wallets — retrieved 2026-12-23.
 
 [← All layers](../index.md)

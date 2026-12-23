@@ -20,7 +20,7 @@ Sato Score: **⬡ 80** (High) — a measure of how open, active and verifiable t
 - **Use cases:** trading, payments
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity 2 days ago
 - **GitHub stars:** 1
 
 ## What we checked
@@ -34,6 +34,6 @@ Sato Score: **⬡ 80** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `near-intents-1click`. https://satohub.ai/resources/near-intents-1click — retrieved 2026-12-22.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `near-intents-1click`. https://satohub.ai/resources/near-intents-1click — retrieved 2026-12-23.
 
 [← All layers](../index.md)

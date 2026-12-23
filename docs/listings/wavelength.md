@@ -22,7 +22,7 @@ Sato Score: **⬡ 60** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Lightning Labs
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 4 days ago
+- **Activity:** Active — last activity 5 days ago
 - **GitHub stars:** 67
 - **Deploys as:** self-hosted, local
 
@@ -36,6 +36,6 @@ Sato Score: **⬡ 60** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `wavelength`. https://satohub.ai/resources/wavelength — retrieved 2026-12-22.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `wavelength`. https://satohub.ai/resources/wavelength — retrieved 2026-12-23.
 
 [← All layers](../index.md)

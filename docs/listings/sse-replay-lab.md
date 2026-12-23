@@ -30,6 +30,6 @@ Sato Score: **⬡ 30** (Low) — a measure of how open, active and verifiable th
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `sse-replay-lab`. https://satohub.ai/resources/sse-replay-lab — retrieved 2026-12-22.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `sse-replay-lab`. https://satohub.ai/resources/sse-replay-lab — retrieved 2026-12-23.
 
 [← All layers](../index.md)

@@ -24,7 +24,7 @@ Sato Score: **⬡ 71** (High) — a measure of how open, active and verifiable t
 
 ## What we checked
 
-- Live endpoint probed by us: 100% of our checks succeeded over 40 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 100% of our checks succeeded over 41 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Self-Reported**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -33,6 +33,6 @@ Sato Score: **⬡ 71** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `siebly-hyperliquid-javascript-sdk`. https://satohub.ai/resources/siebly-hyperliquid-javascript-sdk — retrieved 2026-12-22.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `siebly-hyperliquid-javascript-sdk`. https://satohub.ai/resources/siebly-hyperliquid-javascript-sdk — retrieved 2026-12-23.
 
 [← All layers](../index.md)

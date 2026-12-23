@@ -32,6 +32,6 @@ Sato Score: **⬡ 33** (Low) — a measure of how open, active and verifiable th
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `bitflow-sdk`. https://satohub.ai/resources/bitflow-sdk — retrieved 2026-12-22.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `bitflow-sdk`. https://satohub.ai/resources/bitflow-sdk — retrieved 2026-12-23.
 
 [← All layers](../index.md)

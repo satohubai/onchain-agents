@@ -32,6 +32,6 @@ Sato Score: **⬡ 74** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `dextrading`. https://satohub.ai/resources/dextrading — retrieved 2026-12-22.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `dextrading`. https://satohub.ai/resources/dextrading — retrieved 2026-12-23.
 
 [← All layers](../index.md)

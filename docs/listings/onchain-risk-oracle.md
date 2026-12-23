@@ -9,16 +9,17 @@ layout: "default"
 
 onchain-risk-oracle is a security tool on Base, XRP Ledger.
 
-Sato Score: **⬡ 45** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 54** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
 - **Category:** Security Tool
-- **Chains:** Base, XRP Ledger
+- **Chains:** Base, XRP Ledger, Ethereum, BNB Chain, Optimism, Arbitrum, Polygon, Solana
 - **Standards:** x402
 - **Interfaces:** api
 - **Open source:** Unknown
 - **Status:** Unknown
+- **Works with:** x402, MCP, A2A
 
 ## What we checked
 
@@ -30,6 +31,6 @@ Sato Score: **⬡ 45** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `onchain-risk-oracle`. https://satohub.ai/resources/onchain-risk-oracle — retrieved 2026-12-22.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `onchain-risk-oracle`. https://satohub.ai/resources/onchain-risk-oracle — retrieved 2026-12-23.
 
 [← All layers](../index.md)

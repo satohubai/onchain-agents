@@ -20,7 +20,7 @@ Sato Score: **⬡ 67** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Routstr
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity today
 - **GitHub stars:** 85
 - **Deploys as:** Docker, self-hosted
 
@@ -34,6 +34,6 @@ Sato Score: **⬡ 67** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `routstr-core`. https://satohub.ai/resources/routstr-core — retrieved 2026-12-22.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `routstr-core`. https://satohub.ai/resources/routstr-core — retrieved 2026-12-23.
 
 [← All layers](../index.md)
