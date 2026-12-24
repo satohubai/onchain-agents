@@ -22,8 +22,8 @@ Sato Score: **⬡ 85** (High) — a measure of how open, active and verifiable t
 - **Creator:** Zerion
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Active — last activity 4 days ago
-- **GitHub stars:** 72
+- **Activity:** Active — last activity 5 days ago
+- **GitHub stars:** 73
 - **Deploys as:** npm, MCP server, API
 - **Works with:** 0x, x402, MPP, Open Wallet Standard, Uniswap, Li.Fi, MoonPay
 
@@ -54,6 +54,6 @@ npx -y zerion-cli init
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `zerion`. https://satohub.ai/resources/zerion — retrieved 2026-12-23.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `zerion`. https://satohub.ai/resources/zerion — retrieved 2026-12-24.
 
 [← All layers](../index.md)

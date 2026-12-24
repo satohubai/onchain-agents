@@ -9,16 +9,19 @@ layout: "default"
 
 Slipway practice kit is a trading tool on Cosmos.
 
-Sato Score: **⬡ 55** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 63** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
 - **Category:** Trading Tool
 - **Chains:** Cosmos
+- **Creator:** Slipway Labs LLC
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity 2 days ago
 - **GitHub stars:** 0
+- **Deploys as:** self-hosted, npm package, pip package, CLI
+- **Works with:** CCXT, Freqtrade, Hummingbot, MCP, JavaScript, Python
 
 ## What we checked
 
@@ -30,6 +33,6 @@ Sato Score: **⬡ 55** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `slipway-practice-kit`. https://satohub.ai/resources/slipway-practice-kit — retrieved 2026-12-23.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `slipway-practice-kit`. https://satohub.ai/resources/slipway-practice-kit — retrieved 2026-12-24.
 
 [← All layers](../index.md)

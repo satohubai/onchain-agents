@@ -9,7 +9,7 @@ layout: "default"
 
 Official Alchemy MCP server exposing token, NFT, transaction, and wallet-execution tools to agents.
 
-Sato Score: **⬡ 67** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 55** (Medium), -12 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -22,7 +22,7 @@ Sato Score: **⬡ 67** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Alchemy
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Recent — last activity 2 months ago
+- **Activity:** Quiet — last activity 3 months ago
 - **GitHub stars:** 88
 - **Deploys as:** Hosted API (Streamable HTTP, OAuth), npm (legacy local stdio server)
 - **Works with:** Claude Code, Codex, Cursor, Claude Desktop, VS Code Copilot, Windsurf, Cline
@@ -52,6 +52,6 @@ claude mcp add alchemy --transport http https://mcp.alchemy.com/mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `alchemy-mcp`. https://satohub.ai/resources/alchemy-mcp — retrieved 2026-12-23.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `alchemy-mcp`. https://satohub.ai/resources/alchemy-mcp — retrieved 2026-12-24.
 
 [← All layers](../index.md)

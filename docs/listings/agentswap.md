@@ -19,7 +19,7 @@ Sato Score: **⬡ 53** (Medium) — a measure of how open, active and verifiable
 - **Interfaces:** api
 - **Open source:** Partial
 - **Status:** Early
-- **Activity:** Recent — last activity 1 month ago
+- **Activity:** Recent — last activity 2 months ago
 - **GitHub stars:** 0
 
 ## What we checked
@@ -33,6 +33,6 @@ Sato Score: **⬡ 53** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `agentswap`. https://satohub.ai/resources/agentswap — retrieved 2026-12-23.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `agentswap`. https://satohub.ai/resources/agentswap — retrieved 2026-12-24.
 
 [← All layers](../index.md)

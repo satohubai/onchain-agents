@@ -20,7 +20,7 @@ Sato Score: **⬡ 77** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** mcp
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 7 days ago
+- **Activity:** Active — last activity 8 days ago
 - **GitHub stars:** 0
 
 ## What we checked
@@ -33,6 +33,6 @@ Sato Score: **⬡ 77** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `chord`. https://satohub.ai/resources/chord — retrieved 2026-12-23.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `chord`. https://satohub.ai/resources/chord — retrieved 2026-12-24.
 
 [← All layers](../index.md)

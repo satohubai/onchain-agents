@@ -22,7 +22,7 @@ Sato Score: **⬡ 66** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Refined Element
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity today
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 9
 - **Deploys as:** pip, npx, local
 
@@ -36,6 +36,6 @@ Sato Score: **⬡ 66** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lightning-enable-mcp`. https://satohub.ai/resources/lightning-enable-mcp — retrieved 2026-12-23.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lightning-enable-mcp`. https://satohub.ai/resources/lightning-enable-mcp — retrieved 2026-12-24.
 
 [← All layers](../index.md)

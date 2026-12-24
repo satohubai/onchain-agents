@@ -22,7 +22,7 @@ Sato Score: **⬡ 60** (Medium) — a measure of how open, active and verifiable
 - **Open source:** Yes
 - **Status:** Active
 - **Activity:** Quiet — last activity 10 months ago
-- **GitHub stars:** 208
+- **GitHub stars:** 212
 - **Works with:** Polymarket CLOB API, Gamma API, Data API, Bridge API, Relayer, WebSocket, TypeScript SDK, Python SDK, Rust SDK, Builder Relayer Client, Builder Signing SDK
 
 ## What we checked
@@ -36,6 +36,6 @@ Sato Score: **⬡ 60** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `polymarket-agent-skills`. https://satohub.ai/resources/polymarket-agent-skills — retrieved 2026-12-23.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `polymarket-agent-skills`. https://satohub.ai/resources/polymarket-agent-skills — retrieved 2026-12-24.
 
 [← All layers](../index.md)

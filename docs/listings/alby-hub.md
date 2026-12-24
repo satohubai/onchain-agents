@@ -21,7 +21,7 @@ Sato Score: **⬡ 61** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Alby
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity today
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 290
 - **Deploys as:** Docker, self-hosted, local
 
@@ -35,6 +35,6 @@ Sato Score: **⬡ 61** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `alby-hub`. https://satohub.ai/resources/alby-hub — retrieved 2026-12-23.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `alby-hub`. https://satohub.ai/resources/alby-hub — retrieved 2026-12-24.
 
 [← All layers](../index.md)

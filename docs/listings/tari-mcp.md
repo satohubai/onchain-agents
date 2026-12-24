@@ -22,8 +22,8 @@ Sato Score: **⬡ 65** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Tari Project
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 2 days ago
-- **GitHub stars:** 498
+- **Activity:** Active — last activity 3 days ago
+- **GitHub stars:** 499
 - **Deploys as:** self-hosted, local, docker, binary
 
 ## Deploy spec
@@ -53,6 +53,6 @@ cargo build --release -p minotari_mcp_wallet
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `tari-mcp`. https://satohub.ai/resources/tari-mcp — retrieved 2026-12-23.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `tari-mcp`. https://satohub.ai/resources/tari-mcp — retrieved 2026-12-24.
 
 [← All layers](../index.md)

@@ -18,7 +18,7 @@ Sato Score: **⬡ 35** (Low) — a measure of how open, active and verifiable th
 - **Chains:** Ethereum, Base
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Quiet — last activity 8 months ago
+- **Activity:** Quiet — last activity 9 months ago
 - **GitHub stars:** 0
 
 ## What we checked
@@ -32,6 +32,6 @@ Sato Score: **⬡ 35** (Low) — a measure of how open, active and verifiable th
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `euler-mcp-junct`. https://satohub.ai/resources/euler-mcp-junct — retrieved 2026-12-23.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `euler-mcp-junct`. https://satohub.ai/resources/euler-mcp-junct — retrieved 2026-12-24.
 
 [← All layers](../index.md)

@@ -19,7 +19,7 @@ Sato Score: **⬡ 39** (Low) — a measure of how open, active and verifiable th
 - **Creator:** Junct
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Quiet — last activity 8 months ago
+- **Activity:** Quiet — last activity 9 months ago
 - **GitHub stars:** 0
 - **Deploys as:** Hosted
 
@@ -34,6 +34,6 @@ Sato Score: **⬡ 39** (Low) — a measure of how open, active and verifiable th
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `aave-mcp-junct`. https://satohub.ai/resources/aave-mcp-junct — retrieved 2026-12-23.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `aave-mcp-junct`. https://satohub.ai/resources/aave-mcp-junct — retrieved 2026-12-24.
 
 [← All layers](../index.md)
