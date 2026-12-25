@@ -9,17 +9,19 @@ layout: "default"
 
 HOL Guard is a security tool on Multichain.
 
-Sato Score: **⬡ 76** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 87** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
 - **Category:** Security Tool
 - **Chains:** Multichain
 - **Interfaces:** api
+- **Creator:** Hashgraph Online (HOL)
 - **Open source:** Yes
 - **Status:** Active
 - **Activity:** Active — last activity today
 - **GitHub stars:** 1.2k
+- **Works with:** Claude Code, Codex, Cursor, GitHub Copilot CLI, Cline, Gemini CLI, Grok, Hermes, Kimi Code, Pi, OpenClaw, OpenCode
 
 ## What we checked
 
@@ -31,6 +33,6 @@ Sato Score: **⬡ 76** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hol-guard`. https://satohub.ai/resources/hol-guard — retrieved 2026-12-24.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hol-guard`. https://satohub.ai/resources/hol-guard — retrieved 2026-12-25.
 
 [← All layers](../index.md)

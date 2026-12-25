@@ -21,7 +21,7 @@ Sato Score: **⬡ 67** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Ledger
 - **Open source:** Partial
 - **Status:** Early
-- **Activity:** Active — last activity 7 days ago
+- **Activity:** Active — last activity 8 days ago
 - **GitHub stars:** 9
 - **Works with:** Claude Code, Cursor, Codex, Cline, GitHub Copilot, Windsurf, Claude Desktop
 
@@ -36,6 +36,6 @@ Sato Score: **⬡ 67** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `ledger-agent-stack`. https://satohub.ai/resources/ledger-agent-stack — retrieved 2026-12-24.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `ledger-agent-stack`. https://satohub.ai/resources/ledger-agent-stack — retrieved 2026-12-25.
 
 [← All layers](../index.md)

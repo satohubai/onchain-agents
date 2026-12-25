@@ -22,8 +22,8 @@ Sato Score: **⬡ 89** (High) — a measure of how open, active and verifiable t
 - **Creator:** David Soria Parra and Justin Spahr-Summers
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 1 day ago
-- **GitHub stars:** 9.9k
+- **Activity:** Active — last activity 2 days ago
+- **GitHub stars:** 10.0k
 - **Deploys as:** Self-hosted, Hosted, MCP server
 - **Works with:** Claude, ChatGPT, Visual Studio Code, Cursor, MCPJam
 
@@ -38,6 +38,6 @@ Sato Score: **⬡ 89** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `model-context-protocol`. https://satohub.ai/resources/model-context-protocol — retrieved 2026-12-24.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `model-context-protocol`. https://satohub.ai/resources/model-context-protocol — retrieved 2026-12-25.
 
 [← All layers](../index.md)

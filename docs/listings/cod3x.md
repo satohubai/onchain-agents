@@ -9,7 +9,7 @@ layout: "default"
 
 A DeFAI platform to create no-code AI agents that translate natural-language intent into onchain DeFi strategies and trades.
 
-Sato Score: **⬡ 19** (Low), -14 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 19** (Low), -3 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -25,7 +25,7 @@ Sato Score: **⬡ 19** (Low), -14 over 7 days — a measure of how open, active 
 
 ## What we checked
 
-- Live endpoint probed by us: 93.3% of our checks succeeded over 90 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 92.2% of our checks succeeded over 90 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Self-Reported**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -34,6 +34,6 @@ Sato Score: **⬡ 19** (Low), -14 over 7 days — a measure of how open, active 
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `cod3x`. https://satohub.ai/resources/cod3x — retrieved 2026-12-24.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `cod3x`. https://satohub.ai/resources/cod3x — retrieved 2026-12-25.
 
 [← All layers](../index.md)

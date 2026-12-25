@@ -22,7 +22,7 @@ Sato Score: **⬡ 62** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Lightning Labs
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Quiet — last activity 6 months ago
+- **Activity:** Quiet — last activity 7 months ago
 - **GitHub stars:** 60
 - **Deploys as:** Docker, self-hosted, local, npx
 - **Works with:** Claude Code, Codex, MCP, Docker, lnd, Lightning Node Connect, Aperture, L402
@@ -38,6 +38,6 @@ Sato Score: **⬡ 62** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lightning-agent-tools`. https://satohub.ai/resources/lightning-agent-tools — retrieved 2026-12-24.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lightning-agent-tools`. https://satohub.ai/resources/lightning-agent-tools — retrieved 2026-12-25.
 
 [← All layers](../index.md)

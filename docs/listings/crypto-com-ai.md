@@ -9,7 +9,7 @@ layout: "default"
 
 Official Crypto.com CLI/MCP server for exchange trading, plus a hosted keyless market-data MCP.
 
-Sato Score: **⬡ 85** (High), +3 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 85** (High), +1 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -22,7 +22,7 @@ Sato Score: **⬡ 85** (High), +3 over 7 days — a measure of how open, active 
 - **Creator:** Crypto.com
 - **Open source:** Yes
 - **Status:** Unknown
-- **Activity:** Quiet — last activity 4 months ago
+- **Activity:** Quiet — last activity 5 months ago
 - **GitHub stars:** 27
 - **Deploys as:** Install script (curl \| sh) or cargo install, Install script (curl \| sh), cargo install, npx (@cryptocom/cdcx-cli), Claude Code plugin marketplace, Codex plugin marketplace
 - **Works with:** Claude Code, Cursor, Claude Desktop, Codex, GitHub Copilot, Gemini CLI, ChatGPT
@@ -52,6 +52,6 @@ curl -sSfL https://raw.githubusercontent.com/crypto-com/cdcx-cli/main/install.sh
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `crypto-com-ai`. https://satohub.ai/resources/crypto-com-ai — retrieved 2026-12-24.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `crypto-com-ai`. https://satohub.ai/resources/crypto-com-ai — retrieved 2026-12-25.
 
 [← All layers](../index.md)

@@ -23,11 +23,11 @@ Sato Score: **⬡ 40** (Medium) — a measure of how open, active and verifiable
 - **Open source:** Unknown
 - **Status:** Unknown
 - **Activity:** Quiet — last activity 4 months ago
-- **GitHub stars:** 245
+- **GitHub stars:** 246
 
 ## What we checked
 
-- Live endpoint probed by us: 100% of our checks succeeded over 76 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 100% of our checks succeeded over 77 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Unverified**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -36,6 +36,6 @@ Sato Score: **⬡ 40** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `erc-8004-contracts`. https://satohub.ai/resources/erc-8004-contracts — retrieved 2026-12-24.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `erc-8004-contracts`. https://satohub.ai/resources/erc-8004-contracts — retrieved 2026-12-25.
 
 [← All layers](../index.md)

@@ -21,7 +21,7 @@ Sato Score: **⬡ 74** (High) — a measure of how open, active and verifiable t
 - **Creator:** Chord
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 4 days ago
+- **Activity:** Active — last activity 5 days ago
 - **GitHub stars:** 1
 - **Deploys as:** Claude Code plugin, Agent skill files, MCP server (Streamable HTTP), Gemini CLI extension, Codex plugin, npx skills
 - **Works with:** Claude Code, Gemini CLI, Codex, OpenClaw, MCP, Jupiter
@@ -36,6 +36,6 @@ Sato Score: **⬡ 74** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `chordsi`. https://satohub.ai/resources/chordsi — retrieved 2026-12-24.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `chordsi`. https://satohub.ai/resources/chordsi — retrieved 2026-12-25.
 
 [← All layers](../index.md)

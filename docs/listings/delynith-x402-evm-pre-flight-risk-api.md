@@ -9,7 +9,7 @@ layout: "default"
 
 Delynith x402 — EVM Pre-Flight Risk API is an API and SDK on Base, Ethereum, Arbitrum, Optimism.
 
-Sato Score: **⬡ 45** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 49** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -19,6 +19,7 @@ Sato Score: **⬡ 45** (Medium) — a measure of how open, active and verifiable
 - **Interfaces:** api
 - **Open source:** Unknown
 - **Status:** Unknown
+- **Works with:** MCP, x402
 
 ## What we checked
 
@@ -30,6 +31,6 @@ Sato Score: **⬡ 45** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `delynith-x402-evm-pre-flight-risk-api`. https://satohub.ai/resources/delynith-x402-evm-pre-flight-risk-api — retrieved 2026-12-24.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `delynith-x402-evm-pre-flight-risk-api`. https://satohub.ai/resources/delynith-x402-evm-pre-flight-risk-api — retrieved 2026-12-25.
 
 [← All layers](../index.md)
