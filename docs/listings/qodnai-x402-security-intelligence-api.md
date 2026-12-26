@@ -9,7 +9,7 @@ layout: "default"
 
 Qodnai x402 Security Intelligence API is an API and SDK on Base.
 
-Sato Score: **⬡ 76** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 76** (High), +3 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -19,7 +19,7 @@ Sato Score: **⬡ 76** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** mcp, api
 - **Open source:** Partial
 - **Status:** Early
-- **Activity:** Active — last activity 7 days ago
+- **Activity:** Active — last activity 8 days ago
 - **GitHub stars:** 0
 - **Deploys as:** Vercel, Local
 
@@ -33,6 +33,6 @@ Sato Score: **⬡ 76** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `qodnai-x402-security-intelligence-api`. https://satohub.ai/resources/qodnai-x402-security-intelligence-api — retrieved 2026-12-25.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `qodnai-x402-security-intelligence-api`. https://satohub.ai/resources/qodnai-x402-security-intelligence-api — retrieved 2026-12-26.
 
 [← All layers](../index.md)

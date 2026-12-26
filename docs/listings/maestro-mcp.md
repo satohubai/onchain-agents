@@ -22,7 +22,7 @@ Sato Score: **⬡ 40** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Maestro
 - **Open source:** Yes
 - **Status:** Unknown
-- **Activity:** Quiet — last activity 7 months ago
+- **Activity:** Quiet — last activity 8 months ago
 - **GitHub stars:** 25
 - **Deploys as:** Hosted API (Streamable HTTP, mainnet + testnet), self-host (Bun runtime), Hosted mainnet endpoint, Hosted testnet4 endpoint, Self-host (Bun runtime)
 
@@ -51,6 +51,6 @@ claude mcp add --transport http maestro-btc https://xbt-mainnet.gomaestro-api.or
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `maestro-mcp`. https://satohub.ai/resources/maestro-mcp — retrieved 2026-12-25.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `maestro-mcp`. https://satohub.ai/resources/maestro-mcp — retrieved 2026-12-26.
 
 [← All layers](../index.md)

@@ -9,7 +9,7 @@ layout: "default"
 
 P0 Agent Economy Index is a data service for agents on Base, Arbitrum, Polygon, Avalanche, Optimism, Celo, Ethereum, Stacks.
 
-Sato Score: **⬡ 67** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 67** (Medium), +1 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -31,6 +31,6 @@ Sato Score: **⬡ 67** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `p0-agent-economy-index`. https://satohub.ai/resources/p0-agent-economy-index — retrieved 2026-12-25.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `p0-agent-economy-index`. https://satohub.ai/resources/p0-agent-economy-index — retrieved 2026-12-26.
 
 [← All layers](../index.md)

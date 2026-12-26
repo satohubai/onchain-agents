@@ -17,7 +17,7 @@ Sato Score: **⬡ 54** (Medium) — a measure of how open, active and verifiable
 - **Chains:** Base
 - **Open source:** Partial
 - **Status:** Early
-- **Activity:** Active — last activity 3 days ago
+- **Activity:** Active — last activity 4 days ago
 - **GitHub stars:** 0
 
 ## What we checked
@@ -30,6 +30,6 @@ Sato Score: **⬡ 54** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `base-usdc-receipt-audit`. https://satohub.ai/resources/base-usdc-receipt-audit — retrieved 2026-12-25.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `base-usdc-receipt-audit`. https://satohub.ai/resources/base-usdc-receipt-audit — retrieved 2026-12-26.
 
 [← All layers](../index.md)

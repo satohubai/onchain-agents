@@ -18,7 +18,7 @@ Sato Score: **⬡ 77** (High), +10 over 7 days — a measure of how open, active
 - **Chains:** Base
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity 2 days ago
 - **GitHub stars:** 16
 
 ## Deploy spec
@@ -47,6 +47,6 @@ npm install @flaunch/sdk
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `flaunch`. https://satohub.ai/resources/flaunch — retrieved 2026-12-25.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `flaunch`. https://satohub.ai/resources/flaunch — retrieved 2026-12-26.
 
 [← All layers](../index.md)

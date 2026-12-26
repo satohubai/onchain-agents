@@ -9,7 +9,7 @@ layout: "default"
 
 Official Mina Protocol MCP server for Mina blockchain tooling and developer workflows.
 
-Sato Score: **⬡ 75** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 45** (Medium), -30 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -52,6 +52,6 @@ npx @o1-labs/mina-mcp-server --mode live --network devnet
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `mina-mcp`. https://satohub.ai/resources/mina-mcp — retrieved 2026-12-25.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `mina-mcp`. https://satohub.ai/resources/mina-mcp — retrieved 2026-12-26.
 
 [← All layers](../index.md)

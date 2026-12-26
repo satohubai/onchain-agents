@@ -1,0 +1,35 @@
+---
+title: "Carbium AI SDK tools — Sato Hub index"
+description: "Carbium AI SDK tools is an API and SDK on Solana."
+canonical: "https://satohub.ai/resources/carbium-ai-sdk-tools"
+layout: "default"
+---
+
+# Carbium AI SDK tools
+
+Carbium AI SDK tools is an API and SDK on Solana.
+
+Sato Score: **⬡ 55** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+
+## Facts
+
+- **Category:** API / SDK
+- **Chains:** Solana
+- **Open source:** Yes
+- **Status:** Early
+- **Activity:** Active — last activity today
+- **GitHub stars:** 0
+
+## What we checked
+
+- Verification status: **Self-Reported**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
+
+## Links
+
+[Website](https://carbium.sh/sdk/ai-sdk) · [GitHub](https://github.com/carbium-sh/carbium-js) · [Sato Hub page ↗](https://satohub.ai/resources/carbium-ai-sdk-tools?utm_source=github&utm_medium=index&utm_campaign=onchain-agents)
+
+## Cite
+
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `carbium-ai-sdk-tools`. https://satohub.ai/resources/carbium-ai-sdk-tools — retrieved 2026-12-26.
+
+[← All layers](../index.md)

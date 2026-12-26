@@ -9,7 +9,7 @@ layout: "default"
 
 Genesis Sovereign x402 is a security tool on Base, Ethereum, Solana.
 
-Sato Score: **⬡ 76** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 76** (High), +8 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -35,6 +35,6 @@ Sato Score: **⬡ 76** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `genesis-sovereign-x402`. https://satohub.ai/resources/genesis-sovereign-x402 — retrieved 2026-12-25.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `genesis-sovereign-x402`. https://satohub.ai/resources/genesis-sovereign-x402 — retrieved 2026-12-26.
 
 [← All layers](../index.md)

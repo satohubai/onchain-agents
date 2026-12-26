@@ -9,7 +9,7 @@ layout: "default"
 
 Plutonus Douyin Search API is an API and SDK on Base.
 
-Sato Score: **⬡ 30** (Low) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 33** (Low) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -30,6 +30,6 @@ Sato Score: **⬡ 30** (Low) — a measure of how open, active and verifiable th
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `plutonus-douyin-search-api`. https://satohub.ai/resources/plutonus-douyin-search-api — retrieved 2026-12-25.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `plutonus-douyin-search-api`. https://satohub.ai/resources/plutonus-douyin-search-api — retrieved 2026-12-26.
 
 [← All layers](../index.md)

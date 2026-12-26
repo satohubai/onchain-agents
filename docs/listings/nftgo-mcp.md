@@ -19,7 +19,7 @@ Sato Score: **⬡ 50** (Medium) — a measure of how open, active and verifiable
 - **Open source:** Partial
 - **Status:** Early
 - **Activity:** Dormant — last activity 20 months ago
-- **GitHub stars:** 5
+- **GitHub stars:** 4
 
 ## Deploy spec
 
@@ -47,6 +47,6 @@ pnpm build
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `nftgo-mcp`. https://satohub.ai/resources/nftgo-mcp — retrieved 2026-12-25.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `nftgo-mcp`. https://satohub.ai/resources/nftgo-mcp — retrieved 2026-12-26.
 
 [← All layers](../index.md)

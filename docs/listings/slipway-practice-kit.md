@@ -18,7 +18,7 @@ Sato Score: **⬡ 63** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Slipway Labs LLC
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 3 days ago
+- **Activity:** Active — last activity 4 days ago
 - **GitHub stars:** 0
 - **Deploys as:** self-hosted, npm package, pip package, CLI
 - **Works with:** CCXT, Freqtrade, Hummingbot, MCP, JavaScript, Python
@@ -33,6 +33,6 @@ Sato Score: **⬡ 63** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `slipway-practice-kit`. https://satohub.ai/resources/slipway-practice-kit — retrieved 2026-12-25.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `slipway-practice-kit`. https://satohub.ai/resources/slipway-practice-kit — retrieved 2026-12-26.
 
 [← All layers](../index.md)

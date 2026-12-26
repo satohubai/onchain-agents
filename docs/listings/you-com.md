@@ -35,6 +35,6 @@ Sato Score: **⬡ 41** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `you-com`. https://satohub.ai/resources/you-com — retrieved 2026-12-25.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `you-com`. https://satohub.ai/resources/you-com — retrieved 2026-12-26.
 
 [← All layers](../index.md)

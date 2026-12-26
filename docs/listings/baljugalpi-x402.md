@@ -9,7 +9,7 @@ layout: "default"
 
 Baljugalpi x402 is an API and SDK on Base.
 
-Sato Score: **⬡ 60** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 60** (Medium), +1 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -31,6 +31,6 @@ Sato Score: **⬡ 60** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `baljugalpi-x402`. https://satohub.ai/resources/baljugalpi-x402 — retrieved 2026-12-25.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `baljugalpi-x402`. https://satohub.ai/resources/baljugalpi-x402 — retrieved 2026-12-26.
 
 [← All layers](../index.md)

@@ -29,6 +29,6 @@ Sato Score: **⬡ 39** (Low), +10 over 7 days — a measure of how open, active 
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `flapjax-agent-wallet-checker`. https://satohub.ai/resources/flapjax-agent-wallet-checker — retrieved 2026-12-25.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `flapjax-agent-wallet-checker`. https://satohub.ai/resources/flapjax-agent-wallet-checker — retrieved 2026-12-26.
 
 [← All layers](../index.md)

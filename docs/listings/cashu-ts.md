@@ -20,7 +20,7 @@ Sato Score: **⬡ 61** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Cashu
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity today
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 114
 - **Deploys as:** npm
 
@@ -34,6 +34,6 @@ Sato Score: **⬡ 61** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `cashu-ts`. https://satohub.ai/resources/cashu-ts — retrieved 2026-12-25.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `cashu-ts`. https://satohub.ai/resources/cashu-ts — retrieved 2026-12-26.
 
 [← All layers](../index.md)
