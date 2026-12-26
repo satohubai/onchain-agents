@@ -1,0 +1,20 @@
+{
+  "name": "SwapRail",
+  "website_url": "https://swaprail.aiutino-sfida.workers.dev",
+  "github_url": "https://github.com/idioma/swaprail",
+  "category": "DeFi Tool",
+  "chains": [
+    "Base",
+    "Ethereum",
+    "Arbitrum",
+    "Optimism",
+    "Polygon",
+    "BSC",
+    "Avalanche",
+    "Linea",
+    "Scroll",
+    "zkSync"
+  ],
+  "description": "Non-custodial DEX swap aggregator for AI agents on 10 EVM chains. Returns best-route quotes and unsigned swap transactions that the user's own wallet signs, via MCP, A2A, REST and x402, with an optional TxGuard pre-sign check.",
+  "relationship": "maintainer"
+}
