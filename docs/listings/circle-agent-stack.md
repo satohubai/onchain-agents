@@ -22,7 +22,7 @@ Sato Score: **⬡ 54** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Circle
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Quiet — last activity 3 months ago
+- **Activity:** Quiet — last activity 4 months ago
 - **GitHub stars:** 30
 - **Works with:** Claude Code, Cursor, Codex, OpenClaw, LangChain, Claude Agent SDK, OpenAI Agents SDK, Vercel AI SDK, Google ADK, Mastra, x402
 
@@ -37,6 +37,6 @@ Sato Score: **⬡ 54** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `circle-agent-stack`. https://satohub.ai/resources/circle-agent-stack — retrieved 2026-12-26.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `circle-agent-stack`. https://satohub.ai/resources/circle-agent-stack — retrieved 2026-12-27.
 
 [← All layers](../index.md)

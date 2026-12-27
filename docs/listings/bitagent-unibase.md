@@ -35,6 +35,6 @@ Sato Score: **⬡ 35** (Low), +3 over 7 days — a measure of how open, active a
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `bitagent-unibase`. https://satohub.ai/resources/bitagent-unibase — retrieved 2026-12-26.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `bitagent-unibase`. https://satohub.ai/resources/bitagent-unibase — retrieved 2026-12-27.
 
 [← All layers](../index.md)

@@ -18,7 +18,7 @@ Sato Score: **⬡ 37** (Low) — a measure of how open, active and verifiable th
 - **Chains:** Hyperliquid
 - **Open source:** Unknown
 - **Status:** Unknown
-- **Activity:** Quiet — last activity 3 months ago
+- **Activity:** Quiet — last activity 4 months ago
 - **GitHub stars:** 53
 
 ## What we checked
@@ -32,6 +32,6 @@ Sato Score: **⬡ 37** (Low) — a measure of how open, active and verifiable th
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `coinos-skills`. https://satohub.ai/resources/coinos-skills — retrieved 2026-12-26.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `coinos-skills`. https://satohub.ai/resources/coinos-skills — retrieved 2026-12-27.
 
 [← All layers](../index.md)

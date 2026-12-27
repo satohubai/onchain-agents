@@ -22,14 +22,14 @@ Sato Score: **⬡ 46** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Lit Protocol
 - **Open source:** Yes
 - **Status:** Unknown
-- **Activity:** Quiet — last activity 10 months ago
+- **Activity:** Quiet — last activity 11 months ago
 - **GitHub stars:** 34
 - **Deploys as:** npm
 - **Works with:** Lit Protocol, Lit Actions, Programmable Key Pairs (PKPs)
 
 ## What we checked
 
-- Live endpoint probed by us: 25.6% of our checks succeeded over 78 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 25.3% of our checks succeeded over 79 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Unverified**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -38,6 +38,6 @@ Sato Score: **⬡ 46** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lit-vincent`. https://satohub.ai/resources/lit-vincent — retrieved 2026-12-26.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lit-vincent`. https://satohub.ai/resources/lit-vincent — retrieved 2026-12-27.
 
 [← All layers](../index.md)

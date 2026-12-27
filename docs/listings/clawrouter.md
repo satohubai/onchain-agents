@@ -21,7 +21,7 @@ Sato Score: **⬡ 84** (High) — a measure of how open, active and verifiable t
 - **Use cases:** payments, build
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 5 days ago
+- **Activity:** Active — last activity 6 days ago
 - **GitHub stars:** 6.7k
 
 ## What we checked
@@ -35,6 +35,6 @@ Sato Score: **⬡ 84** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `clawrouter`. https://satohub.ai/resources/clawrouter — retrieved 2026-12-26.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `clawrouter`. https://satohub.ai/resources/clawrouter — retrieved 2026-12-27.
 
 [← All layers](../index.md)

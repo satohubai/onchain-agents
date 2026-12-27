@@ -30,6 +30,6 @@ Sato Score: **⬡ 33** (Low) — a measure of how open, active and verifiable th
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `plutonus-douyin-search-api`. https://satohub.ai/resources/plutonus-douyin-search-api — retrieved 2026-12-26.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `plutonus-douyin-search-api`. https://satohub.ai/resources/plutonus-douyin-search-api — retrieved 2026-12-27.
 
 [← All layers](../index.md)

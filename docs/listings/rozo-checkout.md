@@ -18,7 +18,7 @@ Sato Score: **⬡ 70** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** api
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 5 days ago
+- **Activity:** Active — last activity 6 days ago
 - **GitHub stars:** 20
 
 ## What we checked
@@ -31,6 +31,6 @@ Sato Score: **⬡ 70** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `rozo-checkout`. https://satohub.ai/resources/rozo-checkout — retrieved 2026-12-26.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `rozo-checkout`. https://satohub.ai/resources/rozo-checkout — retrieved 2026-12-27.
 
 [← All layers](../index.md)

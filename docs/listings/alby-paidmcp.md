@@ -22,7 +22,7 @@ Sato Score: **⬡ 45** (Medium) — a measure of how open, active and verifiable
 - **Open source:** Yes
 - **Status:** Unknown
 - **Activity:** Dormant — last activity 16 months ago
-- **GitHub stars:** 17
+- **GitHub stars:** 18
 - **Deploys as:** npm
 
 ## What we checked
@@ -35,6 +35,6 @@ Sato Score: **⬡ 45** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `alby-paidmcp`. https://satohub.ai/resources/alby-paidmcp — retrieved 2026-12-26.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `alby-paidmcp`. https://satohub.ai/resources/alby-paidmcp — retrieved 2026-12-27.
 
 [← All layers](../index.md)
