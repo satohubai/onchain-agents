@@ -19,7 +19,7 @@ Sato Score: **⬡ 46** (Medium), -5 over 7 days — a measure of how open, activ
 - **Open source:** Yes
 - **Status:** Active
 - **Activity:** Quiet — last activity 3 months ago
-- **GitHub stars:** 453
+- **GitHub stars:** 451
 
 ## What we checked
 
@@ -32,6 +32,6 @@ Sato Score: **⬡ 46** (Medium), -5 over 7 days — a measure of how open, activ
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `awesome-solana-ai`. https://satohub.ai/resources/awesome-solana-ai — retrieved 2026-12-27.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `awesome-solana-ai`. https://satohub.ai/resources/awesome-solana-ai — retrieved 2026-12-28.
 
 [← All layers](../index.md)

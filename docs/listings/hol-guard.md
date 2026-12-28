@@ -33,6 +33,6 @@ Sato Score: **⬡ 87** (High), +11 over 7 days — a measure of how open, active
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hol-guard`. https://satohub.ai/resources/hol-guard — retrieved 2026-12-27.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hol-guard`. https://satohub.ai/resources/hol-guard — retrieved 2026-12-28.
 
 [← All layers](../index.md)

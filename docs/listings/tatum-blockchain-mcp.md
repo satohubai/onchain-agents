@@ -22,7 +22,7 @@ Sato Score: **⬡ 68** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Tatum
 - **Open source:** Yes
 - **Status:** Unknown
-- **Activity:** Quiet — last activity 6 months ago
+- **Activity:** Quiet — last activity 7 months ago
 - **GitHub stars:** 15
 - **Deploys as:** npm install -g / npx, Cursor one-click install, Build from source (local)
 - **Works with:** Cursor, Claude Desktop, VS Code
@@ -53,6 +53,6 @@ npx @tatumio/blockchain-mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `tatum-blockchain-mcp`. https://satohub.ai/resources/tatum-blockchain-mcp — retrieved 2026-12-27.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `tatum-blockchain-mcp`. https://satohub.ai/resources/tatum-blockchain-mcp — retrieved 2026-12-28.
 
 [← All layers](../index.md)

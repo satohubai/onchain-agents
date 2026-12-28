@@ -20,7 +20,7 @@ Sato Score: **⬡ 81** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** mcp
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity 3 days ago
 - **GitHub stars:** 0
 - **Works with:** Claude Code, Codex CLI, Gemini CLI, Hermes Agent, Model Context Protocol, x402
 
@@ -34,6 +34,6 @@ Sato Score: **⬡ 81** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `fetchdelta`. https://satohub.ai/resources/fetchdelta — retrieved 2026-12-27.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `fetchdelta`. https://satohub.ai/resources/fetchdelta — retrieved 2026-12-28.
 
 [← All layers](../index.md)

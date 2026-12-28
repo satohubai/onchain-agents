@@ -9,7 +9,7 @@ layout: "default"
 
 ROZO Checkout is a payment rail or facilitator for agents on Base, Solana, Ethereum.
 
-Sato Score: **⬡ 70** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 72** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -18,8 +18,9 @@ Sato Score: **⬡ 70** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** api
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 6 days ago
+- **Activity:** Active — last activity 5 days ago
 - **GitHub stars:** 20
+- **Works with:** OpenRouter, Coinbase payment links, Bitrefill, Venice AI, Porkbun, Unstoppable Domains, Claude Code, OpenClaw, MCP, x402
 
 ## What we checked
 
@@ -31,6 +32,6 @@ Sato Score: **⬡ 70** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `rozo-checkout`. https://satohub.ai/resources/rozo-checkout — retrieved 2026-12-27.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `rozo-checkout`. https://satohub.ai/resources/rozo-checkout — retrieved 2026-12-28.
 
 [← All layers](../index.md)

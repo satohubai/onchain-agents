@@ -20,8 +20,8 @@ Sato Score: **⬡ 67** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Breez
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity today
-- **GitHub stars:** 66
+- **Activity:** Active — last activity 2 days ago
+- **GitHub stars:** 67
 - **Deploys as:** npm, pip, go
 
 ## What we checked
@@ -34,6 +34,6 @@ Sato Score: **⬡ 67** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `breez-sdk-spark`. https://satohub.ai/resources/breez-sdk-spark — retrieved 2026-12-27.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `breez-sdk-spark`. https://satohub.ai/resources/breez-sdk-spark — retrieved 2026-12-28.
 
 [← All layers](../index.md)

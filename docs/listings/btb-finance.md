@@ -9,7 +9,7 @@ layout: "default"
 
 BTB Finance is an MCP server on Ethereum, Base, BNB Chain, Arbitrum, Robinhood Chain, Solana.
 
-Sato Score: **⬡ 68** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 80** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -29,10 +29,10 @@ Sato Score: **⬡ 68** (Medium) — a measure of how open, active and verifiable
 
 ## Links
 
-[Website](https://btb.finance) · [GitHub](https://github.com/btb-finance/BTBFrontend) · [Sato Hub page ↗](https://satohub.ai/resources/btb-finance?utm_source=github&utm_medium=index&utm_campaign=onchain-agents)
+[Website](https://btb.finance) · [Docs](https://btb.finance/docs) · [GitHub](https://github.com/btb-finance/BTBFrontend) · [Sato Hub page ↗](https://satohub.ai/resources/btb-finance?utm_source=github&utm_medium=index&utm_campaign=onchain-agents)
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `btb-finance`. https://satohub.ai/resources/btb-finance — retrieved 2026-12-27.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `btb-finance`. https://satohub.ai/resources/btb-finance — retrieved 2026-12-28.
 
 [← All layers](../index.md)

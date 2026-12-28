@@ -31,6 +31,6 @@ Sato Score: **⬡ 54** (Medium), +9 over 7 days — a measure of how open, activ
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `onchain-risk-oracle`. https://satohub.ai/resources/onchain-risk-oracle — retrieved 2026-12-27.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `onchain-risk-oracle`. https://satohub.ai/resources/onchain-risk-oracle — retrieved 2026-12-28.
 
 [← All layers](../index.md)

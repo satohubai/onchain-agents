@@ -21,8 +21,8 @@ Sato Score: **⬡ 91** (High) — a measure of how open, active and verifiable t
 - **Creator:** Hyperliquid
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 23 days ago
-- **GitHub stars:** 1.9k
+- **Activity:** Active — last activity 24 days ago
+- **GitHub stars:** 2.0k
 - **Deploys as:** Self-hosted, pip
 - **Works with:** Hyperliquid API
 
@@ -42,7 +42,7 @@ pip install hyperliquid-python-sdk
 
 ## What we checked
 
-- Install reproduced in an isolated container on 2026-12-14.
+- Install reproduced in an isolated container on 2026-12-28.
 - Live endpoint probed by us: 100% of our checks succeeded over 90 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Verified**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
@@ -52,6 +52,6 @@ pip install hyperliquid-python-sdk
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hyperliquid-python-sdk`. https://satohub.ai/resources/hyperliquid-python-sdk — retrieved 2026-12-27.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hyperliquid-python-sdk`. https://satohub.ai/resources/hyperliquid-python-sdk — retrieved 2026-12-28.
 
 [← All layers](../index.md)

@@ -9,18 +9,20 @@ layout: "default"
 
 DexTrading is a trading tool on Solana, BNB Chain, Base, Robinhood Chain, Ethereum, Hyperliquid, Aster.
 
-Sato Score: **⬡ 74** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 80** (High), +6 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
 - **Category:** Trading Tool
-- **Chains:** Solana, BNB Chain, Base, Robinhood Chain, Ethereum, Hyperliquid, Aster
+- **Chains:** Solana, BNB Chain, Base, Robinhood Chain, Ethereum, Hyperliquid, Aster, Arbitrum, Optimism
 - **Standards:** mcp
 - **Interfaces:** mcp, api
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 6 days ago
+- **Activity:** Active — last activity 8 days ago
 - **GitHub stars:** 0
+- **Deploys as:** Remote MCP server, Agent Skills, Claude plugin, Cursor plugin, Gemini CLI extension, Telegram mini app
+- **Works with:** Claude, ChatGPT, Cursor, Claude Code, Gemini CLI, Google Antigravity, VS Code, Telegram
 
 ## What we checked
 
@@ -32,6 +34,6 @@ Sato Score: **⬡ 74** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `dextrading`. https://satohub.ai/resources/dextrading — retrieved 2026-12-27.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `dextrading`. https://satohub.ai/resources/dextrading — retrieved 2026-12-28.
 
 [← All layers](../index.md)

@@ -20,7 +20,7 @@ Sato Score: **⬡ 50** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Alby
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Recent — last activity 1 month ago
+- **Activity:** Recent — last activity 2 months ago
 - **GitHub stars:** 94
 - **Deploys as:** npm
 
@@ -34,6 +34,6 @@ Sato Score: **⬡ 50** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `alby-js-sdk`. https://satohub.ai/resources/alby-js-sdk — retrieved 2026-12-27.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `alby-js-sdk`. https://satohub.ai/resources/alby-js-sdk — retrieved 2026-12-28.
 
 [← All layers](../index.md)
