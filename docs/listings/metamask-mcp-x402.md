@@ -47,6 +47,6 @@ yarn build
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `metamask-mcp-x402`. https://satohub.ai/resources/metamask-mcp-x402 — retrieved 2026-12-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `metamask-mcp-x402`. https://satohub.ai/resources/metamask-mcp-x402 — retrieved 2026-12-29.
 
 [← All layers](../index.md)

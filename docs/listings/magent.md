@@ -9,7 +9,7 @@ layout: "default"
 
 Magent is an MCP server.
 
-Sato Score: **⬡ 78** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 85** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -21,6 +21,8 @@ Sato Score: **⬡ 78** (High) — a measure of how open, active and verifiable t
 - **Status:** Early
 - **Activity:** Active — last activity 4 days ago
 - **GitHub stars:** 0
+- **Deploys as:** hosted remote MCP (Streamable HTTP), local stdio client (npm)
+- **Works with:** Claude Desktop, Cursor, VS Code, Windsurf, x402, npm
 
 ## What we checked
 
@@ -32,6 +34,6 @@ Sato Score: **⬡ 78** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `magent`. https://satohub.ai/resources/magent — retrieved 2026-12-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `magent`. https://satohub.ai/resources/magent — retrieved 2026-12-29.
 
 [← All layers](../index.md)

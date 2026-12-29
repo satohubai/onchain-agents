@@ -9,7 +9,7 @@ layout: "default"
 
 AceChange MCP is an MCP server on Bitcoin, Ethereum, Base, Solana, Tron, Multichain.
 
-Sato Score: **⬡ 66** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 77** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -22,6 +22,7 @@ Sato Score: **⬡ 66** (Medium) — a measure of how open, active and verifiable
 - **Status:** Early
 - **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 0
+- **Works with:** MCP, x402, L402, OpenAI function calling, Python SDK, TypeScript SDK, REST API
 
 ## What we checked
 
@@ -29,10 +30,10 @@ Sato Score: **⬡ 66** (Medium) — a measure of how open, active and verifiable
 
 ## Links
 
-[Website](https://www.acechange.io/ai-agents) · [GitHub](https://github.com/cryptotrust1/ai-agent-crypto-payments) · [Sato Hub page ↗](https://satohub.ai/resources/acechange-mcp?utm_source=github&utm_medium=index&utm_campaign=onchain-agents)
+[Website](https://www.acechange.io/ai-agents) · [Docs](https://www.acechange.io/ai-agent-docs/) · [GitHub](https://github.com/cryptotrust1/ai-agent-crypto-payments) · [Sato Hub page ↗](https://satohub.ai/resources/acechange-mcp?utm_source=github&utm_medium=index&utm_campaign=onchain-agents)
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `acechange-mcp`. https://satohub.ai/resources/acechange-mcp — retrieved 2026-12-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `acechange-mcp`. https://satohub.ai/resources/acechange-mcp — retrieved 2026-12-29.
 
 [← All layers](../index.md)

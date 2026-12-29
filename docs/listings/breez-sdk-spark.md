@@ -34,6 +34,6 @@ Sato Score: **⬡ 67** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `breez-sdk-spark`. https://satohub.ai/resources/breez-sdk-spark — retrieved 2026-12-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `breez-sdk-spark`. https://satohub.ai/resources/breez-sdk-spark — retrieved 2026-12-29.
 
 [← All layers](../index.md)

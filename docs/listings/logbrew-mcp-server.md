@@ -19,7 +19,7 @@ Sato Score: **⬡ 81** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** mcp, api
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 2 days ago
+- **Activity:** Active — last activity today
 - **GitHub stars:** 5
 - **Deploys as:** hosted
 
@@ -33,6 +33,6 @@ Sato Score: **⬡ 81** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `logbrew-mcp-server`. https://satohub.ai/resources/logbrew-mcp-server — retrieved 2026-12-28.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `logbrew-mcp-server`. https://satohub.ai/resources/logbrew-mcp-server — retrieved 2026-12-29.
 
 [← All layers](../index.md)
