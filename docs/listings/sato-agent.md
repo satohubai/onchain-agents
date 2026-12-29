@@ -1,13 +1,13 @@
 ---
 title: "Sato Agent — Sato Hub index"
-description: "Open-source kit that gives an always-on agent its own wallet on Base, BNB Chain, Arbitrum, Polygon and Solana, with spending limits its owner sets…"
+description: "Open-source kit that gives an always-on agent its own wallet on Base, BNB Chain, Arbitrum, Polygon, Ethereum, Optimism and Solana, with spending…"
 canonical: "https://satohub.ai/resources/sato-agent"
 layout: "default"
 ---
 
 # Sato Agent
 
-Open-source kit that gives an always-on agent its own wallet on Base, BNB Chain, Arbitrum, Polygon and Solana, with spending limits its owner sets and Sato Hub checks before it spends. Runs on a Grok Bot or any machine with Node 20.18+.
+Open-source kit that gives an always-on agent its own wallet on Base, BNB Chain, Arbitrum, Polygon, Ethereum, Optimism and Solana, with spending limits its owner sets and Sato Hub checks before it spends. Runs on a Grok Bot or any machine with Node 20.18+.
 
 Sato Score: **⬡ 74** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
@@ -15,7 +15,7 @@ Sato Score: **⬡ 74** (High) — a measure of how open, active and verifiable t
 
 - **Category:** Wallet Infrastructure
 - **Type:** Infrastructure
-- **Chains:** Base, Solana, BNB Chain, Arbitrum, Polygon
+- **Chains:** Base, Solana, BNB Chain, Arbitrum, Polygon, Ethereum, Optimism
 - **Standards:** x402, erc-8004
 - **Use cases:** trading, payments, wallets
 - **Creator:** Sato Hub
@@ -29,7 +29,7 @@ Sato Score: **⬡ 74** (High) — a measure of how open, active and verifiable t
 ## Deploy spec
 
 ```sh
-npm install --ignore-scripts --prefix ~/.sato-agent-cli github:satohubai/sato-agent#v0.7.4
+npm install -g --ignore-scripts sato-agent@0.7.4
 ```
 
 - **Runtime:** Node.js 20.18+
@@ -44,7 +44,7 @@ npm install --ignore-scripts --prefix ~/.sato-agent-cli github:satohubai/sato-ag
 
 ## Links
 
-[Website](https://github.com/satohubai/sato-agent) · [Docs](https://github.com/satohubai/sato-agent/blob/main/BOT.md) · [GitHub](https://github.com/satohubai/sato-agent) · [Sato Hub page ↗](https://satohub.ai/resources/sato-agent?utm_source=github&utm_medium=index&utm_campaign=onchain-agents)
+[Website](https://satohub.ai/kit) · [Docs](https://github.com/satohubai/sato-agent/blob/main/BOT.md) · [GitHub](https://github.com/satohubai/sato-agent) · [Sato Hub page ↗](https://satohub.ai/resources/sato-agent?utm_source=github&utm_medium=index&utm_campaign=onchain-agents)
 
 ## Cite
 

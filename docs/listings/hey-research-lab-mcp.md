@@ -21,7 +21,7 @@ Sato Score: **⬡ 76** (High), +2 over 7 days — a measure of how open, active 
 - **Creator:** HEY Research Lab
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity 2 days ago
 - **GitHub stars:** 1
 - **Deploys as:** local stdio (npx), hosted endpoint, npm package
 

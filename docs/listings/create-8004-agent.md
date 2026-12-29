@@ -22,7 +22,7 @@ Sato Score: **⬡ 49** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Eversmile12
 - **Open source:** Yes
 - **Status:** Unknown
-- **Activity:** Quiet — last activity 9 months ago
+- **Activity:** Quiet — last activity 10 months ago
 - **GitHub stars:** 52
 - **Deploys as:** npm, cli
 - **Works with:** A2A, MCP, x402, PayAI, 4mica, OpenAI, Pinata, IPFS, agent0-sdk, Metaplex

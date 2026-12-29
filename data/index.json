@@ -1,7 +1,7 @@
 {
   "schema_version": "1",
   "item_schema": "https://satohub.ai/schemas/export-listing/v1.json",
-  "generated_at": "2026-12-29T18:52:27.535Z",
+  "generated_at": "2026-12-29T20:15:13.106Z",
   "source": "https://satohub.ai",
   "license": "Catalog data CC-BY-4.0 — attribution: data by satohub.ai. Scores/liveness are informational signals, not safety or quality guarantees.",
   "cite_as": "Sato Hub, \"Onchain Agents Index\", https://satohub.ai/datasets/onchain-agents-index (CC-BY-4.0; keep this credit and add the date you read it)",
@@ -107,7 +107,7 @@
       "daily": "2026-12-30T05:23:00.000Z",
       "weekly": "2027-01-04T09:30:00.000Z"
     },
-    "generated_at": "2026-12-29T18:52:27.535Z"
+    "generated_at": "2026-12-29T20:15:13.106Z"
   },
   "count": 571,
   "aggregates": {
@@ -33664,7 +33664,7 @@
       "trust_score": 66,
       "trust_tier": "Medium",
       "provisional": false,
-      "liveness": "Recent",
+      "liveness": "Quiet",
       "last_activity_at": "2026-09-30T19:30:46.000Z",
       "github_stars": 2248,
       "verified_install": true,
@@ -36634,8 +36634,8 @@
         "payments",
         "wallets"
       ],
-      "description_short": "Open-source kit that gives an always-on agent its own wallet on Base, BNB Chain, Arbitrum, Polygon and Solana, with spending limits its owner sets and Sato Hub checks before it spends. Runs on a Grok Bot or any machine with Node 20.18+.",
-      "website_url": "https://github.com/satohubai/sato-agent",
+      "description_short": "Open-source kit that gives an always-on agent its own wallet on Base, BNB Chain, Arbitrum, Polygon, Ethereum, Optimism and Solana, with spending limits its owner sets and Sato Hub checks before it spends. Runs on a Grok Bot or any machine with Node 20.18+.",
+      "website_url": "https://satohub.ai/kit",
       "github_url": "https://github.com/satohubai/sato-agent",
       "docs_url": "https://github.com/satohubai/sato-agent/blob/main/BOT.md",
       "chains_supported": [
@@ -36643,7 +36643,9 @@
         "Solana",
         "BNB Chain",
         "Arbitrum",
-        "Polygon"
+        "Polygon",
+        "Ethereum",
+        "Optimism"
       ],
       "tags": [
         "agent-wallet",
@@ -36660,7 +36662,9 @@
         "mcp",
         "onchain-agents",
         "gift-cards",
-        "token-swaps"
+        "token-swaps",
+        "ethereum",
+        "optimism"
       ],
       "status": "Early",
       "open_source_status": "Yes",
@@ -36696,7 +36700,7 @@
       "deploy_spec": {
         "as_of": "2026-12-29",
         "install": [
-          "npm install --ignore-scripts --prefix ~/.sato-agent-cli github:satohubai/sato-agent#v0.7.4"
+          "npm install -g --ignore-scripts sato-agent@0.7.4"
         ],
         "license": "MIT",
         "runtime": "Node.js 20.18+",
@@ -36705,7 +36709,7 @@
         "not_attempted_reason": "no falsifiable install+entry probe from deploy_spec",
         "not_attempted_reason_as_of": "2026-12-28"
       },
-      "install": "npm install --ignore-scripts --prefix ~/.sato-agent-cli github:satohubai/sato-agent#v0.7.4",
+      "install": "npm install -g --ignore-scripts sato-agent@0.7.4",
       "custody_key_access": null,
       "custody_key_egress": null,
       "custody_fund_action_count": null,

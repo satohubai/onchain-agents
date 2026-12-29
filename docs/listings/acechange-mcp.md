@@ -20,7 +20,7 @@ Sato Score: **⬡ 77** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** mcp
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity 2 days ago
 - **GitHub stars:** 0
 - **Works with:** MCP, x402, L402, OpenAI function calling, Python SDK, TypeScript SDK, REST API
 

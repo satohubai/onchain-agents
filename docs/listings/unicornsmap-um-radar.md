@@ -17,7 +17,7 @@ Sato Score: not scored (non-product listing) — a measure of how open, active a
 - **Chains:** Base
 - **Open source:** Partial
 - **Status:** Early
-- **Activity:** Active — last activity 15 days ago
+- **Activity:** Active — last activity 16 days ago
 - **GitHub stars:** 1
 
 ## What we checked
