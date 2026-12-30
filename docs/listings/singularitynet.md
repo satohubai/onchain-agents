@@ -30,6 +30,6 @@ Sato Score: **⬡ 40** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `singularitynet`. https://satohub.ai/resources/singularitynet — retrieved 2026-12-29.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `singularitynet`. https://satohub.ai/resources/singularitynet — retrieved 2026-12-30.
 
 [← All layers](../index.md)

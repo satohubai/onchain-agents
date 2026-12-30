@@ -19,7 +19,7 @@ Sato Score: **⬡ 80** (High), +6 over 7 days — a measure of how open, active 
 - **Interfaces:** mcp, api
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 9 days ago
+- **Activity:** Active — last activity 10 days ago
 - **GitHub stars:** 0
 - **Deploys as:** Remote MCP server, Agent Skills, Claude plugin, Cursor plugin, Gemini CLI extension, Telegram mini app
 - **Works with:** Claude, ChatGPT, Cursor, Claude Code, Gemini CLI, Google Antigravity, VS Code, Telegram
@@ -34,6 +34,6 @@ Sato Score: **⬡ 80** (High), +6 over 7 days — a measure of how open, active 
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `dextrading`. https://satohub.ai/resources/dextrading — retrieved 2026-12-29.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `dextrading`. https://satohub.ai/resources/dextrading — retrieved 2026-12-30.
 
 [← All layers](../index.md)

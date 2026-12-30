@@ -20,7 +20,7 @@ Sato Score: **⬡ 87** (High), +11 over 7 days — a measure of how open, active
 - **Open source:** Yes
 - **Status:** Active
 - **Activity:** Active — last activity today
-- **GitHub stars:** 1.2k
+- **GitHub stars:** 1.3k
 - **Works with:** Claude Code, Codex, Cursor, GitHub Copilot CLI, Cline, Gemini CLI, Grok, Hermes, Kimi Code, Pi, OpenClaw, OpenCode
 
 ## What we checked
@@ -33,6 +33,6 @@ Sato Score: **⬡ 87** (High), +11 over 7 days — a measure of how open, active
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hol-guard`. https://satohub.ai/resources/hol-guard — retrieved 2026-12-29.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hol-guard`. https://satohub.ai/resources/hol-guard — retrieved 2026-12-30.
 
 [← All layers](../index.md)

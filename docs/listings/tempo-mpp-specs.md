@@ -9,7 +9,7 @@ layout: "default"
 
 Specification for the Payment HTTP auth scheme (Machine Payments Protocol) from Tempo, the Stripe/Paradigm-backed payments L1.
 
-Sato Score: **⬡ 63** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 64** (Medium), +1 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -19,8 +19,8 @@ Sato Score: **⬡ 63** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Tempo Labs, Stripe
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity today
-- **GitHub stars:** 98
+- **Activity:** Active — last activity 1 day ago
+- **GitHub stars:** 100
 
 ## What we checked
 
@@ -33,6 +33,6 @@ Sato Score: **⬡ 63** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `tempo-mpp-specs`. https://satohub.ai/resources/tempo-mpp-specs — retrieved 2026-12-29.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `tempo-mpp-specs`. https://satohub.ai/resources/tempo-mpp-specs — retrieved 2026-12-30.
 
 [← All layers](../index.md)

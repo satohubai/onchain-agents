@@ -31,6 +31,6 @@ Sato Score: **⬡ 67** (Medium), +1 over 7 days — a measure of how open, activ
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `p0-agent-economy-index`. https://satohub.ai/resources/p0-agent-economy-index — retrieved 2026-12-29.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `p0-agent-economy-index`. https://satohub.ai/resources/p0-agent-economy-index — retrieved 2026-12-30.
 
 [← All layers](../index.md)

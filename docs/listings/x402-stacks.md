@@ -21,7 +21,7 @@ Sato Score: **⬡ 49** (Medium) — a measure of how open, active and verifiable
 - **Creator:** tony1908
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Recent — last activity 2 months ago
+- **Activity:** Quiet — last activity 3 months ago
 - **GitHub stars:** 7
 - **Deploys as:** npm
 
@@ -35,6 +35,6 @@ Sato Score: **⬡ 49** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `x402-stacks`. https://satohub.ai/resources/x402-stacks — retrieved 2026-12-29.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `x402-stacks`. https://satohub.ai/resources/x402-stacks — retrieved 2026-12-30.
 
 [← All layers](../index.md)

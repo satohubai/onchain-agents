@@ -9,7 +9,7 @@ layout: "default"
 
 A small mainnet service paid with x402 over Lightning (lnbtc): digits of pi for 100 sats, with an agent SKILL.md and a Rust client.
 
-Sato Score: **⬡ 56** (Medium), -5 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 56** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -38,6 +38,6 @@ Sato Score: **⬡ 56** (Medium), -5 over 7 days — a measure of how open, activ
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lightning-pi`. https://satohub.ai/resources/lightning-pi — retrieved 2026-12-29.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lightning-pi`. https://satohub.ai/resources/lightning-pi — retrieved 2026-12-30.
 
 [← All layers](../index.md)

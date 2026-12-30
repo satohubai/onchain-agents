@@ -50,6 +50,6 @@ make up
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lumokit`. https://satohub.ai/resources/lumokit — retrieved 2026-12-29.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `lumokit`. https://satohub.ai/resources/lumokit — retrieved 2026-12-30.
 
 [← All layers](../index.md)

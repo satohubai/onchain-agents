@@ -9,7 +9,7 @@ layout: "default"
 
 GoNoGo is a security tool on Avalanche, Base, Polygon, Arbitrum.
 
-Sato Score: **⬡ 73** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 84** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -17,10 +17,13 @@ Sato Score: **⬡ 73** (High) — a measure of how open, active and verifiable t
 - **Chains:** Avalanche, Base, Polygon, Arbitrum
 - **Standards:** mcp, x402
 - **Interfaces:** mcp, api
+- **Creator:** Data Jigsaw Limited
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 6 days ago
+- **Activity:** Active — last activity 7 days ago
 - **GitHub stars:** 0
+- **Deploys as:** Hosted API, Remote MCP server
+- **Works with:** MCP, x402, OpenAPI, JavaScript, Python
 
 ## What we checked
 
@@ -32,6 +35,6 @@ Sato Score: **⬡ 73** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `gonogo`. https://satohub.ai/resources/gonogo — retrieved 2026-12-29.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `gonogo`. https://satohub.ai/resources/gonogo — retrieved 2026-12-30.
 
 [← All layers](../index.md)

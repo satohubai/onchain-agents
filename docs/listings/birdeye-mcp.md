@@ -9,7 +9,7 @@ layout: "default"
 
 Official hosted MCP for real-time and historical crypto market data across 8M+ tokens.
 
-Sato Score: **⬡ 25** (Low) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 29** (Low), +4 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -50,6 +50,6 @@ npx -y mcp-remote@0.1.38 https://mcp.birdeye.so/mcp --header "x-api-key:<YOUR_AP
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `birdeye-mcp`. https://satohub.ai/resources/birdeye-mcp — retrieved 2026-12-29.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `birdeye-mcp`. https://satohub.ai/resources/birdeye-mcp — retrieved 2026-12-30.
 
 [← All layers](../index.md)

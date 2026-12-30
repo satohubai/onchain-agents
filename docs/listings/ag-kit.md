@@ -50,6 +50,6 @@ npx @vudovn/ag-kit init
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `ag-kit`. https://satohub.ai/resources/ag-kit — retrieved 2026-12-29.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `ag-kit`. https://satohub.ai/resources/ag-kit — retrieved 2026-12-30.
 
 [← All layers](../index.md)
