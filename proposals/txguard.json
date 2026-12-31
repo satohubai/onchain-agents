@@ -1,0 +1,21 @@
+{
+  "name": "TxGuard",
+  "website_url": "https://txguard.aiutino-sfida.workers.dev",
+  "github_url": "https://github.com/idioma/txguard",
+  "category": "Security Tool",
+  "chains": [
+    "Base",
+    "Ethereum",
+    "Arbitrum",
+    "Optimism",
+    "Polygon",
+    "BSC",
+    "Avalanche",
+    "Gnosis",
+    "Linea",
+    "Unichain",
+    "Solana"
+  ],
+  "description": "Pre-sign transaction, token honeypot, and EIP-712/ERC-4337/EIP-7702 security firewall for onchain AI agents. Simulates unsigned transactions and buy/sell-back round trips on live state, returning EIP-191 signed ALLOW/WARN/BLOCK verdicts via MCP, A2A, and x402 on Base USDC.",
+  "relationship": "maintainer"
+}
