@@ -48,6 +48,6 @@ claude mcp add --transport http layerzero-docs https://docs.layerzero.network/mc
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `layerzero-mcp`. https://satohub.ai/resources/layerzero-mcp — retrieved 2026-12-30.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `layerzero-mcp`. https://satohub.ai/resources/layerzero-mcp — retrieved 2026-12-31.
 
 [← All layers](../index.md)

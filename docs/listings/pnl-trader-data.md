@@ -9,7 +9,7 @@ layout: "default"
 
 PNL Trader Data is an MCP server on Hyperliquid, Solana.
 
-Sato Score: **⬡ 74** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 80** (High), +6 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -20,8 +20,10 @@ Sato Score: **⬡ 74** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** mcp, api
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity today
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 0
+- **Deploys as:** hosted, Claude Code plugin, Gemini CLI extension
+- **Works with:** Claude Code, Claude app, Gemini CLI, Cursor, Codex, Google Antigravity, Apify, Postman
 
 ## What we checked
 
@@ -33,6 +35,6 @@ Sato Score: **⬡ 74** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `pnl-trader-data`. https://satohub.ai/resources/pnl-trader-data — retrieved 2026-12-30.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `pnl-trader-data`. https://satohub.ai/resources/pnl-trader-data — retrieved 2026-12-31.
 
 [← All layers](../index.md)

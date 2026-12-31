@@ -33,6 +33,6 @@ Sato Score: **⬡ 80** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `x402-weather-agent`. https://satohub.ai/resources/x402-weather-agent — retrieved 2026-12-30.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `x402-weather-agent`. https://satohub.ai/resources/x402-weather-agent — retrieved 2026-12-31.
 
 [← All layers](../index.md)

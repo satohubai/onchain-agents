@@ -18,7 +18,7 @@ Sato Score: **⬡ 73** (High), +1 over 7 days — a measure of how open, active 
 - **Chains:** Solana
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 2 days ago
+- **Activity:** Active — last activity 3 days ago
 - **GitHub stars:** 1.0k
 - **Works with:** CLI, MCP, Agent Skill, TypeScript SDK
 
@@ -47,6 +47,6 @@ npm i unbrowse
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `unbrowse`. https://satohub.ai/resources/unbrowse — retrieved 2026-12-30.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `unbrowse`. https://satohub.ai/resources/unbrowse — retrieved 2026-12-31.
 
 [← All layers](../index.md)

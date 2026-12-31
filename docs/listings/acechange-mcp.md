@@ -20,7 +20,7 @@ Sato Score: **⬡ 77** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** mcp
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 2 days ago
+- **Activity:** Active — last activity 4 days ago
 - **GitHub stars:** 0
 - **Works with:** MCP, x402, L402, OpenAI function calling, Python SDK, TypeScript SDK, REST API
 
@@ -34,6 +34,6 @@ Sato Score: **⬡ 77** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `acechange-mcp`. https://satohub.ai/resources/acechange-mcp — retrieved 2026-12-30.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `acechange-mcp`. https://satohub.ai/resources/acechange-mcp — retrieved 2026-12-31.
 
 [← All layers](../index.md)

@@ -32,6 +32,6 @@ Sato Score: **⬡ 46** (Medium), +1 over 7 days — a measure of how open, activ
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `solx402-mcp-server`. https://satohub.ai/resources/solx402-mcp-server — retrieved 2026-12-30.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `solx402-mcp-server`. https://satohub.ai/resources/solx402-mcp-server — retrieved 2026-12-31.
 
 [← All layers](../index.md)

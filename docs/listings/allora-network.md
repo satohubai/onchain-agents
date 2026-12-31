@@ -45,6 +45,6 @@ allorad version
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `allora-network`. https://satohub.ai/resources/allora-network — retrieved 2026-12-30.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `allora-network`. https://satohub.ai/resources/allora-network — retrieved 2026-12-31.
 
 [← All layers](../index.md)

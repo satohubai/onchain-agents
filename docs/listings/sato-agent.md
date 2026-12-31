@@ -21,7 +21,7 @@ Sato Score: **⬡ 83** (High), +9 over 7 days — a measure of how open, active 
 - **Creator:** Sato Hub
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity today
 - **GitHub stars:** 3
 - **Deploys as:** Self-hosted, Grok Bot, Any always-on machine (Node 20.18+)
 - **Works with:** Grok Bot, x402, ERC-8004, Sato Hub, Jupiter, Bitrefill, Solana Pay, EIP-681, MCP
@@ -29,17 +29,17 @@ Sato Score: **⬡ 83** (High), +9 over 7 days — a measure of how open, active 
 ## Deploy spec
 
 ```sh
-npm install -g --ignore-scripts sato-agent@0.7.4
+npm install -g --ignore-scripts sato-agent@0.8.0
 ```
 
 - **Runtime:** Node.js 20.18+
 - **License:** MIT
 - **Deploy status:** unknown
-- **As of:** 2026-12-29
+- **As of:** 2026-12-31
 
 ## What we checked
 
-- Live endpoint probed by us: 98.8% of our checks succeeded over 80 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 98.8% of our checks succeeded over 81 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Unverified**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -48,6 +48,6 @@ npm install -g --ignore-scripts sato-agent@0.7.4
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `sato-agent`. https://satohub.ai/resources/sato-agent — retrieved 2026-12-30.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `sato-agent`. https://satohub.ai/resources/sato-agent — retrieved 2026-12-31.
 
 [← All layers](../index.md)

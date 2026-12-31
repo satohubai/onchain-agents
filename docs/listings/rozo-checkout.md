@@ -18,7 +18,7 @@ Sato Score: **⬡ 72** (High), +6 over 7 days — a measure of how open, active 
 - **Interfaces:** api
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 7 days ago
+- **Activity:** Active — last activity 8 days ago
 - **GitHub stars:** 20
 - **Works with:** OpenRouter, Coinbase payment links, Bitrefill, Venice AI, Porkbun, Unstoppable Domains, Claude Code, OpenClaw, MCP, x402
 
@@ -32,6 +32,6 @@ Sato Score: **⬡ 72** (High), +6 over 7 days — a measure of how open, active 
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `rozo-checkout`. https://satohub.ai/resources/rozo-checkout — retrieved 2026-12-30.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `rozo-checkout`. https://satohub.ai/resources/rozo-checkout — retrieved 2026-12-31.
 
 [← All layers](../index.md)
