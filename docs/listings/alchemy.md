@@ -50,6 +50,6 @@ npm install @alchemy/wallet-apis viem
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `alchemy`. https://satohub.ai/resources/alchemy — retrieved 2026-12-31.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `alchemy`. https://satohub.ai/resources/alchemy — retrieved 2027-01-01.
 
 [← All layers](../index.md)

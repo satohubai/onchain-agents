@@ -21,7 +21,7 @@ Sato Score: **⬡ 42** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Alby
 - **Open source:** Unknown
 - **Status:** Early
-- **Activity:** Recent — last activity 1 month ago
+- **Activity:** Recent — last activity 2 months ago
 - **GitHub stars:** 12
 - **Deploys as:** npx
 
@@ -35,6 +35,6 @@ Sato Score: **⬡ 42** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `alby-payments-skill`. https://satohub.ai/resources/alby-payments-skill — retrieved 2026-12-31.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `alby-payments-skill`. https://satohub.ai/resources/alby-payments-skill — retrieved 2027-01-01.
 
 [← All layers](../index.md)

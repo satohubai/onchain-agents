@@ -9,7 +9,7 @@ layout: "default"
 
 ORUM — 0001SENSATIONS is an API and SDK on Bitcoin, Base.
 
-Sato Score: **⬡ 72** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 70** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -19,8 +19,9 @@ Sato Score: **⬡ 72** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** mcp
 - **Open source:** Partial
 - **Status:** Early
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity 2 days ago
 - **GitHub stars:** 0
+- **Deploys as:** Vercel, Docker, Self-hosted Node server
 
 ## What we checked
 
@@ -32,6 +33,6 @@ Sato Score: **⬡ 72** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `orum-0001sensations`. https://satohub.ai/resources/orum-0001sensations — retrieved 2026-12-31.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `orum-0001sensations`. https://satohub.ai/resources/orum-0001sensations — retrieved 2027-01-01.
 
 [← All layers](../index.md)

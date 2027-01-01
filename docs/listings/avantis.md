@@ -45,6 +45,6 @@ pip install avantis-trader-sdk
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `avantis`. https://satohub.ai/resources/avantis — retrieved 2026-12-31.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `avantis`. https://satohub.ai/resources/avantis — retrieved 2027-01-01.
 
 [← All layers](../index.md)

@@ -21,8 +21,8 @@ Sato Score: **⬡ 71** (High) — a measure of how open, active and verifiable t
 - **Creator:** Lightning Labs
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 1 day ago
-- **GitHub stars:** 273
+- **Activity:** Active — last activity 2 days ago
+- **GitHub stars:** 272
 
 ## What we checked
 
@@ -35,6 +35,6 @@ Sato Score: **⬡ 71** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `aperture`. https://satohub.ai/resources/aperture — retrieved 2026-12-31.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `aperture`. https://satohub.ai/resources/aperture — retrieved 2027-01-01.
 
 [← All layers](../index.md)

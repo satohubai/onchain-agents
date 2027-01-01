@@ -9,7 +9,7 @@ layout: "default"
 
 FetchDelta is an MCP server on Base.
 
-Sato Score: **⬡ 81** (High), +9 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 81** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -20,7 +20,7 @@ Sato Score: **⬡ 81** (High), +9 over 7 days — a measure of how open, active 
 - **Interfaces:** mcp
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity today
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 0
 - **Works with:** Claude Code, Codex CLI, Gemini CLI, Hermes Agent, Model Context Protocol, x402
 
@@ -34,6 +34,6 @@ Sato Score: **⬡ 81** (High), +9 over 7 days — a measure of how open, active 
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `fetchdelta`. https://satohub.ai/resources/fetchdelta — retrieved 2026-12-31.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `fetchdelta`. https://satohub.ai/resources/fetchdelta — retrieved 2027-01-01.
 
 [← All layers](../index.md)

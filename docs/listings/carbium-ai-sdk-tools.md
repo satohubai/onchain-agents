@@ -31,6 +31,6 @@ Sato Score: **⬡ 67** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `carbium-ai-sdk-tools`. https://satohub.ai/resources/carbium-ai-sdk-tools — retrieved 2026-12-31.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `carbium-ai-sdk-tools`. https://satohub.ai/resources/carbium-ai-sdk-tools — retrieved 2027-01-01.
 
 [← All layers](../index.md)

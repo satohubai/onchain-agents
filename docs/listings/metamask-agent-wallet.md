@@ -21,7 +21,7 @@ Sato Score: **⬡ 58** (Medium) — a measure of how open, active and verifiable
 - **Creator:** MetaMask
 - **Open source:** Unknown
 - **Status:** Early
-- **Activity:** Quiet — last activity 3 months ago
+- **Activity:** Quiet — last activity 4 months ago
 - **GitHub stars:** 4
 - **Deploys as:** CLI
 - **Works with:** OpenClaw, Claude Code, Codex, Hermes, OpenCode, Cursor, Blockaid
@@ -37,6 +37,6 @@ Sato Score: **⬡ 58** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `metamask-agent-wallet`. https://satohub.ai/resources/metamask-agent-wallet — retrieved 2026-12-31.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `metamask-agent-wallet`. https://satohub.ai/resources/metamask-agent-wallet — retrieved 2027-01-01.
 
 [← All layers](../index.md)

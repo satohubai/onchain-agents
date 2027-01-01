@@ -17,7 +17,7 @@ Sato Score: not scored (non-product listing) — a measure of how open, active a
 - **Chains:** Base
 - **Open source:** Partial
 - **Status:** Early
-- **Activity:** Active — last activity 18 days ago
+- **Activity:** Active — last activity 19 days ago
 - **GitHub stars:** 1
 
 ## What we checked
@@ -30,6 +30,6 @@ Sato Score: not scored (non-product listing) — a measure of how open, active a
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `unicornsmap-um-radar`. https://satohub.ai/resources/unicornsmap-um-radar — retrieved 2026-12-31.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `unicornsmap-um-radar`. https://satohub.ai/resources/unicornsmap-um-radar — retrieved 2027-01-01.
 
 [← All layers](../index.md)

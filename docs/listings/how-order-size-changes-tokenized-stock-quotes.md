@@ -19,7 +19,7 @@ Sato Score: not scored (non-product listing) — a measure of how open, active a
 - **Creator:** Feel.cash
 - **Open source:** Partial
 - **Status:** Early
-- **Activity:** Active — last activity 3 days ago
+- **Activity:** Active — last activity 4 days ago
 - **GitHub stars:** 0
 
 ## What we checked
@@ -32,6 +32,6 @@ Sato Score: not scored (non-product listing) — a measure of how open, active a
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `how-order-size-changes-tokenized-stock-quotes`. https://satohub.ai/resources/how-order-size-changes-tokenized-stock-quotes — retrieved 2026-12-31.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `how-order-size-changes-tokenized-stock-quotes`. https://satohub.ai/resources/how-order-size-changes-tokenized-stock-quotes — retrieved 2027-01-01.
 
 [← All layers](../index.md)

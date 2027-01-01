@@ -9,7 +9,7 @@ layout: "default"
 
 GotSOL.app is a payment rail or facilitator for agents on Solana.
 
-Sato Score: **⬡ 72** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 76** (High), +4 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -21,6 +21,7 @@ Sato Score: **⬡ 72** (High) — a measure of how open, active and verifiable t
 - **Status:** Early
 - **Activity:** Recent — last activity 2 months ago
 - **GitHub stars:** 0
+- **Works with:** MCP, x402, Solana Pay, A2A, Privy, Claude
 
 ## What we checked
 
@@ -32,6 +33,6 @@ Sato Score: **⬡ 72** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `gotsol-app`. https://satohub.ai/resources/gotsol-app — retrieved 2026-12-31.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `gotsol-app`. https://satohub.ai/resources/gotsol-app — retrieved 2027-01-01.
 
 [← All layers](../index.md)

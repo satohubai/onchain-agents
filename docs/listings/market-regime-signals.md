@@ -19,7 +19,7 @@ Sato Score: **⬡ 85** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** mcp, api
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 4 days ago
+- **Activity:** Active — last activity 5 days ago
 - **GitHub stars:** 0
 - **Deploys as:** Hosted API, Remote MCP server
 - **Works with:** MCP, x402, @x402/fetch, Cursor, Claude Code, A2A, OpenAPI
@@ -34,6 +34,6 @@ Sato Score: **⬡ 85** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `market-regime-signals`. https://satohub.ai/resources/market-regime-signals — retrieved 2026-12-31.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `market-regime-signals`. https://satohub.ai/resources/market-regime-signals — retrieved 2027-01-01.
 
 [← All layers](../index.md)

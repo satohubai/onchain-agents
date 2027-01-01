@@ -21,8 +21,8 @@ Sato Score: **⬡ 86** (High) — a measure of how open, active and verifiable t
 - **Creator:** Turnkey
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Active — last activity 1 day ago
-- **GitHub stars:** 105
+- **Activity:** Active — last activity 2 days ago
+- **GitHub stars:** 106
 - **Deploys as:** API, SDK
 - **Works with:** TypeScript SDK, React SDK, React Native SDK, REST API
 
@@ -51,6 +51,6 @@ npm install @turnkey/sdk-server
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `turnkey`. https://satohub.ai/resources/turnkey — retrieved 2026-12-31.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `turnkey`. https://satohub.ai/resources/turnkey — retrieved 2027-01-01.
 
 [← All layers](../index.md)

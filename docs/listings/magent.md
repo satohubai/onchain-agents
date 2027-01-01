@@ -19,7 +19,7 @@ Sato Score: **⬡ 85** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** mcp, api
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 6 days ago
+- **Activity:** Active — last activity 7 days ago
 - **GitHub stars:** 0
 - **Deploys as:** hosted remote MCP (Streamable HTTP), local stdio client (npm)
 - **Works with:** Claude Desktop, Cursor, VS Code, Windsurf, x402, npm
@@ -34,6 +34,6 @@ Sato Score: **⬡ 85** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `magent`. https://satohub.ai/resources/magent — retrieved 2026-12-31.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `magent`. https://satohub.ai/resources/magent — retrieved 2027-01-01.
 
 [← All layers](../index.md)

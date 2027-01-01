@@ -30,6 +30,6 @@ Sato Score: **⬡ 38** (Low) — a measure of how open, active and verifiable th
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `webacy`. https://satohub.ai/resources/webacy — retrieved 2026-12-31.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `webacy`. https://satohub.ai/resources/webacy — retrieved 2027-01-01.
 
 [← All layers](../index.md)

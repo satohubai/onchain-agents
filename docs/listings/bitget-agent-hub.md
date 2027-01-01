@@ -53,6 +53,6 @@ npx -y @bitget-ai/bitget-agent-mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `bitget-agent-hub`. https://satohub.ai/resources/bitget-agent-hub — retrieved 2026-12-31.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `bitget-agent-hub`. https://satohub.ai/resources/bitget-agent-hub — retrieved 2027-01-01.
 
 [← All layers](../index.md)

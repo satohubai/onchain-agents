@@ -35,6 +35,6 @@ Sato Score: **⬡ 76** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `genesis-sovereign-x402`. https://satohub.ai/resources/genesis-sovereign-x402 — retrieved 2026-12-31.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `genesis-sovereign-x402`. https://satohub.ai/resources/genesis-sovereign-x402 — retrieved 2027-01-01.
 
 [← All layers](../index.md)

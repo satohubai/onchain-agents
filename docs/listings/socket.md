@@ -22,14 +22,14 @@ Sato Score: **⬡ 78** (High) — a measure of how open, active and verifiable t
 - **Creator:** Socket
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Active — last activity 3 days ago
-- **GitHub stars:** 355
+- **Activity:** Active — last activity 2 days ago
+- **GitHub stars:** 357
 - **Deploys as:** npm, mcp server, hosted
 - **Works with:** npm, pnpm, yarn, Claude Desktop, GitHub, GitLab, Bitbucket, Jenkins, Azure DevOps, Slack, Jira, Linear
 
 ## What we checked
 
-- Live endpoint probed by us: 65.1% of our checks succeeded over 83 days. That is a success rate of our checks, not the project's uptime.
+- Live endpoint probed by us: 64.3% of our checks succeeded over 84 days. That is a success rate of our checks, not the project's uptime.
 - Verification status: **Unverified**. Self-reported is not verified, and nothing here is a safety, quality or returns claim.
 
 ## Links
@@ -38,6 +38,6 @@ Sato Score: **⬡ 78** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `socket`. https://satohub.ai/resources/socket — retrieved 2026-12-31.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `socket`. https://satohub.ai/resources/socket — retrieved 2027-01-01.
 
 [← All layers](../index.md)

@@ -53,6 +53,6 @@ npm create onchain-agent@latest
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `coinbase-agentkit`. https://satohub.ai/resources/coinbase-agentkit — retrieved 2026-12-31.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `coinbase-agentkit`. https://satohub.ai/resources/coinbase-agentkit — retrieved 2027-01-01.
 
 [← All layers](../index.md)

@@ -9,7 +9,7 @@ layout: "default"
 
 HOL Guard is a security tool on Multichain.
 
-Sato Score: **⬡ 87** (High), +11 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 87** (High) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -33,6 +33,6 @@ Sato Score: **⬡ 87** (High), +11 over 7 days — a measure of how open, active
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hol-guard`. https://satohub.ai/resources/hol-guard — retrieved 2026-12-31.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hol-guard`. https://satohub.ai/resources/hol-guard — retrieved 2027-01-01.
 
 [← All layers](../index.md)
