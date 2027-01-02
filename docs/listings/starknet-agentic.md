@@ -18,7 +18,7 @@ Sato Score: **⬡ 71** (High) — a measure of how open, active and verifiable t
 - **Chains:** Starknet
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 4 days ago
+- **Activity:** Active — last activity 5 days ago
 - **GitHub stars:** 81
 
 ## Deploy spec
@@ -50,6 +50,6 @@ node packages/starknet-mcp-server/dist/index.js
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `starknet-agentic`. https://satohub.ai/resources/starknet-agentic — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `starknet-agentic`. https://satohub.ai/resources/starknet-agentic — retrieved 2027-01-02.
 
 [← All layers](../index.md)

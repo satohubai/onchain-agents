@@ -22,8 +22,8 @@ Sato Score: **⬡ 81** (High) — a measure of how open, active and verifiable t
 - **Creator:** Coinbase
 - **Open source:** Partial
 - **Status:** Active
-- **Activity:** Active — last activity 3 days ago
-- **GitHub stars:** 192
+- **Activity:** Active — last activity 4 days ago
+- **GitHub stars:** 193
 - **Works with:** CDP SDK (TypeScript), REST API, MCP
 
 ## Deploy spec
@@ -52,6 +52,6 @@ npm install @coinbase/cdp-sdk
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `coinbase-x402-bazaar`. https://satohub.ai/resources/coinbase-x402-bazaar — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `coinbase-x402-bazaar`. https://satohub.ai/resources/coinbase-x402-bazaar — retrieved 2027-01-02.
 
 [← All layers](../index.md)

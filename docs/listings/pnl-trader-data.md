@@ -20,7 +20,7 @@ Sato Score: **⬡ 80** (High), +6 over 7 days — a measure of how open, active 
 - **Interfaces:** mcp, api
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 2 days ago
+- **Activity:** Active — last activity 3 days ago
 - **GitHub stars:** 0
 - **Deploys as:** hosted, Claude Code plugin, Gemini CLI extension
 - **Works with:** Claude Code, Claude app, Gemini CLI, Cursor, Codex, Google Antigravity, Apify, Postman
@@ -35,6 +35,6 @@ Sato Score: **⬡ 80** (High), +6 over 7 days — a measure of how open, active 
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `pnl-trader-data`. https://satohub.ai/resources/pnl-trader-data — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `pnl-trader-data`. https://satohub.ai/resources/pnl-trader-data — retrieved 2027-01-02.
 
 [← All layers](../index.md)

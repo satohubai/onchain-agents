@@ -18,7 +18,7 @@ Sato Score: **⬡ 52** (Medium) — a measure of how open, active and verifiable
 - **Chains:** Near
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Dormant — last activity 14 months ago
+- **Activity:** Dormant — last activity 15 months ago
 - **GitHub stars:** 0
 
 ## What we checked
@@ -32,6 +32,6 @@ Sato Score: **⬡ 52** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `rhea-finance`. https://satohub.ai/resources/rhea-finance — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `rhea-finance`. https://satohub.ai/resources/rhea-finance — retrieved 2027-01-02.
 
 [← All layers](../index.md)

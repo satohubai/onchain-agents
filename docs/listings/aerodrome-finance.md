@@ -48,6 +48,6 @@ forge test
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `aerodrome-finance`. https://satohub.ai/resources/aerodrome-finance — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `aerodrome-finance`. https://satohub.ai/resources/aerodrome-finance — retrieved 2027-01-02.
 
 [← All layers](../index.md)

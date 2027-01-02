@@ -19,7 +19,7 @@ Sato Score: **⬡ 63** (Medium) — a measure of how open, active and verifiable
 - **Interfaces:** api
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 7 days ago
+- **Activity:** Active — last activity 8 days ago
 - **GitHub stars:** 0
 
 ## What we checked
@@ -32,6 +32,6 @@ Sato Score: **⬡ 63** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `trengy-mcp-server`. https://satohub.ai/resources/trengy-mcp-server — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `trengy-mcp-server`. https://satohub.ai/resources/trengy-mcp-server — retrieved 2027-01-02.
 
 [← All layers](../index.md)

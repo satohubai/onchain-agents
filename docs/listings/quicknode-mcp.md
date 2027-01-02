@@ -51,6 +51,6 @@ claude mcp add quicknode --transport http https://mcp.quicknode.com/mcp --header
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `quicknode-mcp`. https://satohub.ai/resources/quicknode-mcp — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `quicknode-mcp`. https://satohub.ai/resources/quicknode-mcp — retrieved 2027-01-02.
 
 [← All layers](../index.md)

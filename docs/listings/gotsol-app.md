@@ -33,6 +33,6 @@ Sato Score: **⬡ 76** (High), +4 over 7 days — a measure of how open, active 
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `gotsol-app`. https://satohub.ai/resources/gotsol-app — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `gotsol-app`. https://satohub.ai/resources/gotsol-app — retrieved 2027-01-02.
 
 [← All layers](../index.md)

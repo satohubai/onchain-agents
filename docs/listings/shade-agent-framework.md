@@ -21,7 +21,7 @@ Sato Score: **⬡ 67** (Medium) — a measure of how open, active and verifiable
 - **Open source:** Yes
 - **Status:** Beta
 - **Activity:** Recent — last activity 2 months ago
-- **GitHub stars:** 2
+- **GitHub stars:** 3
 
 ## What we checked
 
@@ -34,6 +34,6 @@ Sato Score: **⬡ 67** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `shade-agent-framework`. https://satohub.ai/resources/shade-agent-framework — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `shade-agent-framework`. https://satohub.ai/resources/shade-agent-framework — retrieved 2027-01-02.
 
 [← All layers](../index.md)

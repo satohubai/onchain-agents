@@ -51,6 +51,6 @@ npm install -g @0xwork/cli
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `0xwork`. https://satohub.ai/resources/0xwork — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `0xwork`. https://satohub.ai/resources/0xwork — retrieved 2027-01-02.
 
 [← All layers](../index.md)

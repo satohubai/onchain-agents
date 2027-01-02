@@ -52,6 +52,6 @@ export HELIUS_API_KEY=YOUR_API_KEY
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `helius-mcp`. https://satohub.ai/resources/helius-mcp — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `helius-mcp`. https://satohub.ai/resources/helius-mcp — retrieved 2027-01-02.
 
 [← All layers](../index.md)

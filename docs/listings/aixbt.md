@@ -9,7 +9,7 @@ layout: "default"
 
 AI market-intelligence agent that publishes crypto narrative and project analysis.
 
-Sato Score: **⬡ 33** (Low) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 37** (Low), +4 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -33,6 +33,6 @@ Sato Score: **⬡ 33** (Low) — a measure of how open, active and verifiable th
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `aixbt`. https://satohub.ai/resources/aixbt — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `aixbt`. https://satohub.ai/resources/aixbt — retrieved 2027-01-02.
 
 [← All layers](../index.md)

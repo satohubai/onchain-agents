@@ -9,7 +9,7 @@ layout: "default"
 
 Koinote is a developer tool.
 
-Sato Score: **⬡ 64** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 69** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -17,8 +17,9 @@ Sato Score: **⬡ 64** (Medium) — a measure of how open, active and verifiable
 - **Interfaces:** api
 - **Open source:** Yes
 - **Status:** Active
-- **Activity:** Active — last activity 18 days ago
-- **GitHub stars:** 22
+- **Activity:** Active — last activity 19 days ago
+- **GitHub stars:** 23
+- **Works with:** MCP, Codex, Claude Code, OpenCode, OpenClaw, WeChat Official Account, Zhihu, X, Stripe, Cloudflare R2, Feishu
 
 ## What we checked
 
@@ -30,6 +31,6 @@ Sato Score: **⬡ 64** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `koinote`. https://satohub.ai/resources/koinote — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `koinote`. https://satohub.ai/resources/koinote — retrieved 2027-01-02.
 
 [← All layers](../index.md)

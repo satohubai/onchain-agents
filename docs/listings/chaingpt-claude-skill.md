@@ -22,7 +22,7 @@ Sato Score: **⬡ 71** (High), -1 over 7 days — a measure of how open, active 
 - **Creator:** ChainGPT
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 3 days ago
+- **Activity:** Active — last activity 4 days ago
 - **GitHub stars:** 7
 - **Deploys as:** Claude Code plugin, MCP server
 - **Works with:** 1inch, Jupiter, Aave, Lido, EigenLayer, Pendle, Morpho, Hyperliquid, Polymarket, Across, x402
@@ -53,6 +53,6 @@ Sato Score: **⬡ 71** (High), -1 over 7 days — a measure of how open, active 
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `chaingpt-claude-skill`. https://satohub.ai/resources/chaingpt-claude-skill — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `chaingpt-claude-skill`. https://satohub.ai/resources/chaingpt-claude-skill — retrieved 2027-01-02.
 
 [← All layers](../index.md)

@@ -30,6 +30,6 @@ Sato Score: **⬡ 34** (Low) — a measure of how open, active and verifiable th
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `honeypot-is`. https://satohub.ai/resources/honeypot-is — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `honeypot-is`. https://satohub.ai/resources/honeypot-is — retrieved 2027-01-02.
 
 [← All layers](../index.md)

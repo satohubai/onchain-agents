@@ -9,7 +9,7 @@ layout: "default"
 
 Carbium AI SDK tools is an API and SDK on Solana.
 
-Sato Score: **⬡ 67** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 67** (Medium), +12 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -18,7 +18,7 @@ Sato Score: **⬡ 67** (Medium) — a measure of how open, active and verifiable
 - **Creator:** Carbium
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity today
+- **Activity:** Active — last activity 1 day ago
 - **GitHub stars:** 0
 
 ## What we checked
@@ -31,6 +31,6 @@ Sato Score: **⬡ 67** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `carbium-ai-sdk-tools`. https://satohub.ai/resources/carbium-ai-sdk-tools — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `carbium-ai-sdk-tools`. https://satohub.ai/resources/carbium-ai-sdk-tools — retrieved 2027-01-02.
 
 [← All layers](../index.md)

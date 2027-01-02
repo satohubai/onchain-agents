@@ -9,7 +9,7 @@ layout: "default"
 
 arma-x402-audit is a developer tool on Base, Polygon, Arbitrum, BNB Chain, Solana.
 
-Sato Score: **⬡ 66** (Medium), +10 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 66** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -18,7 +18,7 @@ Sato Score: **⬡ 66** (Medium), +10 over 7 days — a measure of how open, acti
 - **Standards:** x402
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 8 days ago
+- **Activity:** Active — last activity 9 days ago
 - **GitHub stars:** 0
 - **Deploys as:** CLI, Cloudflare Worker, hosted API, hosted MCP server
 - **Works with:** MCP, Claude Code, Codex, Cursor, PayAI, Coinbase CDP Bazaar, 402index, x402scan, FastAPI, Express, Hono, Cloudflare Workers
@@ -33,6 +33,6 @@ Sato Score: **⬡ 66** (Medium), +10 over 7 days — a measure of how open, acti
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `arma-x402-audit`. https://satohub.ai/resources/arma-x402-audit — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `arma-x402-audit`. https://satohub.ai/resources/arma-x402-audit — retrieved 2027-01-02.
 
 [← All layers](../index.md)

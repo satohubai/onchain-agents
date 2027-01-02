@@ -20,7 +20,7 @@ Sato Score: **⬡ 80** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** mcp, api
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity 2 days ago
 - **GitHub stars:** 6
 
 ## What we checked
@@ -33,6 +33,6 @@ Sato Score: **⬡ 80** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `x402-weather-agent`. https://satohub.ai/resources/x402-weather-agent — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `x402-weather-agent`. https://satohub.ai/resources/x402-weather-agent — retrieved 2027-01-02.
 
 [← All layers](../index.md)

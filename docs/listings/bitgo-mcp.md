@@ -48,6 +48,6 @@ claude mcp add bitgo-docs --transport http https://developers.bitgo.com/mcp
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `bitgo-mcp`. https://satohub.ai/resources/bitgo-mcp — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `bitgo-mcp`. https://satohub.ai/resources/bitgo-mcp — retrieved 2027-01-02.
 
 [← All layers](../index.md)

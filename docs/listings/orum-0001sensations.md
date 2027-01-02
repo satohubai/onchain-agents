@@ -19,7 +19,7 @@ Sato Score: **⬡ 70** (High) — a measure of how open, active and verifiable t
 - **Interfaces:** mcp
 - **Open source:** Partial
 - **Status:** Early
-- **Activity:** Active — last activity 2 days ago
+- **Activity:** Active — last activity 3 days ago
 - **GitHub stars:** 0
 - **Deploys as:** Vercel, Docker, Self-hosted Node server
 
@@ -33,6 +33,6 @@ Sato Score: **⬡ 70** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `orum-0001sensations`. https://satohub.ai/resources/orum-0001sensations — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `orum-0001sensations`. https://satohub.ai/resources/orum-0001sensations — retrieved 2027-01-02.
 
 [← All layers](../index.md)

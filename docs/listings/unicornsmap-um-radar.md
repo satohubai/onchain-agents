@@ -30,6 +30,6 @@ Sato Score: not scored (non-product listing) — a measure of how open, active a
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `unicornsmap-um-radar`. https://satohub.ai/resources/unicornsmap-um-radar — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `unicornsmap-um-radar`. https://satohub.ai/resources/unicornsmap-um-radar — retrieved 2027-01-02.
 
 [← All layers](../index.md)

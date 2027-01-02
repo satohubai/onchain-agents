@@ -23,7 +23,7 @@ Sato Score: **⬡ 92** (High) — a measure of how open, active and verifiable t
 - **Open source:** Yes
 - **Status:** Active
 - **Activity:** Active — last activity today
-- **GitHub stars:** 278.6k
+- **GitHub stars:** 278.8k
 - **Deploys as:** Self-hosted, Docker
 - **Works with:** Telegram, Discord, Slack, WhatsApp, Signal, MCP, OpenRouter, OpenAI
 
@@ -54,6 +54,6 @@ pip install hermes-agent   # PyPI (Python 3.11–3.13)
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hermes-agent`. https://satohub.ai/resources/hermes-agent — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `hermes-agent`. https://satohub.ai/resources/hermes-agent — retrieved 2027-01-02.
 
 [← All layers](../index.md)

@@ -52,6 +52,6 @@ npx @privy-io/mcp-server
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `privy-mcp`. https://satohub.ai/resources/privy-mcp — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `privy-mcp`. https://satohub.ai/resources/privy-mcp — retrieved 2027-01-02.
 
 [← All layers](../index.md)

@@ -20,8 +20,8 @@ Sato Score: **⬡ 71** (High) — a measure of how open, active and verifiable t
 - **Creator:** Lightspark
 - **Open source:** Yes
 - **Status:** Early
-- **Activity:** Active — last activity 16 days ago
-- **GitHub stars:** 122
+- **Activity:** Active — last activity 17 days ago
+- **GitHub stars:** 123
 - **Deploys as:** npm
 
 ## What we checked
@@ -34,6 +34,6 @@ Sato Score: **⬡ 71** (High) — a measure of how open, active and verifiable t
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `spark-sdk`. https://satohub.ai/resources/spark-sdk — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `spark-sdk`. https://satohub.ai/resources/spark-sdk — retrieved 2027-01-02.
 
 [← All layers](../index.md)

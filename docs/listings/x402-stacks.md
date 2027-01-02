@@ -35,6 +35,6 @@ Sato Score: **⬡ 44** (Medium), -5 over 7 days — a measure of how open, activ
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `x402-stacks`. https://satohub.ai/resources/x402-stacks — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `x402-stacks`. https://satohub.ai/resources/x402-stacks — retrieved 2027-01-02.
 
 [← All layers](../index.md)

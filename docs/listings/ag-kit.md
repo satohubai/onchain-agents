@@ -9,7 +9,7 @@ layout: "default"
 
 An AI agent toolkit of markdown-based templates for Skills, Agents, and Workflows, with a coordinator mode, persistent memory, and context compression.
 
-Sato Score: **⬡ 68** (Medium), +1 over 7 days — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
+Sato Score: **⬡ 68** (Medium) — a measure of how open, active and verifiable this project is, [not a safety or returns grade](../sato-score.md).
 
 ## Facts
 
@@ -50,6 +50,6 @@ npx @vudovn/ag-kit init
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `ag-kit`. https://satohub.ai/resources/ag-kit — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `ag-kit`. https://satohub.ai/resources/ag-kit — retrieved 2027-01-02.
 
 [← All layers](../index.md)

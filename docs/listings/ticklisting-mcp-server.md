@@ -19,7 +19,7 @@ Sato Score: **⬡ 68** (Medium) — a measure of how open, active and verifiable
 - **Interfaces:** mcp, api
 - **Open source:** Partial
 - **Status:** Early
-- **Activity:** Active — last activity 1 day ago
+- **Activity:** Active — last activity 2 days ago
 - **GitHub stars:** 0
 
 ## What we checked
@@ -32,6 +32,6 @@ Sato Score: **⬡ 68** (Medium) — a measure of how open, active and verifiable
 
 ## Cite
 
-> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `ticklisting-mcp-server`. https://satohub.ai/resources/ticklisting-mcp-server — retrieved 2027-01-01.
+> Sato Hub. *Onchain Agents index* (dataset, CC-BY-4.0), entry `ticklisting-mcp-server`. https://satohub.ai/resources/ticklisting-mcp-server — retrieved 2027-01-02.
 
 [← All layers](../index.md)
